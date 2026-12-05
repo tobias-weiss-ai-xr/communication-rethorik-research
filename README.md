@@ -199,54 +199,111 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**5 papers** across **4 categories**.  
-Sources: **arXiv** 5 (100%).  
+**645 papers** across **9 categories**.  
+Sources: **arXiv** 548 (85%).  
+Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/communication-rethorik-research/).
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| survey | **2** | 1 | ████████████ |
-| application | **1** | 1 | ██████░░░░░░ |
-| evaluation | **1** | 0 | ██████░░░░░░ |
-| method | **1** | 1 | ██████░░░░░░ |
+| argumentation | **147** | 137 | ████████████ |
+| rhetorical-theory | **120** | 100 | ██████████░░ |
+| digital-rhetoric | **92** | 83 | ████████░░░░ |
+| multimodal | **86** | 86 | ███████░░░░░ |
+| political-communication | **83** | 73 | ███████░░░░░ |
+| media-communication | **66** | 58 | █████░░░░░░░ |
+| intercultural | **26** | 16 | ██░░░░░░░░░░ |
+| discourse-analysis | **18** | 8 | █░░░░░░░░░░░ |
+| survey | **7** | 3 | █░░░░░░░░░░░ |
 
 ### By year
 
 | Year | Papers | |
 |------|--------|-|
-| 2025 | 3 | ████████████ |
-| 2026 | 2 | ████████░░░░ |
+| 1963 | 1 | █░░░░░░░░░░░ |
+| 1980 | 1 | █░░░░░░░░░░░ |
+| 1987 | 1 | █░░░░░░░░░░░ |
+| 1997 | 3 | █░░░░░░░░░░░ |
+| 1999 | 1 | █░░░░░░░░░░░ |
+| 2000 | 1 | █░░░░░░░░░░░ |
+| 2002 | 2 | █░░░░░░░░░░░ |
+| 2004 | 2 | █░░░░░░░░░░░ |
+| 2005 | 3 | █░░░░░░░░░░░ |
+| 2006 | 2 | █░░░░░░░░░░░ |
+| 2008 | 8 | █░░░░░░░░░░░ |
+| 2009 | 1 | █░░░░░░░░░░░ |
+| 2010 | 1 | █░░░░░░░░░░░ |
+| 2011 | 8 | █░░░░░░░░░░░ |
+| 2012 | 2 | █░░░░░░░░░░░ |
+| 2013 | 1 | █░░░░░░░░░░░ |
+| 2014 | 2 | █░░░░░░░░░░░ |
+| 2015 | 1 | █░░░░░░░░░░░ |
+| 2016 | 2 | █░░░░░░░░░░░ |
+| 2017 | 6 | █░░░░░░░░░░░ |
+| 2018 | 4 | █░░░░░░░░░░░ |
+| 2019 | 3 | █░░░░░░░░░░░ |
+| 2020 | 6 | █░░░░░░░░░░░ |
+| 2021 | 1 | █░░░░░░░░░░░ |
+| 2022 | 1 | █░░░░░░░░░░░ |
+| 2023 | 9 | █░░░░░░░░░░░ |
+| 2024 | 7 | █░░░░░░░░░░░ |
+| 2025 | 3 | █░░░░░░░░░░░ |
+| 2026 | 562 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Application | 1 | 0.1/mo | 100% | 100 |
-| Method | 1 | 0.1/mo | 100% | 100 |
-| Survey | 2 | 0.1/mo | 50% | 50 |
-| Evaluation | 1 | 0.0/mo | 0% | -100 |
+| Rhetorical Theory | 120 | 8.3/mo | 83% | 9983 |
+| Multimodal | 86 | 7.2/mo | 100% | 100 |
+| Argumentation | 147 | 11.4/mo | 93% | 93 |
+| Digital Rhetoric | 92 | 6.9/mo | 90% | 90 |
+| Political Communication | 83 | 6.1/mo | 88% | 88 |
+| Media Communication | 66 | 4.8/mo | 88% | 88 |
+| Intercultural | 26 | 1.3/mo | 62% | 62 |
+| Discourse Analysis | 18 | 0.7/mo | 44% | 44 |
+| Survey | 7 | 0.2/mo | 43% | 43 |
 
 ### Trending keywords
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| method | 1 | 1.67 |
-| application | 1 | 1.67 |
-| survey | 1 | 0.83 |
-| analysis | 1 | 0.83 |
+| stance | 91 | 1.14 |
+| multimodal | 34 | 1.14 |
+| misinformation | 26 | 1.14 |
+| metaphor | 20 | 1.14 |
+| propaganda | 12 | 1.14 |
+| pathos | 3 | 1.14 |
+| logos | 2 | 1.14 |
+| narrative | 94 | 1.12 |
+
+### Top venues
+
+| Venue | Papers |
+|-------|--------|
+| MED | 10 |
+| Intercultural Rhetoric and Professional Communication | 8 |
+| Argumentation in Context | 6 |
+| Political Communication and Deliberation | 6 |
+| Journalism &amp; Mass Communication Quarterly | 5 |
+| Argumentation Library | 3 |
+| Discourse Approaches to Politics, Society and Culture | 3 |
+| NeurIPS 2026 | 2 |
+| ACL 2026 | 2 |
+| Affect, Emotion, and Rhetorical Persuasion in Mass Communication | 2 |
 
 ### Research gaps (thinnest cells)
 
 | Cell | Papers |
 |------|--------|
-| `survey/hybrid` | 1 |
-| `method/agentic` | 1 |
-| `application/non-agentic` | 1 |
-| `evaluation/hybrid` | 1 |
-| `survey/non-agentic` | 1 |
+| `survey/review` | 7 |
+| `discourse-analysis/computational-methods` | 8 |
+| `rhetorical-theory/historical` | 10 |
+| `argumentation/empirical` | 10 |
+| `discourse-analysis/empirical` | 10 |
 
-*Generated 2026-11 by `scripts/standard_stats.py`.*
+*Generated 2026-12 by `scripts/standard_stats.py`.*
 
 <!-- END CORPUS STATISTICS -->
 

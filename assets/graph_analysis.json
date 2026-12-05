@@ -1,156 +1,3648 @@
 {
  "categories": [
   {
-   "id": "application",
-   "name": "Applications",
-   "count": 1,
+   "id": "argumentation",
+   "name": "Argumentation & Persuasion",
+   "count": 147,
    "trajectory": {
-    "2025": 1
+    "2004": 1,
+    "2018": 1,
+    "2019": 1,
+    "2023": 1,
+    "2024": 6,
+    "2026": 137
    },
    "momentum": {
-    "id": "application",
-    "name": "Application",
-    "total": 1,
-    "recent": 1,
+    "id": "argumentation",
+    "name": "Argumentation",
+    "total": 147,
+    "recent": 137,
+    "prior": 0,
+    "growth_pct": null,
+    "recent_share": 0.932,
+    "papers_per_month": 11.4,
+    "score": 93.2
+   }
+  },
+  {
+   "id": "digital-rhetoric",
+   "name": "Digital & Platform Rhetoric",
+   "count": 92,
+   "trajectory": {
+    "2017": 2,
+    "2020": 1,
+    "2023": 6,
+    "2026": 83
+   },
+   "momentum": {
+    "id": "digital-rhetoric",
+    "name": "Digital Rhetoric",
+    "total": 92,
+    "recent": 83,
+    "prior": 0,
+    "growth_pct": null,
+    "recent_share": 0.902,
+    "papers_per_month": 6.9,
+    "score": 90.2
+   }
+  },
+  {
+   "id": "discourse-analysis",
+   "name": "Discourse & Conversation Analysis",
+   "count": 18,
+   "trajectory": {
+    "1999": 1,
+    "2004": 1,
+    "2005": 2,
+    "2006": 1,
+    "2010": 1,
+    "2013": 1,
+    "2017": 1,
+    "2019": 1,
+    "2022": 1,
+    "2026": 8
+   },
+   "momentum": {
+    "id": "discourse-analysis",
+    "name": "Discourse Analysis",
+    "total": 18,
+    "recent": 8,
+    "prior": 0,
+    "growth_pct": null,
+    "recent_share": 0.444,
+    "papers_per_month": 0.7,
+    "score": 44.4
+   }
+  },
+  {
+   "id": "intercultural",
+   "name": "Intercultural, Organizational & Health Communication",
+   "count": 26,
+   "trajectory": {
+    "2011": 8,
+    "2015": 1,
+    "2017": 1,
+    "2026": 16
+   },
+   "momentum": {
+    "id": "intercultural",
+    "name": "Intercultural",
+    "total": 26,
+    "recent": 16,
+    "prior": 0,
+    "growth_pct": null,
+    "recent_share": 0.615,
+    "papers_per_month": 1.3,
+    "score": 61.5
+   }
+  },
+  {
+   "id": "media-communication",
+   "name": "Media, Journalism & Strategic Communication",
+   "count": 66,
+   "trajectory": {
+    "1997": 1,
+    "2012": 1,
+    "2014": 1,
+    "2018": 1,
+    "2019": 1,
+    "2020": 3,
+    "2026": 58
+   },
+   "momentum": {
+    "id": "media-communication",
+    "name": "Media Communication",
+    "total": 66,
+    "recent": 58,
+    "prior": 0,
+    "growth_pct": null,
+    "recent_share": 0.879,
+    "papers_per_month": 4.8,
+    "score": 87.9
+   }
+  },
+  {
+   "id": "multimodal",
+   "name": "Multimodal, Visual & Material Rhetoric",
+   "count": 86,
+   "trajectory": {
+    "2026": 86
+   },
+   "momentum": {
+    "id": "multimodal",
+    "name": "Multimodal",
+    "total": 86,
+    "recent": 86,
     "prior": 0,
     "growth_pct": null,
     "recent_share": 1.0,
-    "papers_per_month": 0.1,
+    "papers_per_month": 7.2,
     "score": 100.0
    }
   },
   {
-   "id": "evaluation",
-   "name": "Evaluation & Benchmarks",
-   "count": 1,
+   "id": "political-communication",
+   "name": "Political & Public Communication",
+   "count": 83,
    "trajectory": {
-    "2025": 1
+    "2000": 1,
+    "2005": 1,
+    "2008": 8,
+    "2026": 73
    },
    "momentum": {
-    "id": "evaluation",
-    "name": "Evaluation",
-    "total": 1,
-    "recent": 0,
+    "id": "political-communication",
+    "name": "Political Communication",
+    "total": 83,
+    "recent": 73,
+    "prior": 0,
+    "growth_pct": null,
+    "recent_share": 0.88,
+    "papers_per_month": 6.1,
+    "score": 88.0
+   }
+  },
+  {
+   "id": "rhetorical-theory",
+   "name": "Rhetorical Theory & History",
+   "count": 120,
+   "trajectory": {
+    "1963": 1,
+    "1980": 1,
+    "1987": 1,
+    "1997": 2,
+    "2002": 2,
+    "2006": 1,
+    "2009": 1,
+    "2012": 1,
+    "2014": 1,
+    "2016": 1,
+    "2017": 2,
+    "2018": 2,
+    "2020": 1,
+    "2021": 1,
+    "2023": 1,
+    "2025": 1,
+    "2026": 100
+   },
+   "momentum": {
+    "id": "rhetorical-theory",
+    "name": "Rhetorical Theory",
+    "total": 120,
+    "recent": 100,
     "prior": 1,
-    "growth_pct": -100.0,
-    "recent_share": 0.0,
-    "papers_per_month": 0.0,
-    "score": -100.0
-   }
-  },
-  {
-   "id": "method",
-   "name": "Methods & Architectures",
-   "count": 1,
-   "trajectory": {
-    "2026": 1
-   },
-   "momentum": {
-    "id": "method",
-    "name": "Method",
-    "total": 1,
-    "recent": 1,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 1.0,
-    "papers_per_month": 0.1,
-    "score": 100.0
+    "growth_pct": 9900.0,
+    "recent_share": 0.833,
+    "papers_per_month": 8.3,
+    "score": 9983.3
    }
   },
   {
    "id": "survey",
-   "name": "Surveys & Taxonomies",
-   "count": 2,
+   "name": "Reviews, Meta-Studies & Bibliometrics",
+   "count": 7,
    "trajectory": {
-    "2025": 1,
+    "2016": 1,
+    "2020": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 2,
     "2026": 1
    },
    "momentum": {
     "id": "survey",
     "name": "Survey",
-    "total": 2,
-    "recent": 1,
-    "prior": 1,
-    "growth_pct": 0.0,
-    "recent_share": 0.5,
-    "papers_per_month": 0.1,
-    "score": 50.0
+    "total": 7,
+    "recent": 3,
+    "prior": 0,
+    "growth_pct": null,
+    "recent_share": 0.429,
+    "papers_per_month": 0.2,
+    "score": 42.9
    }
   }
  ],
  "subcategories": [
   {
-   "id": "agentic",
-   "name": "Agentic",
-   "count": 1
+   "id": "computational-methods",
+   "name": "Computational & Corpus-Based",
+   "count": 287
   },
   {
-   "id": "hybrid",
-   "name": "Hybrid",
-   "count": 2
+   "id": "empirical",
+   "name": "Empirical & Experimental",
+   "count": 231
   },
   {
-   "id": "non-agentic",
-   "name": "Non-Agentic",
-   "count": 2
+   "id": "historical",
+   "name": "Historical & Comparative",
+   "count": 10
+  },
+  {
+   "id": "review",
+   "name": "Reviews & Meta-Analyses",
+   "count": 7
+  },
+  {
+   "id": "theoretical",
+   "name": "Theory & Conceptual",
+   "count": 110
   }
  ],
  "timeline": [
   [
-   "2025-05",
+   "1963-12",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "1980-06",
+   "rhetorical-theory",
+   "historical"
+  ],
+  [
+   "1987-12",
+   "rhetorical-theory",
+   "historical"
+  ],
+  [
+   "1997-01",
+   "rhetorical-theory",
+   "historical"
+  ],
+  [
+   "1997-05",
+   "rhetorical-theory",
+   "historical"
+  ],
+  [
+   "1997-12",
+   "media-communication",
+   "empirical"
+  ],
+  [
+   "1999-10",
+   "discourse-analysis",
+   "empirical"
+  ],
+  [
+   "2000-10",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2002-01",
+   "rhetorical-theory",
+   "historical"
+  ],
+  [
+   "2002-11",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2004-01",
+   "argumentation",
+   "empirical"
+  ],
+  [
+   "2004-08",
+   "discourse-analysis",
+   "empirical"
+  ],
+  [
+   "2005-01",
+   "discourse-analysis",
+   "empirical"
+  ],
+  [
+   "2005-01",
+   "discourse-analysis",
+   "empirical"
+  ],
+  [
+   "2005-04",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2006-04",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2006-08",
+   "discourse-analysis",
+   "empirical"
+  ],
+  [
+   "2008-01",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2008-01",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2008-01",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2008-01",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2008-01",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2008-01",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2008-01",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2008-01",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2009-12",
+   "rhetorical-theory",
+   "historical"
+  ],
+  [
+   "2010-02",
+   "discourse-analysis",
+   "empirical"
+  ],
+  [
+   "2011-12",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2011-12",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2011-12",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2011-12",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2011-12",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2011-12",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2011-12",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2011-12",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2012-01",
+   "rhetorical-theory",
+   "historical"
+  ],
+  [
+   "2012-06",
+   "media-communication",
+   "empirical"
+  ],
+  [
+   "2013-05",
+   "discourse-analysis",
+   "empirical"
+  ],
+  [
+   "2014-08",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2014-11",
+   "media-communication",
+   "empirical"
+  ],
+  [
+   "2015-04",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2016-03",
    "survey",
-   "non-agentic"
+   "review"
   ],
   [
-   "2025-08",
-   "evaluation",
-   "hybrid"
+   "2016-04",
+   "rhetorical-theory",
+   "theoretical"
   ],
   [
-   "2025-11",
-   "application",
-   "non-agentic"
+   "2017-01",
+   "discourse-analysis",
+   "empirical"
+  ],
+  [
+   "2017-01",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2017-03",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2017-10",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2017-12",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2017-12",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2018-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2018-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2018-11",
+   "argumentation",
+   "empirical"
+  ],
+  [
+   "2018-12",
+   "media-communication",
+   "empirical"
+  ],
+  [
+   "2019-03",
+   "argumentation",
+   "empirical"
+  ],
+  [
+   "2019-03",
+   "media-communication",
+   "empirical"
+  ],
+  [
+   "2019-11",
+   "discourse-analysis",
+   "empirical"
+  ],
+  [
+   "2020-01",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2020-02",
+   "media-communication",
+   "empirical"
+  ],
+  [
+   "2020-05",
+   "media-communication",
+   "empirical"
+  ],
+  [
+   "2020-05",
+   "survey",
+   "review"
+  ],
+  [
+   "2020-06",
+   "media-communication",
+   "empirical"
+  ],
+  [
+   "2020-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2021-03",
+   "rhetorical-theory",
+   "historical"
+  ],
+  [
+   "2022-01",
+   "discourse-analysis",
+   "empirical"
+  ],
+  [
+   "2023-01",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2023-04",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2023-04",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2023-04",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2023-07",
+   "argumentation",
+   "empirical"
+  ],
+  [
+   "2023-07",
+   "survey",
+   "review"
+  ],
+  [
+   "2023-11",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2023-11",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2023-11",
+   "rhetorical-theory",
+   "historical"
+  ],
+  [
+   "2024-10",
+   "argumentation",
+   "empirical"
+  ],
+  [
+   "2024-10",
+   "argumentation",
+   "empirical"
+  ],
+  [
+   "2024-10",
+   "argumentation",
+   "empirical"
+  ],
+  [
+   "2024-10",
+   "argumentation",
+   "empirical"
+  ],
+  [
+   "2024-10",
+   "argumentation",
+   "empirical"
+  ],
+  [
+   "2024-10",
+   "argumentation",
+   "empirical"
+  ],
+  [
+   "2024-11",
+   "survey",
+   "review"
+  ],
+  [
+   "2025-01",
+   "rhetorical-theory",
+   "historical"
+  ],
+  [
+   "2025-12",
+   "survey",
+   "review"
+  ],
+  [
+   "2025-12",
+   "survey",
+   "review"
   ],
   [
    "2026-01",
-   "survey",
-   "hybrid"
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-01",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2026-01",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2026-01",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2026-01",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2026-01",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2026-01",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2026-01",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2026-01",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2026-01",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2026-01",
+   "intercultural",
+   "empirical"
   ],
   [
    "2026-03",
-   "method",
-   "agentic"
+   "media-communication",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "discourse-analysis",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "discourse-analysis",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "media-communication",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-06",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-06",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-06",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-06",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-06",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-06",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-06",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-06",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-06",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-06",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-06",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-06",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-06",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-07",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-07",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-07",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-07",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-07",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-07",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-07",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-07",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-07",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-07",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-07",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-07",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-07",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-07",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-07",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-07",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "discourse-analysis",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "discourse-analysis",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-08",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-08",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-08",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-08",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-08",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-08",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-08",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-08",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-08",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-08",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-08",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-08",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-08",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-08",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-08",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-08",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-08",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-08",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-08",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-08",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-08",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "discourse-analysis",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-09",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-09",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "discourse-analysis",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "discourse-analysis",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-10",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-10",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-11",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "intercultural",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-11",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "political-communication",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-11",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-11",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-11",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-11",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-11",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-11",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-11",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "review"
+  ],
+  [
+   "2026-12",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-12",
+   "argumentation",
+   "computational-methods"
+  ],
+  [
+   "2026-12",
+   "digital-rhetoric",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "discourse-analysis",
+   "computational-methods"
+  ],
+  [
+   "2026-12",
+   "media-communication",
+   "computational-methods"
+  ],
+  [
+   "2026-12",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-12",
+   "multimodal",
+   "computational-methods"
+  ],
+  [
+   "2026-12",
+   "rhetorical-theory",
+   "theoretical"
+  ],
+  [
+   "2026-12",
+   "rhetorical-theory",
+   "theoretical"
   ]
  ],
- "venues": [],
+ "venues": [
+  {
+   "name": "MED",
+   "papers": 10
+  },
+  {
+   "name": "Intercultural Rhetoric and Professional Communication",
+   "papers": 8
+  },
+  {
+   "name": "Argumentation in Context",
+   "papers": 6
+  },
+  {
+   "name": "Political Communication and Deliberation",
+   "papers": 6
+  },
+  {
+   "name": "Journalism &amp; Mass Communication Quarterly",
+   "papers": 5
+  },
+  {
+   "name": "Argumentation Library",
+   "papers": 3
+  },
+  {
+   "name": "Discourse Approaches to Politics, Society and Culture",
+   "papers": 3
+  },
+  {
+   "name": "NeurIPS 2026",
+   "papers": 2
+  },
+  {
+   "name": "ACL 2026",
+   "papers": 2
+  },
+  {
+   "name": "Affect, Emotion, and Rhetorical Persuasion in Mass Communication",
+   "papers": 2
+  },
+  {
+   "name": "Argumentation and Advocacy",
+   "papers": 2
+  },
+  {
+   "name": "Introduction to Discourse Studies",
+   "papers": 2
+  },
+  {
+   "name": "Conversation Analysis and Discourse Analysis",
+   "papers": 2
+  },
+  {
+   "name": "Political Communication",
+   "papers": 2
+  },
+  {
+   "name": "Discourse in the Digital Age",
+   "papers": 2
+  }
+ ],
  "keyword_bursts": [
   {
-   "keyword": "method",
-   "recent": 1,
-   "total": 1,
-   "burst_score": 1.67,
-   "recent_share": 0.3333
+   "keyword": "stance",
+   "recent": 91,
+   "total": 91,
+   "burst_score": 1.14,
+   "recent_share": 0.1613
   },
   {
-   "keyword": "application",
-   "recent": 1,
-   "total": 1,
-   "burst_score": 1.67,
-   "recent_share": 0.3333
+   "keyword": "multimodal",
+   "recent": 34,
+   "total": 34,
+   "burst_score": 1.14,
+   "recent_share": 0.0603
   },
   {
-   "keyword": "survey",
-   "recent": 1,
+   "keyword": "misinformation",
+   "recent": 26,
+   "total": 26,
+   "burst_score": 1.14,
+   "recent_share": 0.0461
+  },
+  {
+   "keyword": "metaphor",
+   "recent": 20,
+   "total": 20,
+   "burst_score": 1.14,
+   "recent_share": 0.0355
+  },
+  {
+   "keyword": "propaganda",
+   "recent": 12,
+   "total": 12,
+   "burst_score": 1.14,
+   "recent_share": 0.0213
+  },
+  {
+   "keyword": "pathos",
+   "recent": 3,
+   "total": 3,
+   "burst_score": 1.14,
+   "recent_share": 0.0053
+  },
+  {
+   "keyword": "logos",
+   "recent": 2,
    "total": 2,
-   "burst_score": 0.83,
-   "recent_share": 0.3333
+   "burst_score": 1.14,
+   "recent_share": 0.0035
   },
   {
-   "keyword": "analysis",
-   "recent": 1,
-   "total": 2,
-   "burst_score": 0.83,
-   "recent_share": 0.3333
+   "keyword": "narrative",
+   "recent": 94,
+   "total": 96,
+   "burst_score": 1.12,
+   "recent_share": 0.1667
+  },
+  {
+   "keyword": "audience",
+   "recent": 15,
+   "total": 16,
+   "burst_score": 1.07,
+   "recent_share": 0.0266
+  },
+  {
+   "keyword": "framing",
+   "recent": 75,
+   "total": 82,
+   "burst_score": 1.05,
+   "recent_share": 0.133
+  },
+  {
+   "keyword": "rhetorical",
+   "recent": 58,
+   "total": 68,
+   "burst_score": 0.98,
+   "recent_share": 0.1028
+  },
+  {
+   "keyword": "political communication",
+   "recent": 12,
+   "total": 14,
+   "burst_score": 0.98,
+   "recent_share": 0.0213
+  },
+  {
+   "keyword": "discourse",
+   "recent": 83,
+   "total": 100,
+   "burst_score": 0.95,
+   "recent_share": 0.1472
+  },
+  {
+   "keyword": "persuasion",
+   "recent": 48,
+   "total": 59,
+   "burst_score": 0.93,
+   "recent_share": 0.0851
+  },
+  {
+   "keyword": "public sphere",
+   "recent": 4,
+   "total": 5,
+   "burst_score": 0.91,
+   "recent_share": 0.0071
   }
  ]
 }
