@@ -1,44 +1,62 @@
 # Multi-source discovery queries (fetch_other_sources.py)
-# Replace the example queries below with topic-specific ones.
-# Sources supported: dblp, crossref, europepmc, openalex, semantic_scholar
+# Sources supported: dblp, crossref, europepmc, openalex, semantic_scholar, zenodo
 #
-# EXAMPLE: Kubernetes / Container Security queries
-# (Uncomment and adapt these for your own topic, or remove them entirely)
-# - source: crossref
-#   query: "Kubernetes AND security AND RBAC"
-#   category: security
-#   subcategory_hint: systems
-# - source: openalex
-#   query: "container AND security AND isolation AND namespaces"
-#   category: security
-#   subcategory_hint: architecture
-# - source: dblp
-#   query: "container escape AND kernel vulnerabilities"
-#   category: security
-#   subcategory_hint: method
-# - source: semantic_scholar
-#   query: "eBPF AND runtime security AND containers"
-#   category: security
-#   subcategory_hint: mechanism
+# This initial corpus intentionally excludes OpenAlex to conserve its daily
+# budget. Add `source: openalex` entries later when budget is available.
 
-# Generic placeholders — replace with your actual queries
-- source: dblp
-  query: your topic a
-  category: method
-  subcategory_hint: agentic
 - source: crossref
-  query: your topic b agent survey
-  category: survey
-  subcategory_hint: hybrid
-- source: europepmc
-  query: your topic c
-  category: application
-  subcategory_hint: non-agentic
-- source: openalex
-  query: your topic d evaluation benchmark
-  category: evaluation
-  subcategory_hint: hybrid
+  query: rhetoric rhetorical theory persuasion
+  category: rhetorical-theory
+  subcategory_hint: theoretical
+- source: crossref
+  query: classical rhetoric history argumentation
+  category: rhetorical-theory
+  subcategory_hint: historical
+- source: crossref
+  query: argumentation persuasion discourse
+  category: argumentation
+  subcategory_hint: empirical
+- source: dblp
+  query: argument mining stance detection
+  category: argumentation
+  subcategory_hint: computational-methods
+- source: crossref
+  query: critical discourse analysis conversation analysis
+  category: discourse-analysis
+  subcategory_hint: empirical
+- source: dblp
+  query: computational discourse analysis
+  category: discourse-analysis
+  subcategory_hint: computational-methods
+- source: crossref
+  query: political communication deliberation framing
+  category: political-communication
+  subcategory_hint: empirical
+- source: crossref
+  query: digital rhetoric social media discourse
+  category: digital-rhetoric
+  subcategory_hint: empirical
+- source: dblp
+  query: online deliberation social media rhetoric
+  category: digital-rhetoric
+  subcategory_hint: computational-methods
+- source: crossref
+  query: journalism framing strategic communication
+  category: media-communication
+  subcategory_hint: empirical
 - source: semantic_scholar
-  query: your topic e
-  category: method
-  subcategory_hint: agentic
+  query: multimodal visual rhetoric communication
+  category: multimodal
+  subcategory_hint: theoretical
+- source: europepmc
+  query: health risk communication persuasion
+  category: intercultural
+  subcategory_hint: empirical
+- source: crossref
+  query: intercultural organizational communication
+  category: intercultural
+  subcategory_hint: empirical
+- source: crossref
+  query: communication research systematic review meta-analysis
+  category: survey
+  subcategory_hint: review

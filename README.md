@@ -1,18 +1,20 @@
 <h1 align="center">
-  <strong>Research Corpus Skeleton</strong>
+  <strong>Communication & Rhetoric Research</strong>
 </h1>
-<h3 align="center">Agentic literature review, jump-started — fork me for your own topic</h3>
+<h3 align="center">Rhetoric, argumentation, discourse, and communication research — browsable, reported, and tooled</h3>
 
 ### 🔗 Links
 
-- **License**: https://github.com/tobias-weiss-ai-xr/skeleton-research/blob/main/LICENSE
-- **CI**: https://github.com/<YOUR_ORG>/<YOUR_REPO>/actions/workflows/validate.yml
-- **GitHub Pages**: https://<YOUR_ORG>.github.io/<YOUR_REPO>/
+- **License**: https://github.com/tobias-weiss-ai-xr/communication-rethorik-research/blob/main/LICENSE
+- **CI**: https://github.com/tobias-weiss-ai-xr/communication-rethorik-research/actions/workflows/validate.yml
+- **GitHub Pages**: https://tobias-weiss-ai-xr.github.io/communication-rethorik-research/
 - **Paper list**: [docs/paper_list.md](docs/paper_list.md) (auto-generated, grouped by taxonomy)
 
-> 🎓 **Workshop-ready:** This repository is the *skeleton* for a data-driven,
-> auto-validated, agentic literature review — the same architecture used by the
-> `*-research` corpus repos (agent-memory, agent-skill, agent-learning, …).
+> 🎓 **Topic:** This corpus tracks research on rhetoric and communication:
+> rhetorical theory and history, argumentation and persuasion, discourse and
+> conversation analysis, political and digital communication, media framing,
+> multimodal rhetoric, computational rhetoric, and intercultural, organizational,
+> and health communication.
 
 ## What you get
 
@@ -47,9 +49,9 @@ python3 scripts/setup_new_topic.py --name "Your Research Topic" \
 
 # ── or manually: ──
 # 1. Clone and rename
-git clone https://github.com/tobias-weiss-ai-xr/skeleton-research.git my-topic-research
+git clone https://github.com/tobias-weiss-ai-xr/communication-rethorik-research.git my-topic-research
 cd my-topic-research
-git remote set-url origin https://github.com/<YOUR_ORG>/my-topic-research.git  # repoint to your fork
+git remote set-url origin https://github.com/tobias-weiss-ai-xr/my-topic-research.git  # repoint to your fork
 cd my-topic-research
 
 # 2. Define your topic & taxonomy
@@ -250,15 +252,15 @@ Sources: **arXiv** 5 (100%).
 
 ## 📖 Citation
 
-If you use this skeleton for a project, please cite:
+If you use this corpus in your research, please cite:
 
 ```bibtex
-@misc{skeleton-research,
+@misc{communication-rethorik-research,
   author = {Weiß, Tobias},
-  title = {Research Corpus Skeleton: Data-Driven Agentic Literature Review},
+  title = {Communication \& Rhetoric Research: Data-Driven Agentic Literature Review},
   year = {2026},
   publisher = {GitHub},
-  url = {https://github.com/tobias-weiss-ai-xr/skeleton-research}
+  url = {https://github.com/tobias-weiss-ai-xr/communication-rethorik-research}
 }
 ```
 

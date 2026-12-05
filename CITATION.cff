@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "If you use this research corpus skeleton, please cite it as follows."
-title: "Research Corpus Skeleton — Data-Driven Agentic Literature Review"
-abstract: "Skeleton repository for a data-driven, auto-validated, agentic literature review corpus. Papers in papers.yaml, everything else generated."
+message: "If you use this communication and rhetoric research corpus, please cite it as follows."
+title: "Communication & Rhetoric Research — Data-Driven Agentic Literature Review"
+abstract: "Data-driven, auto-validated literature corpus for communication and rhetoric research: rhetorical theory, argumentation, discourse, political and digital communication, media framing, multimodal rhetoric, and computational rhetoric. Papers in papers.yaml, everything else generated."
 authors:
   - family-names: "Weiß"
     given-names: "Tobias"
@@ -9,9 +9,10 @@ authors:
 date-released: "2026-08-06"
 license: MIT
 keywords:
+  - rhetoric
+  - communication
+  - argumentation
+  - discourse-analysis
   - literature-review
   - research-corpus
-  - agentic-ai
-  - papers
-  - open-science
-repository-code: "https://github.com/<YOUR_ORG>/skeleton-research"
+repository-code: "https://github.com/tobias-weiss-ai-xr/communication-rethorik-research"
