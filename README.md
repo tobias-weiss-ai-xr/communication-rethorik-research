@@ -199,23 +199,24 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**645 papers** across **9 categories**.  
-Sources: **arXiv** 548 (85%).  
+**2019 papers** across **10 categories**.  
+Sources: **arXiv** 570 (28%).  
 Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/communication-rethorik-research/).
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| argumentation | **147** | 137 | ████████████ |
-| rhetorical-theory | **120** | 100 | ██████████░░ |
-| digital-rhetoric | **92** | 83 | ████████░░░░ |
-| multimodal | **86** | 86 | ███████░░░░░ |
-| political-communication | **83** | 73 | ███████░░░░░ |
-| media-communication | **66** | 58 | █████░░░░░░░ |
-| intercultural | **26** | 16 | ██░░░░░░░░░░ |
-| discourse-analysis | **18** | 8 | █░░░░░░░░░░░ |
-| survey | **7** | 3 | █░░░░░░░░░░░ |
+| political-communication | **431** | 253 | ████████████ |
+| rhetorical-theory | **352** | 217 | ██████████░░ |
+| argumentation | **344** | 229 | ██████████░░ |
+| media-communication | **256** | 165 | ███████░░░░░ |
+| digital-rhetoric | **217** | 133 | ██████░░░░░░ |
+| discourse-analysis | **208** | 103 | ██████░░░░░░ |
+| survey | **94** | 53 | ███░░░░░░░░░ |
+| multimodal | **88** | 87 | ██░░░░░░░░░░ |
+| intercultural | **26** | 16 | █░░░░░░░░░░░ |
+| computational | **3** | 1 | █░░░░░░░░░░░ |
 
 ### By year
 
@@ -246,62 +247,63 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/commun
 | 2020 | 6 | █░░░░░░░░░░░ |
 | 2021 | 1 | █░░░░░░░░░░░ |
 | 2022 | 1 | █░░░░░░░░░░░ |
-| 2023 | 9 | █░░░░░░░░░░░ |
-| 2024 | 7 | █░░░░░░░░░░░ |
-| 2025 | 3 | █░░░░░░░░░░░ |
-| 2026 | 562 | ████████████ |
+| 2023 | 19 | █░░░░░░░░░░░ |
+| 2024 | 268 | ███░░░░░░░░░ |
+| 2025 | 481 | █████░░░░░░░ |
+| 2026 | 1187 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Rhetorical Theory | 120 | 8.3/mo | 83% | 9983 |
-| Multimodal | 86 | 7.2/mo | 100% | 100 |
-| Argumentation | 147 | 11.4/mo | 93% | 93 |
-| Digital Rhetoric | 92 | 6.9/mo | 90% | 90 |
-| Political Communication | 83 | 6.1/mo | 88% | 88 |
-| Media Communication | 66 | 4.8/mo | 88% | 88 |
+| Multimodal | 88 | 7.2/mo | 99% | 8699 |
+| Argumentation | 344 | 19.1/mo | 67% | 336 |
+| Media Communication | 256 | 13.8/mo | 64% | 282 |
+| Rhetorical Theory | 352 | 18.1/mo | 62% | 272 |
+| Digital Rhetoric | 217 | 11.1/mo | 61% | 271 |
+| Survey | 94 | 4.4/mo | 56% | 177 |
+| Political Communication | 431 | 21.1/mo | 59% | 173 |
+| Discourse Analysis | 208 | 8.6/mo | 50% | 127 |
 | Intercultural | 26 | 1.3/mo | 62% | 62 |
-| Discourse Analysis | 18 | 0.7/mo | 44% | 44 |
-| Survey | 7 | 0.2/mo | 43% | 43 |
+| Computational | 3 | 0.1/mo | 33% | 33 |
 
 ### Trending keywords
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| stance | 91 | 1.14 |
-| multimodal | 34 | 1.14 |
-| misinformation | 26 | 1.14 |
-| metaphor | 20 | 1.14 |
-| propaganda | 12 | 1.14 |
-| pathos | 3 | 1.14 |
-| logos | 2 | 1.14 |
-| narrative | 94 | 1.12 |
+| propaganda | 31 | 1.19 |
+| misinformation | 59 | 1.17 |
+| framing | 223 | 1.12 |
+| stance | 153 | 1.1 |
+| multimodal | 78 | 1.06 |
+| narrative | 250 | 1.05 |
+| public sphere | 39 | 1.04 |
+| metaphor | 85 | 0.99 |
 
 ### Top venues
 
 | Venue | Papers |
 |-------|--------|
+| Routledge eBooks | 63 |
+| Zenodo (CERN European Organization for Nuclear Research) | 40 |
+| SSRN Electronic Journal | 29 |
+| Oxford University Press eBooks | 13 |
+| Springer eBooks | 12 |
+| arXiv | 12 |
 | MED | 10 |
+| Digital Repository (National Repository of Grey Literature) | 10 |
 | Intercultural Rhetoric and Professional Communication | 8 |
-| Argumentation in Context | 6 |
-| Political Communication and Deliberation | 6 |
-| Journalism &amp; Mass Communication Quarterly | 5 |
-| Argumentation Library | 3 |
-| Discourse Approaches to Politics, Society and Culture | 3 |
-| NeurIPS 2026 | 2 |
-| ACL 2026 | 2 |
-| Affect, Emotion, and Rhetorical Persuasion in Mass Communication | 2 |
+| Scholarship at UWindsor (University of Windsor) | 7 |
 
 ### Research gaps (thinnest cells)
 
 | Cell | Papers |
 |------|--------|
-| `survey/review` | 7 |
-| `discourse-analysis/computational-methods` | 8 |
-| `rhetorical-theory/historical` | 10 |
-| `argumentation/empirical` | 10 |
-| `discourse-analysis/empirical` | 10 |
+| `rhetorical-theory/empirical` | 1 |
+| `digital-rhetoric/case-study` | 1 |
+| `multimodal/review` | 1 |
+| `survey/historical` | 1 |
+| `survey/theoretical` | 2 |
 
 *Generated 2026-12 by `scripts/standard_stats.py`.*
 

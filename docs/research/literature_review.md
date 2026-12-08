@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-05  
-**Corpus:** 645 papers across 9 categories
+**Generated:** 2026-12-08  
+**Corpus:** 2,019 papers across 10 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Argumentation & Persuasion | 147 |
-| 2 | Rhetorical Theory & History | 120 |
-| 3 | Digital & Platform Rhetoric | 92 |
-| 4 | Multimodal, Visual & Material Rhetoric | 86 |
-| 5 | Political & Public Communication | 83 |
-| 6 | Media, Journalism & Strategic Communication | 66 |
-| 7 | Intercultural, Organizational & Health Communication | 26 |
-| 8 | Discourse & Conversation Analysis | 18 |
+| 1 | Political & Public Communication | 431 |
+| 2 | Rhetorical Theory & History | 352 |
+| 3 | Argumentation & Persuasion | 344 |
+| 4 | Media, Journalism & Strategic Communication | 256 |
+| 5 | Digital & Platform Rhetoric | 217 |
+| 6 | Discourse & Conversation Analysis | 208 |
+| 7 | Reviews, Meta-Studies & Bibliometrics | 94 |
+| 8 | Multimodal, Visual & Material Rhetoric | 88 |
 
 **Time span:** 1963–2026 (median year 2012)
-**Dominant aspects:** Computational & Corpus-Based (287), Empirical & Experimental (231), Theory & Conceptual (110)
+**Dominant aspects:** Theory & Conceptual (566), Computational & Corpus-Based (484), Reviews & Meta-Analyses (389)
 
 ---
 
@@ -29,15 +29,16 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Rhetorical Theory | 120 | 100 | 1 | +9900% | 83% | 8.3 |
-| Multimodal | 86 | 86 | 0 | — | 100% | 7.2 |
-| Argumentation | 147 | 137 | 0 | — | 93% | 11.4 |
-| Digital Rhetoric | 92 | 83 | 0 | — | 90% | 6.9 |
-| Political Communication | 83 | 73 | 0 | — | 88% | 6.1 |
-| Media Communication | 66 | 58 | 0 | — | 88% | 4.8 |
+| Multimodal | 88 | 87 | 1 | +8600% | 99% | 7.2 |
+| Argumentation | 344 | 229 | 62 | +269% | 67% | 19.1 |
+| Media Communication | 256 | 165 | 52 | +217% | 64% | 13.8 |
+| Rhetorical Theory | 352 | 217 | 70 | +210% | 62% | 18.1 |
+| Digital Rhetoric | 217 | 133 | 43 | +209% | 61% | 11.1 |
+| Survey | 94 | 53 | 24 | +121% | 56% | 4.4 |
+| Political Communication | 431 | 253 | 118 | +114% | 59% | 21.1 |
+| Discourse Analysis | 208 | 103 | 58 | +78% | 50% | 8.6 |
 | Intercultural | 26 | 16 | 0 | — | 62% | 1.3 |
-| Discourse Analysis | 18 | 8 | 0 | — | 44% | 0.7 |
-| Survey | 7 | 3 | 0 | — | 43% | 0.2 |
+| Computational | 3 | 1 | 1 | +0% | 33% | 0.1 |
 
 ---
 
@@ -45,35 +46,35 @@
 
 | Cell | Papers |
 |------|--------:|
-| `survey/review` | 7 |
-| `discourse-analysis/computational-methods` | 8 |
-| `rhetorical-theory/historical` | 10 |
-| `argumentation/empirical` | 10 |
-| `discourse-analysis/empirical` | 10 |
-| `media-communication/empirical` | 10 |
-| `intercultural/empirical` | 26 |
-| `media-communication/computational-methods` | 56 |
+| `rhetorical-theory/empirical` | 1 |
+| `digital-rhetoric/case-study` | 1 |
+| `multimodal/review` | 1 |
+| `survey/historical` | 1 |
+| `survey/theoretical` | 2 |
+| `media-communication/case-study` | 3 |
+| `computational/computational-methods` | 3 |
+| `argumentation/case-study` | 4 |
 
 ---
 
 
 ## Category Insights
 
-### Argumentation & Persuasion (`argumentation`)
+### Political & Public Communication (`political-communication`)
 
-**Corpus size:** 147 papers
+**Corpus size:** 431 papers
 
 **Recent papers:**
 
-- [2026-12] DEBISS-eval: Expert-Annotated Assessment of Brazilian Portuguese Debate Data for LLM Evaluation — https://arxiv.org/abs/2612.01856
-- [2026-12] Speculate Wide, Answer Narrow: Lossless Speculative Tool Execution for Reasoning Agents — https://arxiv.org/abs/2612.00940
-- [2026-11] Beyond Math, Code, and Logic: Do Reasoning Models Transfer to Scientific Argumentation? — https://arxiv.org/abs/2611.27722
+- [2026-12] Labelling Environmental Activists in Media and Political Discourse: A Scoping Review — https://doi.org/10.17605/osf.io/h6234
+- [2026-12] Homonationalism and Right-Wing Political Discourses in the Nordic Countries: Impacts on the LGB — https://doi.org/10.34041/ln.2026.68421
+- [2026-11] When Debate Amplifies Risk: Social-Bias Vulnerabilities in Multi-Agent Safety Deliberation — https://arxiv.org/abs/2611.04289
 
 ---
 
 ### Rhetorical Theory & History (`rhetorical-theory`)
 
-**Corpus size:** 120 papers
+**Corpus size:** 352 papers
 
 **Recent papers:**
 
@@ -83,9 +84,33 @@
 
 ---
 
+### Argumentation & Persuasion (`argumentation`)
+
+**Corpus size:** 344 papers
+
+**Recent papers:**
+
+- [2026-12] DEBISS-eval: Expert-Annotated Assessment of Brazilian Portuguese Debate Data for LLM Evaluation — https://arxiv.org/abs/2612.01856
+- [2026-12] Speculate Wide, Answer Narrow: Lossless Speculative Tool Execution for Reasoning Agents — https://arxiv.org/abs/2612.00940
+- [2026-12] Losing the Argument: The Gender Gap in Elite Persuasion — https://doi.org/10.31235/osf.io/cpx34
+
+---
+
+### Media, Journalism & Strategic Communication (`media-communication`)
+
+**Corpus size:** 256 papers
+
+**Recent papers:**
+
+- [2026-12] LIM-Fuse: Automatic Lexical Hate Speech Detection through Anchor Identification and Multi-Sourc — https://arxiv.org/abs/2612.02832
+- [2026-12] A CONTRASTIVE STUDY OF ENGLISH AND RUSSIAN MEDIA DISCOURSE AND AI-BASED ENGLISH TEACHING FOR JO — https://jiujournal.org/index.php/ijlls/article/view/1516
+- [2026-11] HALTT: A HAte Lexicon Through Time — https://arxiv.org/abs/2611.25862
+
+---
+
 ### Digital & Platform Rhetoric (`digital-rhetoric`)
 
-**Corpus size:** 92 papers
+**Corpus size:** 217 papers
 
 **Recent papers:**
 
@@ -95,39 +120,39 @@
 
 ---
 
+### Discourse & Conversation Analysis (`discourse-analysis`)
+
+**Corpus size:** 208 papers
+
+**Recent papers:**
+
+- [2026-12] Early Depression Detection from Social Media Hierarchical Post-Reply Threads via Longitudinal C — https://arxiv.org/abs/2612.03745
+- [2026-12] Nurse–child communication in a pediatric surgery department: A Foucauldian discourse analysis — https://doi.org/10.1016/j.pedn.2026.11.020
+- [2026-12] Linguistic Accessibility and Access to Justice: A Discourse Analysis of Public-Facing Legal Com — https://doi.org/10.5281/zenodo.24708096
+
+---
+
+### Reviews, Meta-Studies & Bibliometrics (`survey`)
+
+**Corpus size:** 94 papers
+
+**Recent papers:**
+
+- [2026-11] Use of Information and Communication Technologies and mental health among university students:  — https://doi.org/10.37766/inplasy2026.11.0091
+- [2026-11] Systematic review of the influence of environmental communication on pro-environmental behavior — https://doi.org/10.1007/s43621-026-04816-z
+- [2026-10] Systematic Reviews in Communication Research: An Inventory of Methodological Practices — https://doi.org/10.5281/zenodo.23536427
+
+---
+
 ### Multimodal, Visual & Material Rhetoric (`multimodal`)
 
-**Corpus size:** 86 papers
+**Corpus size:** 88 papers
 
 **Recent papers:**
 
 - [2026-12] The Temporal-Semantic Graph: Topological Modeling of Narrative Evolution in Political Discourse — https://arxiv.org/abs/2612.01877
 - [2026-12] Plurality, Framing, and Evidence Boundaries in AI-Generated Museum Interpretation: A Qwen3-VL D — https://arxiv.org/abs/2612.01246
 - [2026-11] Once Upon a Bias: Gender Stereotyping in LLM-Generated Children's Stories — https://arxiv.org/abs/2611.24156
-
----
-
-### Political & Public Communication (`political-communication`)
-
-**Corpus size:** 83 papers
-
-**Recent papers:**
-
-- [2026-11] When Debate Amplifies Risk: Social-Bias Vulnerabilities in Multi-Agent Safety Deliberation — https://arxiv.org/abs/2611.04289
-- [2026-11] Climate Change in the European Political Debate: Testing the Incongruence between Elite Agendas — https://arxiv.org/abs/2611.37596
-- [2026-11] Asymmetric rhetorical strategies drive partisanship in television news — https://arxiv.org/abs/2611.25140
-
----
-
-### Media, Journalism & Strategic Communication (`media-communication`)
-
-**Corpus size:** 66 papers
-
-**Recent papers:**
-
-- [2026-12] LIM-Fuse: Automatic Lexical Hate Speech Detection through Anchor Identification and Multi-Sourc — https://arxiv.org/abs/2612.02832
-- [2026-11] HALTT: A HAte Lexicon Through Time — https://arxiv.org/abs/2611.25862
-- [2026-11] Joint Detection of Constructive Speech, Hate Speech and Agreement in Online Conversations — https://arxiv.org/abs/2611.32889
 
 ---
 
@@ -143,27 +168,15 @@
 
 ---
 
-### Discourse & Conversation Analysis (`discourse-analysis`)
+### Computational & Corpus Rhetoric (`computational`)
 
-**Corpus size:** 18 papers
-
-**Recent papers:**
-
-- [2026-12] Early Depression Detection from Social Media Hierarchical Post-Reply Threads via Longitudinal C — https://arxiv.org/abs/2612.03745
-- [2026-10] The Bundesrat corpus: A dataset of political discourse in the German Federal Council — https://arxiv.org/abs/2611.33173
-- [2026-10] How Do People Challenge Racial Stereotypes Online? Counter-Story Detection Across Reddit Commun — https://arxiv.org/abs/2610.04803
-
----
-
-### Reviews, Meta-Studies & Bibliometrics (`survey`)
-
-**Corpus size:** 7 papers
+**Corpus size:** 3 papers
 
 **Recent papers:**
 
-- [2026-11] Use of Information and Communication Technologies and mental health among university students:  — https://doi.org/10.37766/inplasy2026.11.0091
-- [2025-12] Review for "The impact of uncertainty communication on trust in its sources: a systematic revie — https://doi.org/10.1098/rsos.251896/v1/review1
-- [2025-12] Decision letter for "The impact of uncertainty communication on trust in its sources: a systema — https://doi.org/10.1098/rsos.251896/v1/decision1
+- [2026-04] AI-Generated Advertising Corpus: Ethos, Pathos, Logos Analysis Dataset — 50 Texts Across 5 Prod — https://doi.org/10.5281/zenodo.19471421
+- [2025-08] المعالجة الحاسوبية لأسلوب الشرط في اللغة العربية: بناء نموذج آلي لاكتشافه وتحليله دلاليًّا Comp — https://doi.org/10.21608/jfla.2025.404404.1634
+- [2024-10] David West Brown and Danielle Zawodny Wetzel, editors. Corpora and Rhetorically Informed Text A — https://doi.org/10.24197/ersjes.45.2024.296-300
 
 ---
 
