@@ -1,0 +1,835 @@
+{
+  "count": 45,
+  "concepts": [
+    {
+      "term": "rhetoric",
+      "kind": "curated",
+      "seed": true,
+      "df": 477,
+      "match": {
+        "type": "text",
+        "forms": [
+          "rhetoric"
+        ]
+      },
+      "papers": 477,
+      "top_cells": [
+        "rhetorical-theory/historical",
+        "rhetorical-theory/theoretical",
+        "digital-rhetoric/theoretical",
+        "digital-rhetoric/review"
+      ]
+    },
+    {
+      "term": "Political & Public Communication",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 427,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "political-communication"
+      },
+      "top_cells": [
+        "political-communication/theoretical",
+        "political-communication/empirical",
+        "political-communication/review",
+        "political-communication/computational-methods"
+      ],
+      "papers": 427
+    },
+    {
+      "term": "discourse analysis",
+      "kind": "curated",
+      "seed": true,
+      "df": 382,
+      "match": {
+        "type": "text",
+        "forms": [
+          "discourse analysis"
+        ]
+      },
+      "papers": 382,
+      "top_cells": [
+        "discourse-analysis/theoretical",
+        "discourse-analysis/review",
+        "political-communication/theoretical",
+        "discourse-analysis/computational-methods"
+      ]
+    },
+    {
+      "term": "persuasion",
+      "kind": "curated",
+      "seed": true,
+      "df": 363,
+      "match": {
+        "type": "text",
+        "forms": [
+          "persuasion"
+        ]
+      },
+      "papers": 363,
+      "top_cells": [
+        "argumentation/theoretical",
+        "rhetorical-theory/theoretical",
+        "argumentation/review",
+        "rhetorical-theory/historical"
+      ]
+    },
+    {
+      "term": "Rhetorical Theory & History",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 352,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "rhetorical-theory"
+      },
+      "top_cells": [
+        "rhetorical-theory/theoretical",
+        "rhetorical-theory/historical",
+        "rhetorical-theory/review",
+        "rhetorical-theory/computational-methods"
+      ],
+      "papers": 352
+    },
+    {
+      "term": "Argumentation & Persuasion",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 344,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "argumentation"
+      },
+      "top_cells": [
+        "argumentation/computational-methods",
+        "argumentation/review",
+        "argumentation/theoretical",
+        "argumentation/historical"
+      ],
+      "papers": 344
+    },
+    {
+      "term": "framing",
+      "kind": "curated",
+      "seed": true,
+      "df": 297,
+      "match": {
+        "type": "text",
+        "forms": [
+          "framing"
+        ]
+      },
+      "papers": 297,
+      "top_cells": [
+        "political-communication/theoretical",
+        "political-communication/computational-methods",
+        "political-communication/review",
+        "multimodal/computational-methods"
+      ]
+    },
+    {
+      "term": "Media, Journalism & Strategic Communication",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 253,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "media-communication"
+      },
+      "top_cells": [
+        "media-communication/computational-methods",
+        "media-communication/theoretical",
+        "media-communication/review",
+        "media-communication/empirical"
+      ],
+      "papers": 253
+    },
+    {
+      "term": "political communication",
+      "kind": "curated",
+      "seed": true,
+      "df": 246,
+      "match": {
+        "type": "text",
+        "forms": [
+          "political communication"
+        ]
+      },
+      "papers": 246,
+      "top_cells": [
+        "political-communication/theoretical",
+        "political-communication/review",
+        "political-communication/computational-methods",
+        "political-communication/empirical"
+      ]
+    },
+    {
+      "term": "Digital & Platform Rhetoric",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 216,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "digital-rhetoric"
+      },
+      "top_cells": [
+        "digital-rhetoric/empirical",
+        "digital-rhetoric/theoretical",
+        "digital-rhetoric/review",
+        "digital-rhetoric/historical"
+      ],
+      "papers": 216
+    },
+    {
+      "term": "narrative",
+      "kind": "curated",
+      "seed": true,
+      "df": 209,
+      "match": {
+        "type": "text",
+        "forms": [
+          "narrative"
+        ]
+      },
+      "papers": 209,
+      "top_cells": [
+        "multimodal/computational-methods",
+        "rhetorical-theory/historical",
+        "political-communication/theoretical",
+        "rhetorical-theory/theoretical"
+      ]
+    },
+    {
+      "term": "Discourse & Conversation Analysis",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 206,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "discourse-analysis"
+      },
+      "top_cells": [
+        "discourse-analysis/theoretical",
+        "discourse-analysis/review",
+        "discourse-analysis/computational-methods",
+        "discourse-analysis/empirical"
+      ],
+      "papers": 206
+    },
+    {
+      "term": "media discourse",
+      "kind": "curated",
+      "seed": true,
+      "df": 196,
+      "match": {
+        "type": "text",
+        "forms": [
+          "media discourse"
+        ]
+      },
+      "papers": 196,
+      "top_cells": [
+        "media-communication/theoretical",
+        "media-communication/computational-methods",
+        "media-communication/review",
+        "media-communication/empirical"
+      ]
+    },
+    {
+      "term": "deliberation",
+      "kind": "curated",
+      "seed": true,
+      "df": 194,
+      "match": {
+        "type": "text",
+        "forms": [
+          "deliberation"
+        ]
+      },
+      "papers": 194,
+      "top_cells": [
+        "political-communication/theoretical",
+        "political-communication/empirical",
+        "political-communication/review",
+        "political-communication/historical"
+      ]
+    },
+    {
+      "term": "argumentation",
+      "kind": "curated",
+      "seed": true,
+      "df": 172,
+      "match": {
+        "type": "text",
+        "forms": [
+          "argumentation"
+        ]
+      },
+      "papers": 172,
+      "top_cells": [
+        "argumentation/computational-methods",
+        "argumentation/theoretical",
+        "argumentation/review",
+        "rhetorical-theory/historical"
+      ]
+    },
+    {
+      "term": "rhetorical theory",
+      "kind": "curated",
+      "seed": true,
+      "df": 161,
+      "match": {
+        "type": "text",
+        "forms": [
+          "rhetorical theory"
+        ]
+      },
+      "papers": 161,
+      "top_cells": [
+        "rhetorical-theory/theoretical",
+        "rhetorical-theory/historical",
+        "rhetorical-theory/computational-methods",
+        "rhetorical-theory/review"
+      ]
+    },
+    {
+      "term": "audience",
+      "kind": "curated",
+      "seed": true,
+      "df": 149,
+      "match": {
+        "type": "text",
+        "forms": [
+          "audience"
+        ]
+      },
+      "papers": 149,
+      "top_cells": [
+        "rhetorical-theory/historical",
+        "rhetorical-theory/theoretical",
+        "political-communication/theoretical",
+        "media-communication/review"
+      ]
+    },
+    {
+      "term": "ethos",
+      "kind": "curated",
+      "seed": true,
+      "df": 93,
+      "match": {
+        "type": "text",
+        "forms": [
+          "ethos"
+        ]
+      },
+      "papers": 93,
+      "top_cells": [
+        "rhetorical-theory/historical",
+        "rhetorical-theory/theoretical",
+        "argumentation/theoretical",
+        "rhetorical-theory/computational-methods"
+      ]
+    },
+    {
+      "term": "Reviews, Meta-Studies & Bibliometrics",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 92,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "survey"
+      },
+      "top_cells": [
+        "survey/review",
+        "survey/theoretical",
+        "survey/historical"
+      ],
+      "papers": 92
+    },
+    {
+      "term": "digital rhetoric",
+      "kind": "curated",
+      "seed": true,
+      "df": 92,
+      "match": {
+        "type": "text",
+        "forms": [
+          "digital rhetoric"
+        ]
+      },
+      "papers": 92,
+      "top_cells": [
+        "digital-rhetoric/theoretical",
+        "digital-rhetoric/review",
+        "digital-rhetoric/historical",
+        "digital-rhetoric/computational-methods"
+      ]
+    },
+    {
+      "term": "Multimodal, Visual & Material Rhetoric",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 88,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "multimodal"
+      },
+      "top_cells": [
+        "multimodal/computational-methods",
+        "multimodal/review"
+      ],
+      "papers": 88
+    },
+    {
+      "term": "metaphor",
+      "kind": "curated",
+      "seed": true,
+      "df": 84,
+      "match": {
+        "type": "text",
+        "forms": [
+          "metaphor"
+        ]
+      },
+      "papers": 84,
+      "top_cells": [
+        "multimodal/computational-methods",
+        "political-communication/computational-methods",
+        "political-communication/theoretical",
+        "rhetorical-theory/historical"
+      ]
+    },
+    {
+      "term": "stance",
+      "kind": "curated",
+      "seed": true,
+      "df": 82,
+      "match": {
+        "type": "text",
+        "forms": [
+          "stance"
+        ]
+      },
+      "papers": 82,
+      "top_cells": [
+        "argumentation/computational-methods",
+        "rhetorical-theory/theoretical",
+        "digital-rhetoric/empirical",
+        "discourse-analysis/computational-methods"
+      ]
+    },
+    {
+      "term": "pathos",
+      "kind": "curated",
+      "seed": true,
+      "df": 80,
+      "match": {
+        "type": "text",
+        "forms": [
+          "pathos"
+        ]
+      },
+      "papers": 80,
+      "top_cells": [
+        "rhetorical-theory/historical",
+        "rhetorical-theory/theoretical",
+        "rhetorical-theory/computational-methods",
+        "argumentation/theoretical"
+      ]
+    },
+    {
+      "term": "misinformation",
+      "kind": "curated",
+      "seed": true,
+      "df": 78,
+      "match": {
+        "type": "text",
+        "forms": [
+          "misinformation"
+        ]
+      },
+      "papers": 78,
+      "top_cells": [
+        "political-communication/theoretical",
+        "digital-rhetoric/empirical",
+        "political-communication/empirical",
+        "survey/review"
+      ]
+    },
+    {
+      "term": "logos",
+      "kind": "curated",
+      "seed": true,
+      "df": 75,
+      "match": {
+        "type": "text",
+        "forms": [
+          "logos"
+        ]
+      },
+      "papers": 75,
+      "top_cells": [
+        "rhetorical-theory/historical",
+        "rhetorical-theory/theoretical",
+        "argumentation/theoretical",
+        "rhetorical-theory/review"
+      ]
+    },
+    {
+      "term": "classical rhetoric",
+      "kind": "curated",
+      "seed": true,
+      "df": 63,
+      "match": {
+        "type": "text",
+        "forms": [
+          "classical rhetoric"
+        ]
+      },
+      "papers": 63,
+      "top_cells": [
+        "rhetorical-theory/historical",
+        "rhetorical-theory/computational-methods",
+        "rhetorical-theory/theoretical"
+      ]
+    },
+    {
+      "term": "hate speech",
+      "kind": "curated",
+      "seed": true,
+      "df": 62,
+      "match": {
+        "type": "text",
+        "forms": [
+          "hate speech"
+        ]
+      },
+      "papers": 62,
+      "top_cells": [
+        "media-communication/computational-methods",
+        "media-communication/theoretical",
+        "rhetorical-theory/theoretical",
+        "digital-rhetoric/empirical"
+      ]
+    },
+    {
+      "term": "public sphere",
+      "kind": "curated",
+      "seed": true,
+      "df": 50,
+      "match": {
+        "type": "text",
+        "forms": [
+          "public sphere"
+        ]
+      },
+      "papers": 50,
+      "top_cells": [
+        "political-communication/theoretical",
+        "political-communication/review",
+        "political-communication/historical",
+        "political-communication/empirical"
+      ]
+    },
+    {
+      "term": "identification",
+      "kind": "curated",
+      "seed": true,
+      "df": 45,
+      "match": {
+        "type": "text",
+        "forms": [
+          "identification"
+        ]
+      },
+      "papers": 45,
+      "top_cells": [
+        "media-communication/computational-methods",
+        "political-communication/computational-methods",
+        "argumentation/computational-methods",
+        "multimodal/computational-methods"
+      ]
+    },
+    {
+      "term": "propaganda",
+      "kind": "curated",
+      "seed": true,
+      "df": 42,
+      "match": {
+        "type": "text",
+        "forms": [
+          "propaganda"
+        ]
+      },
+      "papers": 42,
+      "top_cells": [
+        "media-communication/computational-methods",
+        "political-communication/theoretical",
+        "rhetorical-theory/theoretical",
+        "media-communication/theoretical"
+      ]
+    },
+    {
+      "term": "health communication",
+      "kind": "curated",
+      "seed": true,
+      "df": 29,
+      "match": {
+        "type": "text",
+        "forms": [
+          "health communication"
+        ]
+      },
+      "papers": 29,
+      "top_cells": [
+        "survey/review",
+        "discourse-analysis/theoretical",
+        "discourse-analysis/computational-methods",
+        "rhetorical-theory/theoretical"
+      ]
+    },
+    {
+      "term": "Intercultural, Organizational & Health Communication",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 26,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "intercultural"
+      },
+      "top_cells": [
+        "intercultural/empirical"
+      ],
+      "papers": 26
+    },
+    {
+      "term": "argument mining",
+      "kind": "curated",
+      "seed": true,
+      "df": 23,
+      "match": {
+        "type": "text",
+        "forms": [
+          "argument mining"
+        ]
+      },
+      "papers": 23,
+      "top_cells": [
+        "argumentation/computational-methods",
+        "argumentation/review"
+      ]
+    },
+    {
+      "term": "strategic communication",
+      "kind": "curated",
+      "seed": true,
+      "df": 23,
+      "match": {
+        "type": "text",
+        "forms": [
+          "strategic communication"
+        ]
+      },
+      "papers": 23,
+      "top_cells": [
+        "survey/review",
+        "discourse-analysis/theoretical",
+        "media-communication/empirical",
+        "rhetorical-theory/theoretical"
+      ]
+    },
+    {
+      "term": "intercultural communication",
+      "kind": "curated",
+      "seed": true,
+      "df": 17,
+      "match": {
+        "type": "text",
+        "forms": [
+          "intercultural communication"
+        ]
+      },
+      "papers": 17,
+      "top_cells": [
+        "discourse-analysis/theoretical",
+        "intercultural/empirical",
+        "discourse-analysis/review",
+        "digital-rhetoric/empirical"
+      ]
+    },
+    {
+      "term": "platform rhetoric",
+      "kind": "curated",
+      "seed": true,
+      "df": 12,
+      "match": {
+        "type": "text",
+        "forms": [
+          "platform rhetoric"
+        ]
+      },
+      "papers": 12,
+      "top_cells": [
+        "digital-rhetoric/review",
+        "digital-rhetoric/empirical",
+        "digital-rhetoric/theoretical",
+        "digital-rhetoric/computational-methods"
+      ]
+    },
+    {
+      "term": "visual rhetoric",
+      "kind": "curated",
+      "seed": true,
+      "df": 9,
+      "match": {
+        "type": "text",
+        "forms": [
+          "visual rhetoric"
+        ]
+      },
+      "papers": 9,
+      "top_cells": [
+        "rhetorical-theory/theoretical",
+        "rhetorical-theory/historical",
+        "rhetorical-theory/computational-methods",
+        "digital-rhetoric/historical"
+      ]
+    },
+    {
+      "term": "conversation analysis",
+      "kind": "curated",
+      "seed": true,
+      "df": 8,
+      "match": {
+        "type": "text",
+        "forms": [
+          "conversation analysis"
+        ]
+      },
+      "papers": 8,
+      "top_cells": [
+        "discourse-analysis/empirical",
+        "discourse-analysis/computational-methods",
+        "discourse-analysis/theoretical",
+        "discourse-analysis/case-study"
+      ]
+    },
+    {
+      "term": "multimodal communication",
+      "kind": "curated",
+      "seed": true,
+      "df": 8,
+      "match": {
+        "type": "text",
+        "forms": [
+          "multimodal communication"
+        ]
+      },
+      "papers": 8,
+      "top_cells": [
+        "discourse-analysis/theoretical",
+        "rhetorical-theory/historical",
+        "argumentation/review",
+        "discourse-analysis/empirical"
+      ]
+    },
+    {
+      "term": "corpus linguistics",
+      "kind": "curated",
+      "seed": true,
+      "df": 7,
+      "match": {
+        "type": "text",
+        "forms": [
+          "corpus linguistics"
+        ]
+      },
+      "papers": 7,
+      "top_cells": [
+        "media-communication/computational-methods",
+        "discourse-analysis/computational-methods",
+        "political-communication/computational-methods"
+      ]
+    },
+    {
+      "term": "science communication",
+      "kind": "curated",
+      "seed": true,
+      "df": 7,
+      "match": {
+        "type": "text",
+        "forms": [
+          "science communication"
+        ]
+      },
+      "papers": 7,
+      "top_cells": [
+        "survey/review",
+        "media-communication/empirical",
+        "rhetorical-theory/historical",
+        "argumentation/historical"
+      ]
+    },
+    {
+      "term": "organizational communication",
+      "kind": "curated",
+      "seed": true,
+      "df": 6,
+      "match": {
+        "type": "text",
+        "forms": [
+          "organizational communication"
+        ]
+      },
+      "papers": 6,
+      "top_cells": [
+        "discourse-analysis/review",
+        "survey/review",
+        "intercultural/empirical",
+        "discourse-analysis/empirical"
+      ]
+    },
+    {
+      "term": "computational rhetoric",
+      "kind": "curated",
+      "seed": true,
+      "df": 4,
+      "match": {
+        "type": "text",
+        "forms": [
+          "computational rhetoric"
+        ]
+      },
+      "papers": 4,
+      "top_cells": [
+        "computational/computational-methods",
+        "digital-rhetoric/computational-methods"
+      ]
+    },
+    {
+      "term": "Computational & Corpus Rhetoric",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 3,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "computational"
+      },
+      "top_cells": [
+        "computational/computational-methods"
+      ],
+      "papers": 3
+    }
+  ]
+}
