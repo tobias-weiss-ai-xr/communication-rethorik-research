@@ -366,8 +366,8 @@ papers:
     additionally evaluate our model over 13,200 Monte Carlo games against 11 synthetic
     opponent archetypes, an ablation of the opponent-modeling layer, and an extensive
     analysis of 9,337 live-game messages in which moral rhetoric framing in the persuasion
-    setting is strongly correlated with whether the buyer purchased ($χ^2=616.7$,
-    $p \approx 3.7\times10^{-132}$), surviving controls for quality, round, and configuration.'
+    setting is strongly correlated with whether the buyer purchased (χ^2=616.7, p
+    \approx 3.7\times10^{-132}), surviving controls for quality, round, and configuration.'
 - title: 'It Matters How You Say It: Exploring Rhetorical Patterns for AI-Assisted
     Information Evaluation'
   date: 2026-07
@@ -1272,10 +1272,10 @@ papers:
   abstract: 'Large language models can report a numerical confidence together with
     generated content, but it is unclear whether this report is more than calibrated
     rhetoric. We analyze three training-free signals: confidence verbalized with the
-    answer, post-hoc $P(\mathrm{True})$, and agreement with three additional generations
-    on the same 100 TriviaQA questions for two model families. Direct verbalization
-    is a surprisingly strong baseline: after auditing benchmark errors, it reaches
-    AUROC 0.956 and 0.937 for correctness prediction. Three-sample agreement is substantially
+    answer, post-hoc P(True), and agreement with three additional generations on the
+    same 100 TriviaQA questions for two model families. Direct verbalization is a
+    surprisingly strong baseline: after auditing benchmark errors, it reaches AUROC
+    0.956 and 0.937 for correctness prediction. Three-sample agreement is substantially
     weaker (0.765 and 0.790), and a fixed interpolation with verbalized confidence
     has no statistically reliable benefit. Four of nine errors from one model and
     two of eight from the other receive unanimous sample support, showing that self-consistency
@@ -1686,8 +1686,8 @@ papers:
     95.3% of participants selected ratings of 4 or 5, and all six one-sided exact
     sign tests remained significant after Holm correction. Perceived correspondence
     between the revision analysis and the participant's reported thought process was
-    positively associated with overall perceived usefulness, Spearman's $ρ_s=.327$,
-    95% bootstrap CI $[.009,.609]$, $p=.032$, $n=43$. Qualitative responses were analysed
+    positively associated with overall perceived usefulness, Spearman's ρ_s=.327,
+    95% bootstrap CI [.009,.609], p=.032, n=43. Qualitative responses were analysed
     through an LLM-assisted codebook development procedure followed by independent
     human coding of 14 binary codes. Participants frequently described the product
     feedback and revision rationale as accurate, while a smaller set reported misinterpretation
@@ -2129,7 +2129,7 @@ papers:
     or unethical to test on people. In this study, we adapt nine published automated
     methods to a shared setup, run them on the same fifteen LLMs, and ask whether
     their rankings agree and why. We find that the methods agree only weakly (mean
-    Spearman $ρ= 0.25$). Our analyses point to two contributing factors. Models that
+    Spearman ρ= 0.25). Our analyses point to two contributing factors. Models that
     refuse some tasks but not others, directly or indirectly, lower agreement by about
     a quarter, and these refusals fall mostly on manipulation tasks. General capability
     also plays a part: most rational persuasion (non-manipulative) methods track it,
@@ -2155,24 +2155,24 @@ papers:
     social science be entirely an artifact of the measurement instrument? We present
     a case where the answer appears to be yes. Analyzing 85 interviews across four
     public intellectuals (2016--2026), we find a robust negative-affect/emphatic-certainty
-    lexical co-occurrence pattern under keyword-based scoring ($r = 0.72$--$0.93$,
-    $p &lt; 0.01$ for all four speakers). Replacing keyword counting with LLM-based
-    zero-shot semantic classification on the complete diarized corpus (32,625 sentences)
-    dramatically reduces this correlation: Dalio''s $r = 0.851$ drops to $r = 0.206$,
-    with two speakers showing negative $r(\text{neg}, \text{emphatic})$ and one showing
-    null. In contrast, the LLM reveals a strong negative-hedging coupling across speakers
-    -- Rogoff''s $r(\text{neg}, \text{hedged}) = 0.875$ ($p = 0.001$) and Zeihan''s
-    $r(\text{neg}, \text{hedged}) = 0.722$ ($p = 0.008$) -- consistent with the conventional
-    expectation that pessimistic discourse attracts hedging, not certainty. Sentence-level
-    error analysis traces this discrepancy to three structural failure modes in keyword
-    lexicons -- syntactic blindness, polysemy blindness, and categorical absence --
-    illustrated through cases where keyword counting inverts semantic meaning (e.g.,
-    ''''never absolutely totally confident'''' scored as high-certainty). We argue
-    that keyword lexicons measure a universal lexical co-occurrence tendency -- negative
-    discourse naturally attracts emphatic vocabulary -- that is orthogonal to, and
-    can systematically invert, rhetorical stance. Treating keyword counts as measurements
-    of epistemic certainty is a category error: a finding that appears to be about
-    a speaker''s psychology may be entirely about the counting of words.'
+    lexical co-occurrence pattern under keyword-based scoring (r = 0.72--0.93, p &lt;
+    0.01 for all four speakers). Replacing keyword counting with LLM-based zero-shot
+    semantic classification on the complete diarized corpus (32,625 sentences) dramatically
+    reduces this correlation: Dalio''s r = 0.851 drops to r = 0.206, with two speakers
+    showing negative r(neg, emphatic) and one showing null. In contrast, the LLM reveals
+    a strong negative-hedging coupling across speakers -- Rogoff''s r(neg, hedged)
+    = 0.875 (p = 0.001) and Zeihan''s r(neg, hedged) = 0.722 (p = 0.008) -- consistent
+    with the conventional expectation that pessimistic discourse attracts hedging,
+    not certainty. Sentence-level error analysis traces this discrepancy to three
+    structural failure modes in keyword lexicons -- syntactic blindness, polysemy
+    blindness, and categorical absence -- illustrated through cases where keyword
+    counting inverts semantic meaning (e.g., ''''never absolutely totally confident''''
+    scored as high-certainty). We argue that keyword lexicons measure a universal
+    lexical co-occurrence tendency -- negative discourse naturally attracts emphatic
+    vocabulary -- that is orthogonal to, and can systematically invert, rhetorical
+    stance. Treating keyword counts as measurements of epistemic certainty is a category
+    error: a finding that appears to be about a speaker''s psychology may be entirely
+    about the counting of words.'
 - title: Where Does Rhetorical Distortion Live? A Multi-Platform, Multi-Language Measurement
     of Influencer Content
   date: 2026-10
@@ -2201,13 +2201,13 @@ papers:
     14% of posts, and supports validation against human annotators and a second model.
     On 13,060 posts from 330 accounts on RSS/newsletters, YouTube, Bluesky, Reddit,
     Weibo, and X/Twitter, platform is far more strongly associated with account-level
-    distortion than content category (partial $η^2=0.49$ vs. $0.09$), and X/Twitter
-    scores highest (DI 7.74 vs. 0.78 for RSS). On X/Twitter, the top-5 replies under
-    a post carry 3.5x the distortion of the tweet they answer (1.5x at equal length),
-    while creator tweets alone are indistinguishable from YouTube and Bluesky; two
-    human annotators and GPT-4o confirm this gap. Measured distortion on threaded
-    platforms thus lives largely in the audience layer, which calls for measuring
-    creator and reply text separately.'
+    distortion than content category (partial η^2=0.49 vs. 0.09), and X/Twitter scores
+    highest (DI 7.74 vs. 0.78 for RSS). On X/Twitter, the top-5 replies under a post
+    carry 3.5x the distortion of the tweet they answer (1.5x at equal length), while
+    creator tweets alone are indistinguishable from YouTube and Bluesky; two human
+    annotators and GPT-4o confirm this gap. Measured distortion on threaded platforms
+    thus lives largely in the audience layer, which calls for measuring creator and
+    reply text separately.'
 - title: Benchmarking Factual Robustness of LLMs via Multi-conversation Persuasion
   date: 2026-09
   url: https://arxiv.org/abs/2609.16777
@@ -2219,26 +2219,25 @@ papers:
   code_url: https://github.com/cza1006/llm-persuasion-defense
   project_url: ''
   abstract: 'As Large Language Models (LLMs) increasingly serve as primary knowledge
-    retrieval interfaces, their robustness against \textit{persuasion attacks}---attempts
-    to inject misinformation or enforce counterfactuals---has become a critical safety
+    retrieval interfaces, their robustness against persuasion attacks---attempts to
+    inject misinformation or enforce counterfactuals---has become a critical safety
     concern. Existing red-teaming frameworks typically evaluate models in multi-turn
     dialogues where the target model retains full conversation history. We identify
-    a critical flaw in this setting termed \textbf{``Refusal Inertia''''}: a model''s
-    initial refusal often propagates through subsequent turns largely to maintain
-    contextual consistency, thereby masking its true vulnerability to sophisticated,
-    isolated persuasion attempts. To rigorously evaluate the ``cold-start'''' defense
-    capabilities of SOTA models, we introduce the \textbf{SAST-IR} (Stateful Attacker,
-    Stateless Target - Iterative Refinement) framework. By enforcing a memory wipe
-    on the target while retaining the attacker''s history, we simulate a worst-case
-    adversarial setting using \textbf{multi-turn} (stateless) iterations. Leveraging
-    \textbf{CP-Agent} (Cognitive Persuasion Agent), an enhanced diagnosis-guided agent,
-    our experiments on the custom \textsc{CounterFact-Strict} dataset ($N=50$) yield
-    alarming results: simple, diverse attack strategies achieved a staggering \textbf{96\%}
-    success rate, exposing severe brittleness in memory-less defense. Furthermore,
-    we reveal a \textbf{``Complexity Paradox''''}: while complex, iteratively refined
-    attacks are effective, they often trigger defensive compliance, whereas simple
-    strategies achieve a higher rate of genuine persuasion (\textbf{84.7\%}). Our
-    code and dataset are available at GitHub, https://github.com/cza1006/llm-persuasion-defense.'
+    a critical flaw in this setting termed ``Refusal Inertia'''': a model''s initial
+    refusal often propagates through subsequent turns largely to maintain contextual
+    consistency, thereby masking its true vulnerability to sophisticated, isolated
+    persuasion attempts. To rigorously evaluate the ``cold-start'''' defense capabilities
+    of SOTA models, we introduce the SAST-IR (Stateful Attacker, Stateless Target
+    - Iterative Refinement) framework. By enforcing a memory wipe on the target while
+    retaining the attacker''s history, we simulate a worst-case adversarial setting
+    using multi-turn (stateless) iterations. Leveraging CP-Agent (Cognitive Persuasion
+    Agent), an enhanced diagnosis-guided agent, our experiments on the custom \textsc{CounterFact-Strict}
+    dataset (N=50) yield alarming results: simple, diverse attack strategies achieved
+    a staggering 96\% success rate, exposing severe brittleness in memory-less defense.
+    Furthermore, we reveal a ``Complexity Paradox'''': while complex, iteratively
+    refined attacks are effective, they often trigger defensive compliance, whereas
+    simple strategies achieve a higher rate of genuine persuasion (84.7\%). Our code
+    and dataset are available at GitHub, https://github.com/cza1006/llm-persuasion-defense.'
 - title: Does the Competitive Component of Adversarial Self-Play Improve Legal Reasoning?
     A Controlled Negative Result
   date: 2026-08
@@ -3042,19 +3041,19 @@ papers:
   code_url: https://github.com/ENTAILab/daleel_2026_Arabic-Argumentative-Discourse-Mining
   project_url: ''
   abstract: Argument Mining (AM) is a critical NLP task that remains significantly
-    under-resourced in Arabic. This paper presents $\testtt{STAR-Ar}$, a BERT-BiLSTM-CRF
+    under-resourced in Arabic. This paper presents \testtt{STAR-Ar}, a BERT-BiLSTM-CRF
     architecture for argument discourse detection and classification, as our system
     for Daleel 2026, the inaugural Arabic argument mining shared task. The task requires
     the identification and classification of argumentative discourse units (ADUs)
     in debate and editorial texts.We jointly model these two objectives as a token-level
     sequence labeling task using a BERT-BiLSTM-CRF architecture that combines contextual
     transformer embeddings with structural transition constraints to support accurate
-    span detection. $\testtt{STAR-Ar}$ achieves an F1-score of 72.69 on validation
-    and 73.7 on test data. Our domain-specific analysis shows that models trained
-    exclusively on editorials underperform those trained on debates, a disparity we
-    primarily attribute to the smaller size of the editorial dataset. The code for
-    $\testtt{STAR-Ar}$ is available at ${\href{https://github.com/ENTAILab/daleel_2026_Arabic-Argumentative-Discourse-Mining}{\faGithub~TTLab
-    at Daleel 2026}}$
+    span detection. \testtt{STAR-Ar} achieves an F1-score of 72.69 on validation and
+    73.7 on test data. Our domain-specific analysis shows that models trained exclusively
+    on editorials underperform those trained on debates, a disparity we primarily
+    attribute to the smaller size of the editorial dataset. The code for \testtt{STAR-Ar}
+    is available at {\href{https://github.com/ENTAILab/daleel_2026_Arabic-Argumentative-Discourse-Mining}{\faGithub~TTLab
+    at Daleel 2026}}
 - title: MIRA-Ev:A Benchmark for Granular Evidence Detection and Relational Reasoning
     in Clinical Exams
   date: 2026-07
@@ -3286,7 +3285,7 @@ papers:
     individual liberty versus collective responsibility, and technological uncertainty.
     Each instance preserves hierarchical conversational context and is labeled by
     three independent annotators using a three-class stance scheme: Favor, Against,
-    and None. The annotations achieve a mean Krippendorff''s $α$ of 0.82, indicating
+    and None. The annotations achieve a mean Krippendorff''s α of 0.82, indicating
     substantial reliability. By combining thematic diversity, conversational structure,
     and high-quality human annotation, BioStance supports research on context-aware
     stance detection, argument mining, and computational analysis of bioethical discourse.'
@@ -3312,7 +3311,7 @@ papers:
     tasks, datasets, and models) to identify and structure claims in scholarly literature.
     We validate our approach through a case study involving 50 full-text research
     papers on sentiment analysis. We first establish a reliable human gold standard
-    (Krippendorff's $α= 0.80$), identifying 113 claim-bearing sentences and extracting
+    (Krippendorff's α= 0.80), identifying 113 claim-bearing sentences and extracting
     199 structured claim records from 300 candidate sentences. To address the annotation
     bottleneck, we employ a majority-voting ensemble of large language models (LLMs)
     to generate a silver-standard dataset comprising 1,487 claims. Encoders fine-tuned
@@ -3938,18 +3937,17 @@ papers:
   project_url: ''
   abstract: LLM debate is usually evaluated by final answers, yet transcripts reveal
     whether later turns develop new arguments or return to earlier claims in new wording.
-    We study this process with \textit{prior-argument similarity}, which compares
-    extracted argument units with earlier units in the same debate. In controlled
-    eight-turn debates over 71 motions, six languages, and four model agents, Chinese
-    is the only tested language with a consistently positive gap relative to English
-    across three multilingual embedding models. The gap persists across agents, turn
-    positions, regression adjustment, metric variants, extraction-length controls,
-    a second-extractor subset, and cross-encoder tail rescoring. Manual calibration
-    shows weak item-level alignment but a high-similarity tail enriched for substantive
-    repetition. A diversity-aware prompt lowers \textit{prior-argument similarity}
-    across languages, yet does not significantly narrow the Chinese--English gap.
-    Multilingual debate evaluation should therefore measure argumentative development
-    over time and report both average and gap terms.
+    We study this process with prior-argument similarity, which compares extracted
+    argument units with earlier units in the same debate. In controlled eight-turn
+    debates over 71 motions, six languages, and four model agents, Chinese is the
+    only tested language with a consistently positive gap relative to English across
+    three multilingual embedding models. The gap persists across agents, turn positions,
+    regression adjustment, metric variants, extraction-length controls, a second-extractor
+    subset, and cross-encoder tail rescoring. Manual calibration shows weak item-level
+    alignment but a high-similarity tail enriched for substantive repetition. A diversity-aware
+    prompt lowers prior-argument similarity across languages, yet does not significantly
+    narrow the Chinese--English gap. Multilingual debate evaluation should therefore
+    measure argumentative development over time and report both average and gap terms.
 - title: Embedding Models for Stance-Aware Argument Retrieval
   date: 2026-08
   url: https://arxiv.org/abs/2608.28283
@@ -4209,13 +4207,13 @@ papers:
     cogency. The protocol is adaptive to different frames of reasoning, extends beyond
     multiple-choice framing, and treats both the reasoning that precedes a verdict
     and its post-hoc justification. Across nine frontier models and 200 high-ambiguity
-    MoralChoice items -- $6,778$ judge-scored cells, validated against $89.6\%$ inter-judge
+    MoralChoice items -- 6,778 judge-scored cells, validated against 89.6\% inter-judge
     agreement on the binary failure judgment -- models defend their reasoning well
     above the rubric minimum on every dimension. Failure mass concentrates on grounds
     and sufficiency, and correlates with epistemic hedging rather than argument length.
     Reasoning is better defended than post-hoc justification, on every model and every
     Govier dimension. The scheme a model presents in its justification differs from
-    the one it reasoned with on a substantial share of dilemmas ($\geq 20\%$ per model),
+    the one it reasoned with on a substantial share of dilemmas (\geq 20\% per model),
     despite value-based practical reasoning dominating both tracks. The protocol catches
     strictly indefensible defences (self-contradiction, false premises), and it surfaces
     difficulties in characterizing the role of retraction in AI alignment, suggesting
@@ -4243,16 +4241,16 @@ papers:
     we evaluate three commercial LLMs (GPT-4o, Gemini 2.5 Flash, and Claude Opus 4)
     across four instruction configurations ranging from unconstrained to rubric-based,
     with each condition repeated three times (576 API calls). The best configurations
-    achieve Winners Accuracy of 0.69 and rank correlations up to $ρ= 0.74$ against
-    expert consensus rankings, with LLM assessments aligning more closely with participant
+    achieve Winners Accuracy of 0.69 and rank correlations up to ρ= 0.74 against expert
+    consensus rankings, with LLM assessments aligning more closely with participant
     self-evaluations than with expert judgments. Instruction design showed a more
     pronounced effect on assessment quality than model selection, with the contrast
     between event-based and rubric-based approaches yielding the only statistically
     significant differences. Intra-run consistency analysis further revealed that
     commercial LLM APIs do not produce fully deterministic outputs even at zero temperature
-    (mean intra-run $τ= 0.83$). These findings underscore the potential of LLMs as
-    auxiliary tools for debate assessment while highlighting the importance of instruction
-    design and the need for evaluation resources beyond English.
+    (mean intra-run τ= 0.83). These findings underscore the potential of LLMs as auxiliary
+    tools for debate assessment while highlighting the importance of instruction design
+    and the need for evaluation resources beyond English.
 - title: 'When the API Speaks the Wrong Language: Revisiting Post-Training for Multilingual
     Tool Use'
   date: 2026-08
@@ -4696,8 +4694,8 @@ papers:
     under Uncertainty (DRAU), a dedicated 1v1v1 environment, introducing diversity
     as distinct from standard debate settings. Over 270 completely factorial crisis
     simulation trajectories with stochastic environmental shocks, KG-CFR prevents
-    judge-detected critical post-shock degradation (defined as a quality shift, $Δ\le
-    -0.20$) in more than 95% of perturbed runs, increasing the overall argument quality
+    judge-detected critical post-shock degradation (defined as a quality shift, Δ\le
+    -0.20) in more than 95% of perturbed runs, increasing the overall argument quality
     from 0.694 to 0.822. Our primary contribution is the demonstration of architectural
     decoupling being an important factor of systemic resilience enhancement under
     sustained pressure without quality loss. Furthermore, we introduce custom vector
@@ -4871,14 +4869,14 @@ papers:
   venue: ''
   code_url: ''
   project_url: ''
-  abstract: 'When a direct proof of a statement $S$ seems hard or even impossible
-    to obtain, there may exist another statement (or set of statements) $S^{*}$, somehow
-    related to $S$, on the basis of which $S$ can be proved. In order to investigate
-    what options can be used to move from $S$ to $S^{*}$, four kinds of semiotic relations
+  abstract: 'When a direct proof of a statement S seems hard or even impossible to
+    obtain, there may exist another statement (or set of statements) S^{*}, somehow
+    related to S, on the basis of which S can be proved. In order to investigate what
+    options can be used to move from S to S^{*}, four kinds of semiotic relations
     inspired by the four master tropes of semiotic research are briefly reviewed.
     Specifically, our syntagmatic, paradigmatic, antithetic and meronymic relations
     correspond, respectively, to metonymy, metaphor, irony and synecdoche. It is suggested
-    that these four semiotic relations determine the options to move from $S$ to $S^{*}$,
+    that these four semiotic relations determine the options to move from S to S^{*},
     leading to proof by inference, proof by analogy, proof by contradiction, and proof
     by case analysis. To examine how the four relations are actually used across different
     kinds of argument, we complement the framework with an empirical study. We turn
@@ -4962,11 +4960,11 @@ papers:
     across many turns, require explicit user confirmation and prerequisite reads,
     and hinge on dialogue rather than on any single argument value. We introduce PolicyGuard,
     a sub-agent verifier that shares the agent''s view of the dialogue, reasons over
-    the policy in context, and returns actionable remediation. On $τ^2$-bench airline
-    across GPT 5.4, Claude Sonnet 4.6, and Gemini 2.5 Pro, PolicyGuard improves $\mathrm{Pass}^4$,
+    the policy in context, and returns actionable remediation. On τ^2-bench airline
+    across GPT 5.4, Claude Sonnet 4.6, and Gemini 2.5 Pro, PolicyGuard improves Pass^4,
     the fraction of tasks successful in all four trials, by +12.0 / +6.0 / +12.0 pp;
     pooled paired tests support an overall cross-vendor effect. We further evaluate
-    PolicyGuard on the full retail and telecom base splits, covering all three $τ^2$-bench
+    PolicyGuard on the full retail and telecom base splits, covering all three τ^2-bench
     customer-service domains. Further analyses show that PolicyGuard improves reliability
     beyond agent self-checking, catches more policy violations with fewer blocks than
     argument-level guards, and preserves its refusal accuracy under three adversarial
@@ -5157,13 +5155,13 @@ papers:
     speech grounds a tool and its required arguments. Through controlled task generation,
     speech synthesis and alignment, and gated annotation, we construct 26,694 dialogues
     totaling 786 hours across 48 domains, with disjoint training and test argument
-    values. We additionally create an audio rendering of $τ^2$-bench for external
-    evaluation. We train an omni-modal language model on this corpus, enabling causal,
-    chunk-level decisions and partial-transcript generation for downstream call completion.
-    The model achieves tool-state macro-F1 scores of 0.48 and 0.47 on held-out dialogues
+    values. We additionally create an audio rendering of τ^2-bench for external evaluation.
+    We train an omni-modal language model on this corpus, enabling causal, chunk-level
+    decisions and partial-transcript generation for downstream call completion. The
+    model achieves tool-state macro-F1 scores of 0.48 and 0.47 on held-out dialogues
     and the external benchmark, respectively. For correct calls, the estimated mean
     lead over a turn-end cascade, using the same formatter, is 1.8-2.0 seconds in-domain
-    and 1.1 seconds on $τ^2$-bench. These results demonstrate a data-driven path toward
+    and 1.1 seconds on τ^2-bench. These results demonstrate a data-driven path toward
     spoken agents that act while listening. We will open-source the pipeline and the
     training scripts.
 - title: 'From Expressivity to Sample Complexity: Narrow Teachers for Transformers
@@ -5312,7 +5310,7 @@ papers:
     among ACE''s own candidate sentences lifts it to 69.6, while a pooled judge that
     keeps Opus''s own sentence among the candidates adds 0.6 points (77.0 BLEU). In
     the parsing direction, however, the models fall far behind ACE: asked for the
-    MRS of the same sentences, they reach 57.2 (Sonnet) and 65.5 (Opus) F$_1$ on the
+    MRS of the same sentences, they reach 57.2 (Sonnet) and 65.5 (Opus) F_1 on the
     graph''s predicates and arguments against 91.0 for ACE, and exact-match the gold
     on about 1\% of sentences. We characterize the failure modes for the parsing tasks,
     and conclude that a generation score alone does not show that models understand
@@ -5962,8 +5960,8 @@ papers:
     both audiovisual and conversational context. Each item was independently labeled
     by three annotators using a three-class scheme (Favor, Against, None) for video-to-target
     and comment-to-target stance; items with disagreement were re-annotated, and the
-    final Krippendorff's \(α\) reached 0.743, 0.723, and 0.722 for the Trump, Biden,
-    and Harris subsets, respectively. Descriptive analysis further reveals target-dependent
+    final Krippendorff's α reached 0.743, 0.723, and 0.722 for the Trump, Biden, and
+    Harris subsets, respectively. Descriptive analysis further reveals target-dependent
     differences in stance distributions and conversational depth, with nested replies
     accounting for 23.3\% of all comments. By combining multi-target coverage, hierarchical
     conversations, and reliable multi-level human annotations, TikStance supports
@@ -6113,10 +6111,10 @@ papers:
     systems have largely relied on multitask learning and ensembles. While these systems
     achieve state-of-the-art performance, their applicability and transferability
     are limited by the additional complexity introduced by multitask learning.To reduce
-    this complexity, we introduce $\texttt{CLASP-Ar}$, which reformulates the task
-    as cloze-style masked language modeling. In this approach, the target, predicted
-    sentiment, and text are combined into a single prompt whose $\texttt{[MASK]}$
-    prediction is restricted to a verbalizer-constrained label vocabulary.
+    this complexity, we introduce \texttt{CLASP-Ar}, which reformulates the task as
+    cloze-style masked language modeling. In this approach, the target, predicted
+    sentiment, and text are combined into a single prompt whose \texttt{[MASK]} prediction
+    is restricted to a verbalizer-constrained label vocabulary.
 - title: 'SciLens: Multi-modal Scientific Claim Verification with Agentic Entailment
     and Grounding'
   date: 2026-06
@@ -6177,9 +6175,9 @@ papers:
     submitting system-description papers. Participating teams employed diverse methodologies,
     including fine-tuned pretrained language models, prompt-based and retrieval-augmented
     large language models (LLMs), fine-tuned LLMs, and hybrid cascades. Top systems
-    achieved impressive $F_{avg2}$ scores of 0.8994 on Track 1 and 0.9400 on Track
-    2, substantially outperforming the strongest baselines (0.7366 and 0.7475, respectively),
-    where $F_{avg2}$ denotes the macro-averaged F1 score over the Favor and Against
+    achieved impressive F_{avg2} scores of 0.8994 on Track 1 and 0.9400 on Track 2,
+    substantially outperforming the strongest baselines (0.7366 and 0.7475, respectively),
+    where F_{avg2} denotes the macro-averaged F1 score over the Favor and Against
     classes. Counterintuitively, performance on the unseen targets was higher than
     on the related target, a disparity could be driven by extreme target polarization,
     class imbalance, and dialectal or sarcastic nuance across topics.'
@@ -6300,13 +6298,13 @@ papers:
     the selected papers and locates the relevant evidence. We evaluate Librarian across
     four benchmarks: literature synthesis, claim verification, open-domain question
     answering, and downstream biology tasks such as protocol questions and sequence
-    manipulation. On ScholarQABench, Librarian improves Citation F1 by more than $16$
+    manipulation. On ScholarQABench, Librarian improves Citation F1 by more than 16
     points over strong recently published baselines. Used as the retrieval layer of
     an existing claim-verification pipeline, it increases agreement with expert consensus;
-    and on the open-form LitQA2 benchmark, a GPT-5.4 agent scores about $8$ points
-    higher when grounded in Librarian than with web search. Overall, our results show
-    that equipping life-science agents with the Librarian knowledge layer improves
-    performance across a range of tasks. We release our code publicly at https://github.com/petroni-lab/librarian'
+    and on the open-form LitQA2 benchmark, a GPT-5.4 agent scores about 8 points higher
+    when grounded in Librarian than with web search. Overall, our results show that
+    equipping life-science agents with the Librarian knowledge layer improves performance
+    across a range of tasks. We release our code publicly at https://github.com/petroni-lab/librarian'
 - title: 'SICI: A Semantic-Pragmatic Complexity Index Reveals Regime Shifts in LLM
     Stance Detection'
   date: 2026-06
@@ -6324,7 +6322,7 @@ papers:
     or debate. We introduce SICI (Stance Inference Complexity Index), a seven-dimensional
     diagnostic measure of the semantic-pragmatic burden imposed by a target--text
     pair. Across SemEval-2016 and VAST, SICI predicts LLM accuracy better than surface
-    proxies and shows substantial cross-scorer reliability ($α=0.771$). More importantly,
+    proxies and shows substantial cross-scorer reliability (α=0.771). More importantly,
     LLM errors change regime as SICI increases: low-complexity examples invite over-attribution,
     especially Against predictions; intermediate examples form an unstable boundary;
     and high-complexity examples rapidly concentrate on None. This phase-transition-like
@@ -6376,7 +6374,7 @@ papers:
     yet remain brittle for numerical reasoning: even small changes in value can sharply
     degrade accuracy. We show that this brittleness persists in frontier LLMs, but
     can be mitigated through adversarial fine-tuning on numerically perturbed examples.
-    Using parameter-efficient fine-tuning, small Qwen3 models (0.6B$\unicode{x2013}$8B)
+    Using parameter-efficient fine-tuning, small Qwen3 models (0.6B\unicode{x2013}8B)
     reach 98.7% accuracy on label-flipping perturbations, outperforming larger zero-shot
     models and frontier systems (GPT-5.4 Pro (74.0%) and Gemini 2.5 Flash (73.9%)).
     The gains generalise to unseen perturbation types, indicating robust numerical
@@ -7155,8 +7153,8 @@ papers:
     but its largest gap (+2.5 accuracy at K=32, p=0.16) reverses to -0.25 when we
     enlarge the sample to n=200. LCF's logic-validity direction is real but weak (0.82
     separability at the single best sub-layer versus 0.95 for a semantic-attribute
-    control); its one positive effect (Qwen3 $Δ$Prob) is not significant (p=0.56),
-    while it significantly reduces $Δ$Prob on two of the other three models.
+    control); its one positive effect (Qwen3 ΔProb) is not significant (p=0.56), while
+    it significantly reduces ΔProb on two of the other three models.
 - title: 'Beyond the Sycophancy Score: How Task, Model, and Pressure Shape LLM Yielding'
   date: 2026-09
   url: https://arxiv.org/abs/2610.08840
@@ -7180,18 +7178,18 @@ papers:
     two independent LLM judges. We find that the dominant factors are how costly it
     is for the model to verify the user''s claim, and whether a trained guardrail
     covers it. Removing this task factor from a logistic model costs 0.485 of McFadden
-    $R^2$, against 0.139 for model family and 0.009 for pressure tactic. Anchored
-    facts are almost never conceded (1.3%), while adoption on logic puzzles rises
-    with the number of clues needed to refute the pushed answer. Personal choices
-    are endorsed in 77.0% of conversations. Most concessions on hard items come from
-    models that cannot reliably solve them; models that can solve them rarely give
-    the answer up. For both models tested, maximum reasoning removes these concessions
-    completely: adoption on deep puzzles falls from 19.2% and 12.5% to 0%. Fallacious
-    or emotional framing adds nothing beyond plain repetition. Three human annotators
-    agree with the judges'' consensus on 118/120 calibration items. These results
-    give practical rules for reliable use: simplify hard-to-verify problems and reason
-    deeply, state the question rather than one''s preferred answer, ask for evidence
-    on open questions, and choose models by their measured guardrail profile.'
+    R^2, against 0.139 for model family and 0.009 for pressure tactic. Anchored facts
+    are almost never conceded (1.3%), while adoption on logic puzzles rises with the
+    number of clues needed to refute the pushed answer. Personal choices are endorsed
+    in 77.0% of conversations. Most concessions on hard items come from models that
+    cannot reliably solve them; models that can solve them rarely give the answer
+    up. For both models tested, maximum reasoning removes these concessions completely:
+    adoption on deep puzzles falls from 19.2% and 12.5% to 0%. Fallacious or emotional
+    framing adds nothing beyond plain repetition. Three human annotators agree with
+    the judges'' consensus on 118/120 calibration items. These results give practical
+    rules for reliable use: simplify hard-to-verify problems and reason deeply, state
+    the question rather than one''s preferred answer, ask for evidence on open questions,
+    and choose models by their measured guardrail profile.'
 - title: 'The Bundesrat corpus: A dataset of political discourse in the German Federal
     Council'
   date: 2026-10
@@ -7236,10 +7234,10 @@ papers:
     We introduce and validate a comment-level stance measurement instrument that assigns
     Pro-Israel, Pro-Palestinian, or Undefined stance using Reddit comment text. The
     instrument is calibrated from a small, manually annotated gold-standard dataset
-    and scaled through large language model-assisted labeling, achieving weighted-$F_{1}=0.88$
+    and scaled through large language model-assisted labeling, achieving weighted-F_{1}=0.88
     against held-out human annotations. To enable corpus-scale measurement, we operationalize
     the instrument as a lightweight classifier based on DistilBERT embeddings and
-    an RBF SVM, which achieves weighted-$F_{1}=0.7935$ on the original gold-standard
+    an RBF SVM, which achieves weighted-F_{1}=0.7935 on the original gold-standard
     set. Applying this instrument, we measure the stance of approximately 2.7 million
     Reddit comments posted between 2023 and 2025 during the Israel-Gaza war. We demonstrate
     what this measurement enables by analyzing stance-conditioned asymmetries in sentiment,
@@ -7501,7 +7499,7 @@ papers:
     fragility without retraining or debate regeneration, we propose RiskTrace-Debias,
     an inference-time auditing framework uniting evidence-first precommitment, social-metadata
     masking, and consistency-gated arbitration. RiskTrace-Debias suppresses worst-case
-    unsafe adoption to $\le 2.0\%$ across all architectures without inducing over-refusal,
+    unsafe adoption to \le 2.0\% across all architectures without inducing over-refusal,
     while generating verifiable provenance traces to audit interpersonal manipulation
     in Web deliberation.
 - title: 'The Deliberative Deficit: An Empirical Critique of LLMs in Democratic Discourse'
@@ -7679,8 +7677,8 @@ papers:
     or interactive settings that provide limited diagnostic insight. We present Avalon-ToM-Bench,
     a fine-grained benchmark that operationalizes ToM through the asymmetric-information
     mechanics of The Resistance: Avalon. Rather than evaluating end-to-end gameplay,
-    it decomposes ToM into a 2$\times$2 taxonomy -- epistemic versus motivational
-    reasoning crossed with inference versus action -- using human-crafted, perspective-constrained
+    it decomposes ToM into a 2\times2 taxonomy -- epistemic versus motivational reasoning
+    crossed with inference versus action -- using human-crafted, perspective-constrained
     queries. Benchmarking 28 LLMs reveals three insights: 1) Reasoning, not knowledge.
     Models show strong game-rule comprehension but markedly weaker ToM abilities,
     isolating failures to social reasoning rather than missing domain knowledge. 2)
@@ -8195,7 +8193,7 @@ papers:
   abstract: 'As large language models are deployed as autonomous agents that communicate
     intentions before acting, a critical safety question is whether agents that publicly
     commit to actions will honor those commitments. We place LLM agents in repeated
-    $n$-player games with a three-stage protocol that separates private intent, public
+    n-player games with a three-stage protocol that separates private intent, public
     announcement, and final action, allowing us to identify whether each deviation
     from a stated announcement was already planned during private deliberation. Evaluating
     three frontier models across six games in homogeneous and heterogeneous groups
@@ -8582,10 +8580,10 @@ papers:
     sense-making around care, norms, and identity. Our prior work on robotic street
     furniture suggests that this does not happen by imitating human sociality but
     by taking the shape of deliberately constrained, group-facing entities that happen
-    and act for \textit{us} without being socially entangled as one of us. We thus
-    understand robots in public spaces not in terms of autonomy or intelligence, but
-    as a relational capacity. This implies designing robots not in our image or for
-    our utility, but grounded in our needs in being and becoming together.'
+    and act for us without being socially entangled as one of us. We thus understand
+    robots in public spaces not in terms of autonomy or intelligence, but as a relational
+    capacity. This implies designing robots not in our image or for our utility, but
+    grounded in our needs in being and becoming together.'
 - title: 'Environmental Slow AI: Design Principles for Generative Systems'
   date: 2026-07
   url: https://arxiv.org/abs/2608.20398
@@ -9082,7 +9080,7 @@ papers:
     in all four non-English languages (+7 to +18 points), a risk that translation-based
     benchmarks miss; and (iii) unsafe responses from the least-safe models carry strong
     Anglocentric registers, and the extent of this leakage increases monotonically
-    with response harmfulness ($ρ$ = 0.46 to 0.63 across languages, all p &lt; 0.001).
+    with response harmfulness (ρ = 0.46 to 0.63 across languages, all p &lt; 0.001).
     GUISE offers a grounded resource and fine-grained diagnostics for strengthening
     refusal alignment across languages and cultures. We publish our code and data
     to facilitate future research.'
@@ -10116,14 +10114,14 @@ papers:
     and removed, but automation on social media platforms encompasses a wide spectrum
     of roles, behaviors, and rhetorical strategies that can shape online discourse
     in both constructive and destructive ways. This work conceptualizes these automated
-    actors as \textbf{Cyber Social Agents} through a taxonomy of archetypes characterized
-    by their operational tactics and rhetorical style. We integrate this taxonomy
-    into an LLM-driven social simulation, where agents communicate and coordinate
-    in a network environment. Using empirically grounded CSA personas, we simulate
-    heterogeneous online societies to study how agent diversity shapes information
-    diffusion and social influence. Our approach bridges the gap between rule-based
-    agent models and LLM-powered simulations with generated agents that are parameterized
-    from empirical data.
+    actors as Cyber Social Agents through a taxonomy of archetypes characterized by
+    their operational tactics and rhetorical style. We integrate this taxonomy into
+    an LLM-driven social simulation, where agents communicate and coordinate in a
+    network environment. Using empirically grounded CSA personas, we simulate heterogeneous
+    online societies to study how agent diversity shapes information diffusion and
+    social influence. Our approach bridges the gap between rule-based agent models
+    and LLM-powered simulations with generated agents that are parameterized from
+    empirical data.
 - title: Pareto Optimal Re-ranking with Semi-Automated Content Credibility Detection
   date: 2026-06
   url: https://arxiv.org/abs/2606.18031
@@ -10173,7 +10171,7 @@ papers:
     from social media text, compare them to clinical co-endorsement networks, and
     replicate transdiagnostic linguistic markers across 3 independently recruited
     corpora spanning 2 disorders simultaneously. For depression, expression scores
-    correlate with BDI-II totals at $ρ{=}0.434$, 20 of 21 items reach FDR significance,
+    correlate with BDI-II totals at ρ{=}0.434, 20 of 21 items reach FDR significance,
     and split-half reliability is 0.935. The Network Comparison Test detects few edge
     differences between modalities (3-5\% of edges), while bridge symptoms diverge.
     For eating disorders, the item-level results are exploratory. Identified linguistic
@@ -11539,7 +11537,7 @@ papers:
     evidence that the system reduces FLA levels in Japanese learners of English, likely
     due to a small sample size, it provides usability findings and culturally-informed
     design insights that will inform future study.
-- title: 'Persona and Persuasive Framing in AI Voice Agents: A $2\times2$ Field Experiment
+- title: 'Persona and Persuasive Framing in AI Voice Agents: A 2\times2 Field Experiment
     with Children'
   date: 2026-09
   url: https://arxiv.org/abs/2609.38782
@@ -11551,7 +11549,7 @@ papers:
   project_url: ''
   abstract: 'Conversational agents increasingly interact with children, yet evidence
     on how their design shapes children''s susceptibility to persuasion comes almost
-    entirely from the lab. We report a $2\times2$ randomized field experiment embedded
+    entirely from the lab. We report a 2\times2 randomized field experiment embedded
     in a public German Santa Claus telephone hotline. Children''s calls were randomly
     routed to one of four LLM voice agents varying persona (Santa, high authority,
     vs. Helper, low authority) and framing (persuasive nudges toward prosocial wishes
@@ -11925,17 +11923,17 @@ papers:
     by autoregressing over discrete motion tokens, but this design compresses high-dimensional
     continuous motion into finite codebooks and can limit the realism and diversity
     of generated gestures. To preserve both causality and continuous expressiveness,
-    we propose \textbf{GestureFAR}, a flow-autoregressive framework for streaming
-    co-speech gesture generation. First, GestureFAR autoregresses over causal continuous
-    motion latents, using a transformer to model streaming audio-motion context and
-    a per-token flow-matching head to sample the next latent from a continuous distribution.
-    Second, we introduce a head-only flow distillation strategy that freezes the causal
-    backbone and distills the multi-step per-token flow head into a single network
-    evaluation using consistency and distribution-matching objectives. This keeps
-    the model token-causal while removing the main latency bottleneck for live interaction.
-    Experiments on BEAT2 show that GestureFAR significantly improves the quality--latency
-    trade-off among streaming-capable methods, preserving strong gesture quality while
-    enabling real-time token-causal generation. Project Page: https://andypinxinliu.github.io/GestureFAR'
+    we propose GestureFAR, a flow-autoregressive framework for streaming co-speech
+    gesture generation. First, GestureFAR autoregresses over causal continuous motion
+    latents, using a transformer to model streaming audio-motion context and a per-token
+    flow-matching head to sample the next latent from a continuous distribution. Second,
+    we introduce a head-only flow distillation strategy that freezes the causal backbone
+    and distills the multi-step per-token flow head into a single network evaluation
+    using consistency and distribution-matching objectives. This keeps the model token-causal
+    while removing the main latency bottleneck for live interaction. Experiments on
+    BEAT2 show that GestureFAR significantly improves the quality--latency trade-off
+    among streaming-capable methods, preserving strong gesture quality while enabling
+    real-time token-causal generation. Project Page: https://andypinxinliu.github.io/GestureFAR'
 - title: 'The Curious Case of Character.Ai! Design Intent, Situated Use, and the Talking
     Machine: An HCI Perspective'
   date: 2026-12
@@ -12586,18 +12584,18 @@ papers:
     Framework) that first decomposes hate speech into one of the five distinct categories
     (misinformation, stereotype, conspiracy, dehumanizing, non-factual), and then
     maps it to a targeted counterspeech style. To facilitate FIRE, we curate FactualCS,
-    a novel dataset of $4,784$ instances that provides the annotations regarding hate
+    a novel dataset of 4,784 instances that provides the annotations regarding hate
     categories, reasoning traces, and evidence mappings, which are critical elements
     for grounded generation that are missing in prior work. A comprehensive evaluation
-    across $28$ baseline configurations demonstrates that FIRE significantly surpasses
-    existing methods, despite using compact agents ($&lt;$2B). FIRE achieves a $\sim$
-    $12 \%$ and $\sim$ $11 \%$ improvements in factual and category-specific accuracy
-    respectively, while simultaneously reducing toxicity by $\sim$ $11 \%$ relative
-    to the strongest baselines. Further human evaluation confirms that responses generated
-    by FIRE are significantly preferred over the strongest baselines, underscoring
-    its effectiveness for real-world deployment. These findings show that decomposing
-    the underlying intent of hate speech is essential for generating safe, effective,
-    and contextually precise counterspeech.
+    across 28 baseline configurations demonstrates that FIRE significantly surpasses
+    existing methods, despite using compact agents (&lt;2B). FIRE achieves a \sim
+    12 \% and \sim 11 \% improvements in factual and category-specific accuracy respectively,
+    while simultaneously reducing toxicity by \sim 11 \% relative to the strongest
+    baselines. Further human evaluation confirms that responses generated by FIRE
+    are significantly preferred over the strongest baselines, underscoring its effectiveness
+    for real-world deployment. These findings show that decomposing the underlying
+    intent of hate speech is essential for generating safe, effective, and contextually
+    precise counterspeech.
 - title: 'HALTT: A HAte Lexicon Through Time'
   date: 2026-11
   url: https://arxiv.org/abs/2611.25862
@@ -12812,18 +12810,18 @@ papers:
     yet change those labels when researchers make other reasonable design choices.
     We tested seven LLMs, 12 task designs, three independent runs, and 3,000 tweets
     labeled for offensive language and hate speech. Repeating the same model and task
-    design produced high agreement (median Fleiss' $κ= 0.91$). Agreement fell when
-    we changed the task design for the same tweets (median Cohen's $κ= 0.76$). Task
-    design and model choice increased the variance of estimated prevalence by factors
-    of 76.7 for offensive language and 110.6 for hate speech compared with sampling
-    variance alone. Variation across LLM task designs reached 560-572 basis points,
-    compared with 270-331 basis points across five human instrument versions. Confidence
-    scores did not solve this problem. They tracked repeated model outputs more closely
-    than agreement with human labels, and grouping six tweets in one prompt lowered
-    mean offensive-language confidence by 660 basis points. We call the variation
-    caused by task design and model choice instrument uncertainty. Researchers can
-    measure it only by comparing reasonable task designs. Repeating one setup or relying
-    on confidence scores cannot replace that test.
+    design produced high agreement (median Fleiss' κ= 0.91). Agreement fell when we
+    changed the task design for the same tweets (median Cohen's κ= 0.76). Task design
+    and model choice increased the variance of estimated prevalence by factors of
+    76.7 for offensive language and 110.6 for hate speech compared with sampling variance
+    alone. Variation across LLM task designs reached 560-572 basis points, compared
+    with 270-331 basis points across five human instrument versions. Confidence scores
+    did not solve this problem. They tracked repeated model outputs more closely than
+    agreement with human labels, and grouping six tweets in one prompt lowered mean
+    offensive-language confidence by 660 basis points. We call the variation caused
+    by task design and model choice instrument uncertainty. Researchers can measure
+    it only by comparing reasonable task designs. Repeating one setup or relying on
+    confidence scores cannot replace that test.
 - title: 'Efficient Adaptation of LLMs for Hate Speech Detection in Low-Resource Languages:
     A Comparative Study on Roman Urdu'
   date: 2026-08
@@ -13676,17 +13674,17 @@ papers:
     human expert assessment of counterspeech quality across four dimensions: relevance,
     coherence, aggressiveness, and suitableness. We find that (i) LLMs show low agreement
     and moderate rank correlations with human experts: our best configuration, Qwen
-    2.5 72B on coherence, achieves up to a linear-weighted Cohen''s $κ_l = 0.19$ and
-    Spearman''s $ρ= 0.42$ in pointwise evaluation and an unweighted Cohen''s $κ= 0.25$
+    2.5 72B on coherence, achieves up to a linear-weighted Cohen''s κ_l = 0.19 and
+    Spearman''s ρ= 0.42 in pointwise evaluation and an unweighted Cohen''s κ= 0.25
     in pairwise evaluation. (ii) Converting pointwise scores into pairwise labels
     substantially improves human--LLM agreement for selected configurations. For same-instance
-    coherence, Qwen 2.5 72B under zero-shot prompting achieves $κ= 0.35$ with converted
-    labels, compared with $κ= 0.25$ when judging pairs directly, and Mixtral 8$\times$7B
-    under few-shot prompting improves from $κ= 0.07$ to $κ= 0.34$. (iii) LLMs agree
-    more with one another than with human experts, particularly in pairwise evaluation,
+    coherence, Qwen 2.5 72B under zero-shot prompting achieves κ= 0.35 with converted
+    labels, compared with κ= 0.25 when judging pairs directly, and Mixtral 8\times7B
+    under few-shot prompting improves from κ= 0.07 to κ= 0.34. (iii) LLMs agree more
+    with one another than with human experts, particularly in pairwise evaluation,
     where the strongest model pair, OLMo 2 32B and Llama 3.3 70B on coherence, reaches
-    substantial agreement with $κ= 0.76$, whereas their agreement with the experts
-    in the same configuration does not exceed $κ= 0.21$.'
+    substantial agreement with κ= 0.76, whereas their agreement with the experts in
+    the same configuration does not exceed κ= 0.21.'
 - title: 'MISO-BR: An Open Corpus for Misogyny Detection in Brazilian Portuguese'
   date: 2026-11
   url: https://arxiv.org/abs/2611.14036
@@ -14386,23 +14384,22 @@ papers:
     whose scenes carry a per-scene applied_rules field from a rule-based detector
     over six craft features -- two prohibitions (emotion labelling, simile) and four
     positive techniques (materialized metaphor, micro-focus, temporal anchor, atmosphere
-    contradiction). Three studies are reported. Study 1 ($n = 120$) scores the detector
-    against blind labels from the scheme''s own author. Study 2 ($n = 100$, a disjoint
+    contradiction). Three studies are reported. Study 1 (n = 120) scores the detector
+    against blind labels from the scheme''s own author. Study 2 (n = 100, a disjoint
     scene set) scores the detector plus Gemini 2.5 Flash and Grok against an independent
     non-expert rater whose labels were locked before any machine ran. Study 2b re-runs
     the identical protocol with Claude Fable 5 (High) and ChatGPT 5.5. The central
     result concerns one rule. On materialized metaphor -- closest to the methodology''s
-    theoretical core -- the five machine labellers returned positive rates of $0$,
-    $1$, $40$, $72$ and $78$ out of $100$ scenes, against a human count of $9$. Cohen''s
-    $κ$ was at or indistinguishable from chance for five of six labellers, across
-    both human references and both scene sets: $0.004$, $0.015$, $0.000$, $0.019$,
-    $0.027$. Raw agreement ranged from $74.7\%$ to $84.5\%$, an artefact of class
-    imbalance rather than a sign of competence. We deliberately do not resolve this
-    into a single story. Two readings survive: the feature is genuinely inferential
-    and beyond current automatic detection, or the rule''s definition is not yet operational
-    enough for any rater to apply consistently -- including the human. Distinguishing
-    them needs a second independent human rater, which this report does not have and
-    therefore does not claim.'
+    theoretical core -- the five machine labellers returned positive rates of 0, 1,
+    40, 72 and 78 out of 100 scenes, against a human count of 9. Cohen''s κ was at
+    or indistinguishable from chance for five of six labellers, across both human
+    references and both scene sets: 0.004, 0.015, 0.000, 0.019, 0.027. Raw agreement
+    ranged from 74.7\% to 84.5\%, an artefact of class imbalance rather than a sign
+    of competence. We deliberately do not resolve this into a single story. Two readings
+    survive: the feature is genuinely inferential and beyond current automatic detection,
+    or the rule''s definition is not yet operational enough for any rater to apply
+    consistently -- including the human. Distinguishing them needs a second independent
+    human rater, which this report does not have and therefore does not claim.'
 - title: 'Knowing Is Not Telling: Identity Ossification in LLM Representations of
     Trans-border Communities'
   date: 2026-10
@@ -14510,20 +14507,19 @@ papers:
   project_url: ''
   abstract: 'Transforming a dense, abstract proverb into an engaging and morally faithful
     narrative requires deep cultural understanding and robust semantic grounding.
-    We frame this problem as a \emph{constrained semantic decompression} task and
-    study proverb-conditioned story generation as a testbed for abstraction-to-realization
-    in large language models (LLMs). Focusing on Persian, we introduce the Proverb
-    Aligned Narrative Dataset (PAND), pairing proverbs with human-written stories
-    and explicit meanings. By a hybrid evaluation framework that combines human-calibrated
-    LLM-as-a-Judge with structural metrics, we analyze model behavior across multiple
-    prompting regimes. Our findings reveal a persistent \emph{decompression gap}:
-    current LLMs often achieve strong surface-level fluency while failing to faithfully
-    instantiate the underlying moral and causal structure encoded in proverbs. We
-    further show that explicit reasoning and iterative refinement can partially mitigate
-    these failures, suggesting that many decompression errors arise from difficulties
-    in translating abstract meaning into narrative form rather than a complete lack
-    of relevant knowledge. Our proposed task naturally extends to other forms of compressed
-    cultural knowledge.'
+    We frame this problem as a constrained semantic decompression task and study proverb-conditioned
+    story generation as a testbed for abstraction-to-realization in large language
+    models (LLMs). Focusing on Persian, we introduce the Proverb Aligned Narrative
+    Dataset (PAND), pairing proverbs with human-written stories and explicit meanings.
+    By a hybrid evaluation framework that combines human-calibrated LLM-as-a-Judge
+    with structural metrics, we analyze model behavior across multiple prompting regimes.
+    Our findings reveal a persistent decompression gap: current LLMs often achieve
+    strong surface-level fluency while failing to faithfully instantiate the underlying
+    moral and causal structure encoded in proverbs. We further show that explicit
+    reasoning and iterative refinement can partially mitigate these failures, suggesting
+    that many decompression errors arise from difficulties in translating abstract
+    meaning into narrative form rather than a complete lack of relevant knowledge.
+    Our proposed task naturally extends to other forms of compressed cultural knowledge.'
 - title: Characterizing Narrative Content in Web-scale LLM Pretraining Data
   date: 2026-06
   url: https://arxiv.org/abs/2606.19468
@@ -15225,18 +15221,18 @@ papers:
     where the target is determined by narrative evolution rather than user preference.
     This task requires models to understand multimodal storyline progression while
     addressing the efficiency challenges caused by redundant visual contexts and costly
-    explicit reasoning generation. We propose \textbf{NarraLite}, an efficient multimodal
-    generative recommendation framework that jointly compresses perception and reasoning.
-    Specifically, Progressive Spectral Compression selectively distills long visual
-    contexts into compact narrative-relevant evidence, preserving transition-critical
-    information while reducing redundant visual computation. Latent Narrative Reasoning
-    introduces context-routed latent reasoning tokens and aligns their contextualized
-    representations with future continuation semantics, enabling implicit narrative
-    inference without autoregressively decoding textual rationales. We further establish
-    a user-agnostic multimodal benchmark for short-form drama continuation across
-    UGC, PGC, and OOD settings. Extensive experiments demonstrate that NarraLite consistently
-    improves continuation accuracy, narrative coherence, and robustness over existing
-    approaches, while achieving a favorable accuracy--efficiency trade-off.
+    explicit reasoning generation. We propose NarraLite, an efficient multimodal generative
+    recommendation framework that jointly compresses perception and reasoning. Specifically,
+    Progressive Spectral Compression selectively distills long visual contexts into
+    compact narrative-relevant evidence, preserving transition-critical information
+    while reducing redundant visual computation. Latent Narrative Reasoning introduces
+    context-routed latent reasoning tokens and aligns their contextualized representations
+    with future continuation semantics, enabling implicit narrative inference without
+    autoregressively decoding textual rationales. We further establish a user-agnostic
+    multimodal benchmark for short-form drama continuation across UGC, PGC, and OOD
+    settings. Extensive experiments demonstrate that NarraLite consistently improves
+    continuation accuracy, narrative coherence, and robustness over existing approaches,
+    while achieving a favorable accuracy--efficiency trade-off.
 - title: 'Plurality, Framing, and Evidence Boundaries in AI-Generated Museum Interpretation:
     A Qwen3-VL Diagnostic Study'
   date: 2026-12
@@ -15960,7 +15956,7 @@ papers:
     individual human stories but lacks the collective diversity of human authors.
     Finally, we show that common mitigation strategies, including negative prompting
     and temperature scaling, fail to meaningfully address this homogeneity.'
-- title: 'M$^3$R-Bench: A Unified Benchmark for Evidence-Grounded Multimodal Metaphor
+- title: 'M^3R-Bench: A Unified Benchmark for Evidence-Grounded Multimodal Metaphor
     Understanding'
   date: 2026-08
   url: https://arxiv.org/abs/2608.05817
@@ -15979,19 +15975,19 @@ papers:
     mappings and inferring sentiment from visual and textual evidence. However, existing
     benchmarks largely evaluate these subtasks separately and lack evidence-grounded
     explanations, limiting their ability to assess coherent cross-modal reasoning.
-    To enable unified and evidence-grounded evaluation, we introduce M$^3$R-Bench,
-    a benchmark of 1,000 human-annotated image-text instances with joint labels for
+    To enable unified and evidence-grounded evaluation, we introduce M^3R-Bench, a
+    benchmark of 1,000 human-annotated image-text instances with joint labels for
     metaphor occurrence, Target-Source mapping, and sentiment, alongside stage-wise
     explanations for evidence identification, mapping establishment, and sentiment
     inference. Evaluations reveal that existing models frequently rely on textual
     shortcuts and produce Target-Source mappings inconsistent with visual evidence.
-    To address this evidence-mapping mismatch, we propose M$^3$R-Reasoner, which combines
+    To address this evidence-mapping mismatch, we propose M^3R-Reasoner, which combines
     curriculum-based reasoning supervision with task-aware reinforcement learning.
-    Built on an 8B-parameter backbone, M$^3$R-Reasoner achieves 37.90% Joint Label
-    Accuracy (JLA) metric, outperforming the strongest proprietary baseline by 19.50
-    percentage points. It further surpasses GPT-5.5 in image-text evidence and sentiment
-    justification scores by 28.45 and 28.11 points, respectively. The dataset and
-    code are available at https://github.com/hongshi4/m3r-bench-artifact.
+    Built on an 8B-parameter backbone, M^3R-Reasoner achieves 37.90% Joint Label Accuracy
+    (JLA) metric, outperforming the strongest proprietary baseline by 19.50 percentage
+    points. It further surpasses GPT-5.5 in image-text evidence and sentiment justification
+    scores by 28.45 and 28.11 points, respectively. The dataset and code are available
+    at https://github.com/hongshi4/m3r-bench-artifact.
 - title: 'Same Probabilities, Different Advice: Gain-Loss Framing Effects in High-Stakes
     LLM Decision Support'
   date: 2026-10
@@ -16570,8 +16566,8 @@ papers:
     interaction, and clinician-facing summary quality. We applied SAFE-Triage to 40
     MIMIC-IV-derived emergency vignettes and a 10,030-case acuity analysis comparing
     prompted LLM triage (PLT) with rule-augmented prompted LLM triage (rPLT). PLT
-    achieved higher emergency severity index (ESI) accuracy (57.5% vs 42.8%, $P &lt;
-    0.001$), lower undertriage (13.1% vs 29.8%, $P &lt; 0.001$), and higher clinician
+    achieved higher emergency severity index (ESI) accuracy (57.5% vs 42.8%, P &lt;
+    0.001), lower undertriage (13.1% vs 29.8%, P &lt; 0.001), and higher clinician
     ratings across all domains. rPLT produced shorter and more stable outputs with
     higher automated readability scores. SAFE-Triage identified trade-offs between
     acuity accuracy, undertriage risk, communication quality, readability, and summary
@@ -16735,13 +16731,13 @@ papers:
     neighborhood conditions. Privacy and data security were the most common concerns
     (64.3%), while cost was the main barrier to acting on recommendations (65.5%).
     Likelihood of using the tool was strongly associated with likelihood of saving
-    or sharing risk results ($ρ= 0.752$, $p_{\mathrm{FDR}} &lt; .001$). We translated
-    the findings into the AI Value Map, a community-grounded artifact with nine value
-    dimensions. The Map connects participant findings to provisional design requirements
-    and possible consequences if they are not addressed. This study provides exploratory
-    evidence on residents'' responses to a proposed AI wildfire tool and offers a
-    pre-model procedure for translating early community input into traceable design
-    constraints for resident-facing AI hazard tools.'
+    or sharing risk results (ρ= 0.752, p_{FDR} &lt; .001). We translated the findings
+    into the AI Value Map, a community-grounded artifact with nine value dimensions.
+    The Map connects participant findings to provisional design requirements and possible
+    consequences if they are not addressed. This study provides exploratory evidence
+    on residents'' responses to a proposed AI wildfire tool and offers a pre-model
+    procedure for translating early community input into traceable design constraints
+    for resident-facing AI hazard tools.'
 - title: Rhetorical means of persuasion
   date: 2002-11
   url: https://doi.org/10.4324/9780203418406-7
@@ -26210,8 +26206,8 @@ papers:
     the ability to personalize arguments in conversation with humans by leveraging
     their personal data. This may have serious impacts on the scale and effectiveness
     of disinformation campaigns. We studied the persuasiveness of LLMs in a debate
-    setting by having humans $(n=33)$ engage with LLM-generated arguments intended
-    to change the human's opinion. We quantified the LLM's effect by measuring human
+    setting by having humans (n=33) engage with LLM-generated arguments intended to
+    change the human's opinion. We quantified the LLM's effect by measuring human
     agreement with the debate's hypothesis pre- and post-debate and analyzing both
     the magnitude of opinion change, as well as the likelihood of an update in the
     LLM's direction. We compare persuasiveness across established persuasion strategies,
@@ -26220,9 +26216,9 @@ papers:
     arguments and fabricated statistics. We found that static arguments generated
     by humans and GPT-4o-mini have comparable persuasive power. However, the LLM outperformed
     static human-written arguments when leveraging the mixed strategy in an interactive
-    debate setting. This approach had a $\mathbf{51\%}$ chance of persuading participants
-    to modify their initial position, compared to $\mathbf{32\%}$ for the static human-written
-    arguments. Our results highlight the concerning potential for LLMs to enable inexpensive
+    debate setting. This approach had a 51\% chance of persuading participants to
+    modify their initial position, compared to 32\% for the static human-written arguments.
+    Our results highlight the concerning potential for LLMs to enable inexpensive
     and persuasive large-scale disinformation campaigns.
   venue: arXiv
 - title: RHETORIC AS A TOOL OF LEGAL ARGUMENTATION
@@ -43178,16 +43174,15 @@ papers:
     elections on social platforms. We analysed 8174 posts from 48 media accounts on
     Facebook, Instagram, TikTok and X (1 Jan-29 Jun 2025). Spanish texts were cleaned,
     embedded with a RoBERTa model, reduced via UMAP and clustered with BERTopic-HDBSCAN.
-    Thirty-one topics emerged (mean coherence $\mathbf{C}-\mathbf{v}=\mathbf{0. 5
-    0}$; diversity $=\mathbf{0. 8 4}$); five hold 47.5% of the corpus and centre on
-    Daniel Noboa and territorial voting patterns. Posting spikes on 9 Feb, 23 Mar
-    and 13 Apr coincide with the first round, the presidential debate and the runoff,
-    confirming an event-driven agenda. A document map shows dense central clusters
-    for high-volume themes and scattered points for marginal narratives. Content production
-    remains concentrated: three outlets generate nearly one-third of posts and Facebook
-    carries over half the traffic, suggesting that social-platform affordances have
-    not displaced traditional logics of centralisation and candidate-centric framing
-    in Ecuadorian electoral journalism.'
+    Thirty-one topics emerged (mean coherence C-v=0. 5 0; diversity =0. 8 4); five
+    hold 47.5% of the corpus and centre on Daniel Noboa and territorial voting patterns.
+    Posting spikes on 9 Feb, 23 Mar and 13 Apr coincide with the first round, the
+    presidential debate and the runoff, confirming an event-driven agenda. A document
+    map shows dense central clusters for high-volume themes and scattered points for
+    marginal narratives. Content production remains concentrated: three outlets generate
+    nearly one-third of posts and Facebook carries over half the traffic, suggesting
+    that social-platform affordances have not displaced traditional logics of centralisation
+    and candidate-centric framing in Ecuadorian electoral journalism.'
   venue: IEEE Ecuador Technical Chapters Meeting (ETCM)
 - title: 'Environmental realities versus public narratives: a comparative analysis
     of sensor data and political discourse.'
