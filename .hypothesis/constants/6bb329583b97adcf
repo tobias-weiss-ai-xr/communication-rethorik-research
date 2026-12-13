@@ -1,0 +1,4 @@
+# file: /Users/weissto/git/communication-rethorik-research/scripts/validate_papers.py
+# hypothesis_version: 6.141.1
+
+['(?i)arxiv:', '--fix', '--sort', 'ERRORS:', 'Example Paper', 'Validate papers.yaml', 'WARNINGS:', '\\$([^$]+)\\$', '\\$[^$]+\\$', '\\$\\{([^}]+)\\}\\$', '\\$\\{.*?\\}', '\\1', '\\\\[a-zA-Z]+\\{', '\\\\\\(', '\\\\\\((.+?)\\\\\\)', '\\\\\\)', '\\\\\\[', '\\\\\\[(.+?)\\\\\\]', '\\\\\\]', '\\^\\d', '\\s+', '^https://', '__main__', 'abstract', 'category', 'date', 'id', 'papers', 'papers.yaml', 'r', 'store_true', 'subcategory', 'title', 'url', 'utf-8', 'w']

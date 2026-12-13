@@ -1,0 +1,4 @@
+# file: /Users/weissto/git/communication-rethorik-research/scripts/export_bibtex.py
+# hypothesis_version: 6.141.1
+
+[' and ', '#', '%', '&', '([{}_])', ', ', '0000', 'No papers to export.', 'Unknown', '[a-zA-Z]', '[a-zA-Z]+', '[a-z]+', '\\#', '\\%', '\\&', '\\\\\\1', '__main__', 'abstract', 'authors', 'date', 'paper', 'papers', 'papers.yaml', 'references.bib', 'title', 'url', 'utf-8', 'venue', '}']
