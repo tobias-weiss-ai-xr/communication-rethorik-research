@@ -1,4 +1,0 @@
-# file: /Users/weissto/git/communication-rethorik-research/scripts/research_config.py
-# hypothesis_version: 6.141.1
-
-['-', 'CONFIG ERRORS:', 'Categories:', 'Core', 'Methods', 'OPENALEX_MAILTO', 'OpenAlex mailto:', 'Research Corpus', 'Subcategories:', 'Topic:', 'Trend keywords:', '[a-z0-9-]+', '_', '__main__', 'analysis', 'application', 'arXiv queries:', 'arxiv_queries', 'autonomous', 'benchmark', 'categories', 'config', 'core', 'dataset', 'display', 'evaluation', 'framework', 'human', 'id', 'keywords', 'learning', 'method', 'model', 'name', 'novel', 'openalex_mailto', 'openalex_queries', 'papers', 'papers.yaml', 'real-world', 'research', 'review', 'scalable', 'short', 'subcategories', 'subcategory_keywords', 'survey', 'system', 'taxonomy', 'taxonomy.yaml', 'tool', 'topic', 'trend_keywords', 'utf-8']

@@ -1,4 +1,0 @@
-# file: /Users/weissto/git/communication-rethorik-research/scripts/fetch/fetch_metadata.py
-# hypothesis_version: 6.141.1
-
-[429, 503, '(\\d{4}\\.\\d{4,5})', ',', '.', '=', '\\s+', '__main__', 'abstract', 'arxiv', 'arxiv:comment', 'atom', 'atom:author', 'atom:entry', 'atom:id', 'atom:link', 'atom:name', 'atom:published', 'atom:summary', 'authors', 'code_url', 'date', 'doi', 'href', 'http://dx.doi.org/', 'id_list', 'max_results', 'papers', 'papers.yaml', 'project_url', 'r', 'title', 'url', 'utf-8', 'venue', 'w']

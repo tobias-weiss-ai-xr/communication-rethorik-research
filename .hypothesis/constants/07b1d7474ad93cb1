@@ -1,4 +1,0 @@
-# file: /Users/weissto/git/communication-rethorik-research/scripts/generate_readme.py
-# hypothesis_version: 6.141.1
-
-['--check', '--skip-json', 'README.md', '\\n{3,}', '__main__', 'docs', 'paper_list.md', 'papers', 'papers.json', 'papers.yaml', 'store_true', 'utf-8']

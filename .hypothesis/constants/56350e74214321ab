@@ -1,4 +1,0 @@
-# file: /Users/weissto/git/communication-rethorik-research/scripts/verify_sources.py
-# hypothesis_version: 6.141.1
-
-[0.0, 1.0, 1.5, 200, 400, 401, 403, 404, 405, 406, 410, 418, 429, 500, 503, 600, 2000, 60000, '### Broken links', '--browser', '--fail', '--fail-early', '--no-browser', '--no-fail', '--no-fail-early', '--no-sandbox', '--report', '.yaml', '.yml', 'NameResolutionError', 'Retry-After', 'SSL error', 'User-Agent', '__main__', 'botblock', 'broken', 'browser', 'browser_kind', 'config', 'domcontentloaded', 'fail', 'fail_early', 'fail_on_broken', 'field', 'file', 'format', 'http_kind', 'http_status', 'id', 'id_field', 'inputs', 'json', 'kind', 'list_key', 'note', 'object_map', 'ok', 'per_host_delay', 'rate-limited (429)', 'report', 'results', 'settings', 'source', 'status', 'store_false', 'store_true', 'timeout', 'totals', 'uncertain', 'unknown', 'url', 'url_fields', 'user_agent', 'utf-8', 'verdict', 'w', 'workers', 'yaml']

@@ -1,4 +1,0 @@
-# file: /Users/weissto/git/communication-rethorik-research/scripts/analysis/generate_reports.py
-# hypothesis_version: 6.141.1
-
-['# Literature Review', '## Category Insights', '## Corpus Overview', '## Methodology', '## 🔥 Keyword Bursts', '%Y-%m-%d', '**Recent papers:**', ', ', '---', '--check', 'Stale reports: ', '__main__', 'category', 'date', 'docs', 'gaps', 'growing_cells', 'growth_pct', 'literature_review.md', 'momentum', 'papers', 'papers.yaml', 'research', 'scripts', 'store_true', 'subcategory', 'thinnest_cells', 'tools', 'trends', 'trends.md', 'unknown', 'utf-8', '| Cell | Papers |', '|------|--------:|', '—']

@@ -1,4 +1,0 @@
-# file: /Users/weissto/git/communication-rethorik-research/scripts/fetch/saturate_papers.py
-# hypothesis_version: 6.141.1
-
-[0.75, 100, '%Y%m%d', '%Y%m%d0000', '(\\d{4}\\.\\d{4,5})', '2359', '<entry>(.*?)</entry>', '<id>(.*?)</id>', '<title>(.*?)</title>', '?', 'FINAL DISTRIBUTION', '[^\\w\\s]', '\\s+', '__main__', 'abstract', 'arxiv_expand_cats', 'arxiv_queries', 'authors', 'cat:(\\S+)', 'categories', 'category', 'code_url', 'cs.AI', 'cs.LG', 'cs.RO', 'date', 'http://', 'https://', 'id', 'papers', 'papers.yaml', 'project_url', 'query', 'r', 'relevance_keywords', 'short', 'subcategory', 'subcategory_hint', 'tags', 'taxonomy', 'title', 'topic', 'unknown', 'url', 'utf-8', 'venue', 'w']

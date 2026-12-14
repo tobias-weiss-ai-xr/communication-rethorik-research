@@ -1,4 +1,0 @@
-# file: /Users/weissto/git/communication-rethorik-research/scripts/readme_sections.py
-# hypothesis_version: 6.141.1
-
-[100, '\n## ', '## ', '## 📄 License', '## 📋 Appendix', '## 📖 Citation', '## 📚 Paper list', '### By year', '### Top categories', '### Top venues', '-', 'arxiv', 'by_category', 'by_year', 'categories', 'category', 'code_url', 'date', 'display', 'gaps', 'github_pages', 'id', 'keyword_bursts', 'metadata', 'momentum', 'name', 'project_url', 'recent', 'recent_share', 'source_breakdown', 'subcategories', 'subcategory', 'taxonomy', 'thinnest_cells', 'title', 'topic', 'total_papers', 'unknown', 'url', 'utf-8', 'venue', 'venues', '| Cell | Papers |', '| Venue | Papers |', '| Year | Papers | |', '|-------|--------|', '|------|--------|', '|------|--------|-|', '█', '░']
