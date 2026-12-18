@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2026-12-18  
-**Corpus:** 2,082 papers across 10 categories
+**Corpus:** 2,073 papers across 10 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Political & Public Communication | 449 |
+| 1 | Political & Public Communication | 446 |
 | 2 | Rhetorical Theory & History | 369 |
 | 3 | Argumentation & Persuasion | 352 |
-| 4 | Media, Journalism & Strategic Communication | 268 |
-| 5 | Discourse & Conversation Analysis | 216 |
-| 6 | Digital & Platform Rhetoric | 216 |
-| 7 | Reviews, Meta-Studies & Bibliometrics | 95 |
+| 4 | Media, Journalism & Strategic Communication | 265 |
+| 5 | Digital & Platform Rhetoric | 216 |
+| 6 | Discourse & Conversation Analysis | 214 |
+| 7 | Reviews, Meta-Studies & Bibliometrics | 94 |
 | 8 | Multimodal, Visual & Material Rhetoric | 88 |
 
 **Time span:** 1963–2026 (median year 2012)
-**Dominant aspects:** Theory & Conceptual (590), Computational & Corpus-Based (490), Reviews & Meta-Analyses (406)
+**Dominant aspects:** Theory & Conceptual (587), Computational & Corpus-Based (489), Reviews & Meta-Analyses (403)
 
 ---
 
@@ -31,12 +31,12 @@
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Multimodal | 88 | 87 | 1 | +8600% | 99% | 7.2 |
 | Argumentation | 352 | 233 | 62 | +276% | 66% | 19.4 |
+| Media Communication | 265 | 171 | 53 | +223% | 64% | 14.2 |
 | Rhetorical Theory | 369 | 231 | 72 | +221% | 63% | 19.2 |
-| Media Communication | 268 | 172 | 55 | +213% | 64% | 14.3 |
 | Digital Rhetoric | 216 | 133 | 43 | +209% | 62% | 11.1 |
-| Survey | 95 | 54 | 24 | +125% | 57% | 4.5 |
-| Political Communication | 449 | 268 | 122 | +120% | 60% | 22.3 |
-| Discourse Analysis | 216 | 107 | 62 | +73% | 50% | 8.9 |
+| Political Communication | 446 | 268 | 119 | +125% | 60% | 22.3 |
+| Survey | 94 | 54 | 24 | +125% | 57% | 4.5 |
+| Discourse Analysis | 214 | 107 | 61 | +75% | 50% | 8.9 |
 | Intercultural | 26 | 16 | 0 | — | 62% | 1.3 |
 | Computational | 3 | 1 | 1 | +0% | 33% | 0.1 |
 
@@ -62,7 +62,7 @@
 
 ### Political & Public Communication (`political-communication`)
 
-**Corpus size:** 449 papers
+**Corpus size:** 446 papers
 
 **Recent papers:**
 
@@ -98,25 +98,13 @@
 
 ### Media, Journalism & Strategic Communication (`media-communication`)
 
-**Corpus size:** 268 papers
+**Corpus size:** 265 papers
 
 **Recent papers:**
 
 - [2026-12] LIM-Fuse: Automatic Lexical Hate Speech Detection through Anchor Identification and Multi-Sourc — https://arxiv.org/abs/2612.02832
 - [2026-12] A CONTRASTIVE STUDY OF ENGLISH AND RUSSIAN MEDIA DISCOURSE AND AI-BASED ENGLISH TEACHING FOR JO — https://jiujournal.org/index.php/ijlls/article/view/1516
 - [2026-12] THE EMOTIONAL CURRENCY OF STIGMATIZATION: A COMPARATIVE ANALYSIS OF ALBANIAN AND ENGLISH MEDIA  — https://doi.org/10.52846/aucssflingv.v48i1-2.230
-
----
-
-### Discourse & Conversation Analysis (`discourse-analysis`)
-
-**Corpus size:** 216 papers
-
-**Recent papers:**
-
-- [2026-12] Early Depression Detection from Social Media Hierarchical Post-Reply Threads via Longitudinal C — https://arxiv.org/abs/2612.03745
-- [2026-12] Nurse–child communication in a pediatric surgery department: A Foucauldian discourse analysis — https://doi.org/10.1016/j.pedn.2026.11.020
-- [2026-12] Linguistic Accessibility and Access to Justice: A Discourse Analysis of Public-Facing Legal Com — https://doi.org/10.5281/zenodo.24708096
 
 ---
 
@@ -132,9 +120,21 @@
 
 ---
 
+### Discourse & Conversation Analysis (`discourse-analysis`)
+
+**Corpus size:** 214 papers
+
+**Recent papers:**
+
+- [2026-12] Early Depression Detection from Social Media Hierarchical Post-Reply Threads via Longitudinal C — https://arxiv.org/abs/2612.03745
+- [2026-12] Nurse–child communication in a pediatric surgery department: A Foucauldian discourse analysis — https://doi.org/10.1016/j.pedn.2026.11.020
+- [2026-12] Linguistic Accessibility and Access to Justice: A Discourse Analysis of Public-Facing Legal Com — https://doi.org/10.5281/zenodo.24708096
+
+---
+
 ### Reviews, Meta-Studies & Bibliometrics (`survey`)
 
-**Corpus size:** 95 papers
+**Corpus size:** 94 papers
 
 **Recent papers:**
 
