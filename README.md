@@ -199,21 +199,21 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**2007 papers** across **10 categories**.  
-Sources: **arXiv** 570 (28%).  
+**2082 papers** across **10 categories**.  
+Sources: **arXiv** 570 (27%).  
 Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/communication-rethorik-research/).
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| political-communication | **427** | 253 | ████████████ |
-| rhetorical-theory | **352** | 217 | ██████████░░ |
-| argumentation | **344** | 229 | ██████████░░ |
-| media-communication | **253** | 164 | ███████░░░░░ |
+| political-communication | **449** | 268 | ████████████ |
+| rhetorical-theory | **369** | 231 | ██████████░░ |
+| argumentation | **352** | 233 | █████████░░░ |
+| media-communication | **268** | 172 | ███████░░░░░ |
 | digital-rhetoric | **216** | 133 | ██████░░░░░░ |
-| discourse-analysis | **206** | 103 | ██████░░░░░░ |
-| survey | **92** | 53 | ███░░░░░░░░░ |
+| discourse-analysis | **216** | 107 | ██████░░░░░░ |
+| survey | **95** | 54 | ███░░░░░░░░░ |
 | multimodal | **88** | 87 | ██░░░░░░░░░░ |
 | intercultural | **26** | 16 | █░░░░░░░░░░░ |
 | computational | **3** | 1 | █░░░░░░░░░░░ |
@@ -248,22 +248,22 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/commun
 | 2021 | 1 | █░░░░░░░░░░░ |
 | 2022 | 1 | █░░░░░░░░░░░ |
 | 2023 | 19 | █░░░░░░░░░░░ |
-| 2024 | 263 | ███░░░░░░░░░ |
-| 2025 | 476 | █████░░░░░░░ |
-| 2026 | 1186 | ████████████ |
+| 2024 | 275 | ███░░░░░░░░░ |
+| 2025 | 495 | █████░░░░░░░ |
+| 2026 | 1230 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
 | Multimodal | 88 | 7.2/mo | 99% | 8699 |
-| Argumentation | 344 | 19.1/mo | 67% | 336 |
-| Media Communication | 253 | 13.7/mo | 65% | 293 |
-| Rhetorical Theory | 352 | 18.1/mo | 62% | 272 |
+| Argumentation | 352 | 19.4/mo | 66% | 342 |
+| Rhetorical Theory | 369 | 19.2/mo | 63% | 283 |
+| Media Communication | 268 | 14.3/mo | 64% | 277 |
 | Digital Rhetoric | 216 | 11.1/mo | 62% | 271 |
-| Political Communication | 427 | 21.1/mo | 59% | 179 |
-| Survey | 92 | 4.4/mo | 58% | 178 |
-| Discourse Analysis | 206 | 8.6/mo | 50% | 131 |
+| Survey | 95 | 4.5/mo | 57% | 182 |
+| Political Communication | 449 | 22.3/mo | 60% | 179 |
+| Discourse Analysis | 216 | 8.9/mo | 50% | 122 |
 | Intercultural | 26 | 1.3/mo | 62% | 62 |
 | Computational | 3 | 0.1/mo | 33% | 33 |
 
@@ -271,29 +271,29 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/commun
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| misinformation | 59 | 1.19 |
+| misinformation | 61 | 1.18 |
 | propaganda | 31 | 1.18 |
-| framing | 223 | 1.11 |
-| stance | 153 | 1.1 |
-| multimodal | 78 | 1.07 |
-| narrative | 250 | 1.05 |
-| public sphere | 39 | 1.04 |
-| metaphor | 85 | 1.0 |
+| framing | 230 | 1.11 |
+| stance | 157 | 1.1 |
+| public sphere | 41 | 1.06 |
+| multimodal | 79 | 1.05 |
+| narrative | 261 | 1.04 |
+| metaphor | 91 | 1.0 |
 
 ### Top venues
 
 | Venue | Papers |
 |-------|--------|
-| Routledge eBooks | 62 |
-| Zenodo (CERN European Organization for Nuclear Research) | 40 |
-| SSRN Electronic Journal | 29 |
-| Oxford University Press eBooks | 13 |
-| Springer eBooks | 12 |
+| Routledge eBooks | 66 |
+| Zenodo (CERN European Organization for Nuclear Research) | 46 |
+| SSRN Electronic Journal | 31 |
+| Oxford University Press eBooks | 14 |
+| Springer eBooks | 14 |
 | arXiv | 12 |
 | MED | 10 |
 | Digital Repository (National Repository of Grey Literature) | 10 |
 | Intercultural Rhetoric and Professional Communication | 8 |
-| Scholarship at UWindsor (University of Windsor) | 7 |
+| Scholarship at UWindsor (University of Windsor) | 8 |
 
 ### Research gaps (thinnest cells)
 
@@ -303,7 +303,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/commun
 | `digital-rhetoric/case-study` | 1 |
 | `multimodal/review` | 1 |
 | `survey/historical` | 1 |
-| `survey/theoretical` | 2 |
+| `media-communication/case-study` | 3 |
 
 *Generated 2026-12 by `scripts/standard_stats.py`.*
 

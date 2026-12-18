@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-13  
-**Corpus:** 2,007 papers across 10 categories
+**Generated:** 2026-12-18  
+**Corpus:** 2,082 papers across 10 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Political & Public Communication | 427 |
-| 2 | Rhetorical Theory & History | 352 |
-| 3 | Argumentation & Persuasion | 344 |
-| 4 | Media, Journalism & Strategic Communication | 253 |
-| 5 | Digital & Platform Rhetoric | 216 |
-| 6 | Discourse & Conversation Analysis | 206 |
-| 7 | Reviews, Meta-Studies & Bibliometrics | 92 |
+| 1 | Political & Public Communication | 449 |
+| 2 | Rhetorical Theory & History | 369 |
+| 3 | Argumentation & Persuasion | 352 |
+| 4 | Media, Journalism & Strategic Communication | 268 |
+| 5 | Discourse & Conversation Analysis | 216 |
+| 6 | Digital & Platform Rhetoric | 216 |
+| 7 | Reviews, Meta-Studies & Bibliometrics | 95 |
 | 8 | Multimodal, Visual & Material Rhetoric | 88 |
 
 **Time span:** 1963–2026 (median year 2012)
-**Dominant aspects:** Theory & Conceptual (561), Computational & Corpus-Based (483), Reviews & Meta-Analyses (385)
+**Dominant aspects:** Theory & Conceptual (590), Computational & Corpus-Based (490), Reviews & Meta-Analyses (406)
 
 ---
 
@@ -30,13 +30,13 @@
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Multimodal | 88 | 87 | 1 | +8600% | 99% | 7.2 |
-| Argumentation | 344 | 229 | 62 | +269% | 67% | 19.1 |
-| Media Communication | 253 | 164 | 50 | +228% | 65% | 13.7 |
-| Rhetorical Theory | 352 | 217 | 70 | +210% | 62% | 18.1 |
+| Argumentation | 352 | 233 | 62 | +276% | 66% | 19.4 |
+| Rhetorical Theory | 369 | 231 | 72 | +221% | 63% | 19.2 |
+| Media Communication | 268 | 172 | 55 | +213% | 64% | 14.3 |
 | Digital Rhetoric | 216 | 133 | 43 | +209% | 62% | 11.1 |
-| Political Communication | 427 | 253 | 115 | +120% | 59% | 21.1 |
-| Survey | 92 | 53 | 24 | +121% | 58% | 4.4 |
-| Discourse Analysis | 206 | 103 | 57 | +81% | 50% | 8.6 |
+| Survey | 95 | 54 | 24 | +125% | 57% | 4.5 |
+| Political Communication | 449 | 268 | 122 | +120% | 60% | 22.3 |
+| Discourse Analysis | 216 | 107 | 62 | +73% | 50% | 8.9 |
 | Intercultural | 26 | 16 | 0 | — | 62% | 1.3 |
 | Computational | 3 | 1 | 1 | +0% | 33% | 0.1 |
 
@@ -50,9 +50,9 @@
 | `digital-rhetoric/case-study` | 1 |
 | `multimodal/review` | 1 |
 | `survey/historical` | 1 |
-| `survey/theoretical` | 2 |
 | `media-communication/case-study` | 3 |
 | `computational/computational-methods` | 3 |
+| `survey/theoretical` | 3 |
 | `argumentation/case-study` | 4 |
 
 ---
@@ -62,31 +62,31 @@
 
 ### Political & Public Communication (`political-communication`)
 
-**Corpus size:** 427 papers
+**Corpus size:** 449 papers
 
 **Recent papers:**
 
 - [2026-12] Labelling Environmental Activists in Media and Political Discourse: A Scoping Review — https://doi.org/10.17605/osf.io/h6234
 - [2026-12] Homonationalism and Right-Wing Political Discourses in the Nordic Countries: Impacts on the LGB — https://doi.org/10.34041/ln.2026.68421
-- [2026-11] When Debate Amplifies Risk: Social-Bias Vulnerabilities in Multi-Agent Safety Deliberation — https://arxiv.org/abs/2611.04289
+- [2026-12] From Deliberation to Representation: Carl Schmitt on the Mediated Constitution of a People — https://doi.org/10.1007/978-3-031-87993-7_786-1
 
 ---
 
 ### Rhetorical Theory & History (`rhetorical-theory`)
 
-**Corpus size:** 352 papers
+**Corpus size:** 369 papers
 
 **Recent papers:**
 
 - [2026-12] Counter with peace! Persona-guided Discrete Stochastic Processes for Conditioned Counterspeech  — https://arxiv.org/abs/2612.03629
 - [2026-12] Does Fallacy Detection Prevent Judgment Change in LLMs under Fallacious Persuasion? Internal Re — https://arxiv.org/abs/2612.01248
-- [2026-11] It Depends on the Task: Rethinking Rhetorical Segmentation of Dutch Judicial Decisions — https://arxiv.org/abs/2611.20868
+- [2026-12] Nommo Prophefailure: Toward an African Rhetorical Theory of Techno-Religious Political Communic — https://doi.org/10.1080/02773945.2026.2770519
 
 ---
 
 ### Argumentation & Persuasion (`argumentation`)
 
-**Corpus size:** 344 papers
+**Corpus size:** 352 papers
 
 **Recent papers:**
 
@@ -98,13 +98,25 @@
 
 ### Media, Journalism & Strategic Communication (`media-communication`)
 
-**Corpus size:** 253 papers
+**Corpus size:** 268 papers
 
 **Recent papers:**
 
 - [2026-12] LIM-Fuse: Automatic Lexical Hate Speech Detection through Anchor Identification and Multi-Sourc — https://arxiv.org/abs/2612.02832
 - [2026-12] A CONTRASTIVE STUDY OF ENGLISH AND RUSSIAN MEDIA DISCOURSE AND AI-BASED ENGLISH TEACHING FOR JO — https://jiujournal.org/index.php/ijlls/article/view/1516
-- [2026-11] HALTT: A HAte Lexicon Through Time — https://arxiv.org/abs/2611.25862
+- [2026-12] THE EMOTIONAL CURRENCY OF STIGMATIZATION: A COMPARATIVE ANALYSIS OF ALBANIAN AND ENGLISH MEDIA  — https://doi.org/10.52846/aucssflingv.v48i1-2.230
+
+---
+
+### Discourse & Conversation Analysis (`discourse-analysis`)
+
+**Corpus size:** 216 papers
+
+**Recent papers:**
+
+- [2026-12] Early Depression Detection from Social Media Hierarchical Post-Reply Threads via Longitudinal C — https://arxiv.org/abs/2612.03745
+- [2026-12] Nurse–child communication in a pediatric surgery department: A Foucauldian discourse analysis — https://doi.org/10.1016/j.pedn.2026.11.020
+- [2026-12] Linguistic Accessibility and Access to Justice: A Discourse Analysis of Public-Facing Legal Com — https://doi.org/10.5281/zenodo.24708096
 
 ---
 
@@ -120,27 +132,15 @@
 
 ---
 
-### Discourse & Conversation Analysis (`discourse-analysis`)
-
-**Corpus size:** 206 papers
-
-**Recent papers:**
-
-- [2026-12] Early Depression Detection from Social Media Hierarchical Post-Reply Threads via Longitudinal C — https://arxiv.org/abs/2612.03745
-- [2026-12] Nurse–child communication in a pediatric surgery department: A Foucauldian discourse analysis — https://doi.org/10.1016/j.pedn.2026.11.020
-- [2026-12] Linguistic Accessibility and Access to Justice: A Discourse Analysis of Public-Facing Legal Com — https://doi.org/10.5281/zenodo.24708096
-
----
-
 ### Reviews, Meta-Studies & Bibliometrics (`survey`)
 
-**Corpus size:** 92 papers
+**Corpus size:** 95 papers
 
 **Recent papers:**
 
+- [2026-12] SYSTEMATIC REVIEW ON INSTAGRAM INFLUENCERS' ATTRIBUTES: A BIBLIOMETRIC ANALYSIS, 2016–2026 — https://eijbms.com/index.php/ms/article/view/581
 - [2026-11] Use of Information and Communication Technologies and mental health among university students:  — https://doi.org/10.37766/inplasy2026.11.0091
 - [2026-11] Systematic review of the influence of environmental communication on pro-environmental behavior — https://doi.org/10.1007/s43621-026-04816-z
-- [2026-10] Systematic Reviews in Communication Research: An Inventory of Methodological Practices — https://doi.org/10.5281/zenodo.23536427
 
 ---
 
