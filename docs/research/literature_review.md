@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-18  
-**Corpus:** 2,073 papers across 10 categories
+**Generated:** 2026-12-20  
+**Corpus:** 2,093 papers across 10 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Political & Public Communication | 446 |
-| 2 | Rhetorical Theory & History | 369 |
-| 3 | Argumentation & Persuasion | 352 |
-| 4 | Media, Journalism & Strategic Communication | 265 |
-| 5 | Digital & Platform Rhetoric | 216 |
-| 6 | Discourse & Conversation Analysis | 214 |
-| 7 | Reviews, Meta-Studies & Bibliometrics | 94 |
+| 1 | Political & Public Communication | 452 |
+| 2 | Rhetorical Theory & History | 370 |
+| 3 | Argumentation & Persuasion | 353 |
+| 4 | Media, Journalism & Strategic Communication | 271 |
+| 5 | Discourse & Conversation Analysis | 218 |
+| 6 | Digital & Platform Rhetoric | 217 |
+| 7 | Reviews, Meta-Studies & Bibliometrics | 95 |
 | 8 | Multimodal, Visual & Material Rhetoric | 88 |
 
 **Time span:** 1963–2026 (median year 2012)
-**Dominant aspects:** Theory & Conceptual (587), Computational & Corpus-Based (489), Reviews & Meta-Analyses (403)
+**Dominant aspects:** Theory & Conceptual (594), Computational & Corpus-Based (491), Reviews & Meta-Analyses (408)
 
 ---
 
@@ -30,13 +30,13 @@
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Multimodal | 88 | 87 | 1 | +8600% | 99% | 7.2 |
-| Argumentation | 352 | 233 | 62 | +276% | 66% | 19.4 |
-| Media Communication | 265 | 171 | 53 | +223% | 64% | 14.2 |
-| Rhetorical Theory | 369 | 231 | 72 | +221% | 63% | 19.2 |
-| Digital Rhetoric | 216 | 133 | 43 | +209% | 62% | 11.1 |
-| Political Communication | 446 | 268 | 119 | +125% | 60% | 22.3 |
-| Survey | 94 | 54 | 24 | +125% | 57% | 4.5 |
-| Discourse Analysis | 214 | 107 | 61 | +75% | 50% | 8.9 |
+| Argumentation | 353 | 234 | 62 | +277% | 66% | 19.5 |
+| Media Communication | 271 | 175 | 55 | +218% | 65% | 14.6 |
+| Rhetorical Theory | 370 | 231 | 73 | +216% | 62% | 19.2 |
+| Digital Rhetoric | 217 | 134 | 43 | +212% | 62% | 11.2 |
+| Political Communication | 452 | 271 | 122 | +122% | 60% | 22.6 |
+| Survey | 95 | 54 | 24 | +125% | 57% | 4.5 |
+| Discourse Analysis | 218 | 108 | 63 | +71% | 50% | 9.0 |
 | Intercultural | 26 | 16 | 0 | — | 62% | 1.3 |
 | Computational | 3 | 1 | 1 | +0% | 33% | 0.1 |
 
@@ -47,9 +47,9 @@
 | Cell | Papers |
 |------|--------:|
 | `rhetorical-theory/empirical` | 1 |
-| `digital-rhetoric/case-study` | 1 |
 | `multimodal/review` | 1 |
 | `survey/historical` | 1 |
+| `digital-rhetoric/case-study` | 2 |
 | `media-communication/case-study` | 3 |
 | `computational/computational-methods` | 3 |
 | `survey/theoretical` | 3 |
@@ -62,7 +62,7 @@
 
 ### Political & Public Communication (`political-communication`)
 
-**Corpus size:** 446 papers
+**Corpus size:** 452 papers
 
 **Recent papers:**
 
@@ -74,7 +74,7 @@
 
 ### Rhetorical Theory & History (`rhetorical-theory`)
 
-**Corpus size:** 369 papers
+**Corpus size:** 370 papers
 
 **Recent papers:**
 
@@ -86,7 +86,7 @@
 
 ### Argumentation & Persuasion (`argumentation`)
 
-**Corpus size:** 352 papers
+**Corpus size:** 353 papers
 
 **Recent papers:**
 
@@ -98,7 +98,7 @@
 
 ### Media, Journalism & Strategic Communication (`media-communication`)
 
-**Corpus size:** 265 papers
+**Corpus size:** 271 papers
 
 **Recent papers:**
 
@@ -108,21 +108,9 @@
 
 ---
 
-### Digital & Platform Rhetoric (`digital-rhetoric`)
-
-**Corpus size:** 216 papers
-
-**Recent papers:**
-
-- [2026-12] The Curious Case of Character.Ai! Design Intent, Situated Use, and the Talking Machine: An HCI  — https://arxiv.org/abs/2612.04575
-- [2026-11] Evaluating Cultural Reasoning and Robustness in LLMs for Spanish Political Discourse — https://arxiv.org/abs/2611.21535
-- [2026-11] What You Post Is What You Symptom: Estimating Psychometric Networks from Social Media Discourse — https://arxiv.org/abs/2611.21362
-
----
-
 ### Discourse & Conversation Analysis (`discourse-analysis`)
 
-**Corpus size:** 214 papers
+**Corpus size:** 218 papers
 
 **Recent papers:**
 
@@ -132,9 +120,21 @@
 
 ---
 
+### Digital & Platform Rhetoric (`digital-rhetoric`)
+
+**Corpus size:** 217 papers
+
+**Recent papers:**
+
+- [2026-12] The Curious Case of Character.Ai! Design Intent, Situated Use, and the Talking Machine: An HCI  — https://arxiv.org/abs/2612.04575
+- [2026-11] Evaluating Cultural Reasoning and Robustness in LLMs for Spanish Political Discourse — https://arxiv.org/abs/2611.21535
+- [2026-11] What You Post Is What You Symptom: Estimating Psychometric Networks from Social Media Discourse — https://arxiv.org/abs/2611.21362
+
+---
+
 ### Reviews, Meta-Studies & Bibliometrics (`survey`)
 
-**Corpus size:** 94 papers
+**Corpus size:** 95 papers
 
 **Recent papers:**
 
