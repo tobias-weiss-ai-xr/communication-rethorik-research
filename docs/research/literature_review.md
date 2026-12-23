@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-21  
-**Corpus:** 2,085 papers across 10 categories
+**Generated:** 2026-12-23  
+**Corpus:** 2,106 papers across 10 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Political & Public Communication | 450 |
-| 2 | Rhetorical Theory & History | 370 |
-| 3 | Argumentation & Persuasion | 353 |
-| 4 | Media, Journalism & Strategic Communication | 268 |
-| 5 | Digital & Platform Rhetoric | 217 |
-| 6 | Discourse & Conversation Analysis | 216 |
-| 7 | Reviews, Meta-Studies & Bibliometrics | 94 |
+| 1 | Political & Public Communication | 455 |
+| 2 | Rhetorical Theory & History | 372 |
+| 3 | Argumentation & Persuasion | 355 |
+| 4 | Media, Journalism & Strategic Communication | 274 |
+| 5 | Discourse & Conversation Analysis | 221 |
+| 6 | Digital & Platform Rhetoric | 217 |
+| 7 | Reviews, Meta-Studies & Bibliometrics | 95 |
 | 8 | Multimodal, Visual & Material Rhetoric | 88 |
 
 **Time span:** 1963–2026 (median year 2012)
-**Dominant aspects:** Theory & Conceptual (591), Computational & Corpus-Based (491), Reviews & Meta-Analyses (405)
+**Dominant aspects:** Theory & Conceptual (597), Computational & Corpus-Based (492), Reviews & Meta-Analyses (411)
 
 ---
 
@@ -30,13 +30,13 @@
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Multimodal | 88 | 87 | 1 | +8600% | 99% | 7.2 |
-| Argumentation | 353 | 234 | 62 | +277% | 66% | 19.5 |
-| Media Communication | 268 | 174 | 53 | +228% | 65% | 14.5 |
-| Rhetorical Theory | 370 | 231 | 73 | +216% | 62% | 19.2 |
+| Argumentation | 355 | 236 | 62 | +281% | 66% | 19.7 |
+| Media Communication | 274 | 177 | 56 | +216% | 65% | 14.8 |
+| Rhetorical Theory | 372 | 232 | 74 | +214% | 62% | 19.3 |
 | Digital Rhetoric | 217 | 134 | 43 | +212% | 62% | 11.2 |
-| Political Communication | 450 | 271 | 120 | +126% | 60% | 22.6 |
-| Survey | 94 | 54 | 24 | +125% | 57% | 4.5 |
-| Discourse Analysis | 216 | 108 | 62 | +74% | 50% | 9.0 |
+| Political Communication | 455 | 274 | 122 | +125% | 60% | 22.8 |
+| Survey | 95 | 54 | 24 | +125% | 57% | 4.5 |
+| Discourse Analysis | 221 | 109 | 65 | +68% | 49% | 9.1 |
 | Intercultural | 26 | 16 | 0 | — | 62% | 1.3 |
 | Computational | 3 | 1 | 1 | +0% | 33% | 0.1 |
 
@@ -62,7 +62,7 @@
 
 ### Political & Public Communication (`political-communication`)
 
-**Corpus size:** 450 papers
+**Corpus size:** 455 papers
 
 **Recent papers:**
 
@@ -74,7 +74,7 @@
 
 ### Rhetorical Theory & History (`rhetorical-theory`)
 
-**Corpus size:** 370 papers
+**Corpus size:** 372 papers
 
 **Recent papers:**
 
@@ -86,7 +86,7 @@
 
 ### Argumentation & Persuasion (`argumentation`)
 
-**Corpus size:** 353 papers
+**Corpus size:** 355 papers
 
 **Recent papers:**
 
@@ -98,13 +98,25 @@
 
 ### Media, Journalism & Strategic Communication (`media-communication`)
 
-**Corpus size:** 268 papers
+**Corpus size:** 274 papers
 
 **Recent papers:**
 
 - [2026-12] LIM-Fuse: Automatic Lexical Hate Speech Detection through Anchor Identification and Multi-Sourc — https://arxiv.org/abs/2612.02832
 - [2026-12] A CONTRASTIVE STUDY OF ENGLISH AND RUSSIAN MEDIA DISCOURSE AND AI-BASED ENGLISH TEACHING FOR JO — https://jiujournal.org/index.php/ijlls/article/view/1516
 - [2026-12] THE EMOTIONAL CURRENCY OF STIGMATIZATION: A COMPARATIVE ANALYSIS OF ALBANIAN AND ENGLISH MEDIA  — https://doi.org/10.52846/aucssflingv.v48i1-2.230
+
+---
+
+### Discourse & Conversation Analysis (`discourse-analysis`)
+
+**Corpus size:** 221 papers
+
+**Recent papers:**
+
+- [2026-12] Early Depression Detection from Social Media Hierarchical Post-Reply Threads via Longitudinal C — https://arxiv.org/abs/2612.03745
+- [2026-12] Nurse–child communication in a pediatric surgery department: A Foucauldian discourse analysis — https://doi.org/10.1016/j.pedn.2026.11.020
+- [2026-12] Linguistic Accessibility and Access to Justice: A Discourse Analysis of Public-Facing Legal Com — https://doi.org/10.5281/zenodo.24708096
 
 ---
 
@@ -120,21 +132,9 @@
 
 ---
 
-### Discourse & Conversation Analysis (`discourse-analysis`)
-
-**Corpus size:** 216 papers
-
-**Recent papers:**
-
-- [2026-12] Early Depression Detection from Social Media Hierarchical Post-Reply Threads via Longitudinal C — https://arxiv.org/abs/2612.03745
-- [2026-12] Nurse–child communication in a pediatric surgery department: A Foucauldian discourse analysis — https://doi.org/10.1016/j.pedn.2026.11.020
-- [2026-12] Linguistic Accessibility and Access to Justice: A Discourse Analysis of Public-Facing Legal Com — https://doi.org/10.5281/zenodo.24708096
-
----
-
 ### Reviews, Meta-Studies & Bibliometrics (`survey`)
 
-**Corpus size:** 94 papers
+**Corpus size:** 95 papers
 
 **Recent papers:**
 
