@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2026-12-23  
-**Corpus:** 2,106 papers across 10 categories
+**Corpus:** 2,098 papers across 10 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Political & Public Communication | 455 |
+| 1 | Political & Public Communication | 453 |
 | 2 | Rhetorical Theory & History | 372 |
 | 3 | Argumentation & Persuasion | 355 |
-| 4 | Media, Journalism & Strategic Communication | 274 |
-| 5 | Discourse & Conversation Analysis | 221 |
+| 4 | Media, Journalism & Strategic Communication | 271 |
+| 5 | Discourse & Conversation Analysis | 219 |
 | 6 | Digital & Platform Rhetoric | 217 |
-| 7 | Reviews, Meta-Studies & Bibliometrics | 95 |
+| 7 | Reviews, Meta-Studies & Bibliometrics | 94 |
 | 8 | Multimodal, Visual & Material Rhetoric | 88 |
 
 **Time span:** 1963–2026 (median year 2012)
-**Dominant aspects:** Theory & Conceptual (597), Computational & Corpus-Based (492), Reviews & Meta-Analyses (411)
+**Dominant aspects:** Theory & Conceptual (594), Computational & Corpus-Based (492), Reviews & Meta-Analyses (408)
 
 ---
 
@@ -31,12 +31,12 @@
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Multimodal | 88 | 87 | 1 | +8600% | 99% | 7.2 |
 | Argumentation | 355 | 236 | 62 | +281% | 66% | 19.7 |
-| Media Communication | 274 | 177 | 56 | +216% | 65% | 14.8 |
+| Media Communication | 271 | 176 | 54 | +226% | 65% | 14.7 |
 | Rhetorical Theory | 372 | 232 | 74 | +214% | 62% | 19.3 |
 | Digital Rhetoric | 217 | 134 | 43 | +212% | 62% | 11.2 |
-| Political Communication | 455 | 274 | 122 | +125% | 60% | 22.8 |
-| Survey | 95 | 54 | 24 | +125% | 57% | 4.5 |
-| Discourse Analysis | 221 | 109 | 65 | +68% | 49% | 9.1 |
+| Political Communication | 453 | 274 | 120 | +128% | 60% | 22.8 |
+| Survey | 94 | 54 | 24 | +125% | 57% | 4.5 |
+| Discourse Analysis | 219 | 109 | 64 | +70% | 50% | 9.1 |
 | Intercultural | 26 | 16 | 0 | — | 62% | 1.3 |
 | Computational | 3 | 1 | 1 | +0% | 33% | 0.1 |
 
@@ -62,7 +62,7 @@
 
 ### Political & Public Communication (`political-communication`)
 
-**Corpus size:** 455 papers
+**Corpus size:** 453 papers
 
 **Recent papers:**
 
@@ -98,7 +98,7 @@
 
 ### Media, Journalism & Strategic Communication (`media-communication`)
 
-**Corpus size:** 274 papers
+**Corpus size:** 271 papers
 
 **Recent papers:**
 
@@ -110,7 +110,7 @@
 
 ### Discourse & Conversation Analysis (`discourse-analysis`)
 
-**Corpus size:** 221 papers
+**Corpus size:** 219 papers
 
 **Recent papers:**
 
@@ -134,7 +134,7 @@
 
 ### Reviews, Meta-Studies & Bibliometrics (`survey`)
 
-**Corpus size:** 95 papers
+**Corpus size:** 94 papers
 
 **Recent papers:**
 

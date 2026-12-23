@@ -1,27 +1,27 @@
 # Trends (12-Month View)
 
 **Generated:** 2026-12-23  
-**Window:** since 2025-12 — 1320 of 2106 papers
+**Window:** since 2025-12 — 1319 of 2098 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
-| misinformation | 62 | 84 | 1.2× |
+| misinformation | 62 | 82 | 1.2× |
 | propaganda | 32 | 43 | 1.2× |
 | framing | 235 | 338 | 1.1× |
-| stance | 160 | 232 | 1.1× |
+| stance | 160 | 231 | 1.1× |
+| multimodal | 80 | 121 | 1.1× |
 | public sphere | 41 | 62 | 1.1× |
-| narrative | 264 | 404 | 1.0× |
-| metaphor | 94 | 149 | 1.0× |
-| multimodal | 80 | 122 | 1.0× |
+| narrative | 264 | 403 | 1.0× |
+| metaphor | 94 | 148 | 1.0× |
 | logos | 51 | 85 | 1.0× |
-| discourse | 553 | 965 | 0.9× |
+| discourse | 552 | 957 | 0.9× |
 | rhetorical | 262 | 473 | 0.9× |
 | persuasion | 218 | 386 | 0.9× |
-| political communication | 154 | 265 | 0.9× |
-| audience | 147 | 251 | 0.9× |
-| deliberation | 122 | 214 | 0.9× |
+| political communication | 154 | 263 | 0.9× |
+| audience | 146 | 248 | 0.9× |
+| deliberation | 122 | 212 | 0.9× |
 
 ## 📈 Fastest-Growing Cells
 
@@ -39,8 +39,8 @@
 | `discourse-analysis/computational-methods` | 25 | 35 | 71% |
 | `political-communication/computational-methods` | 39 | 55 | 71% |
 | `rhetorical-theory/theoretical` | 144 | 206 | 70% |
-| `media-communication/theoretical` | 40 | 63 | 63% |
+| `media-communication/theoretical` | 39 | 62 | 63% |
 | `intercultural/empirical` | 16 | 26 | 62% |
-| `rhetorical-theory/computational-methods` | 10 | 17 | 59% |
+| `survey/review` | 53 | 90 | 59% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.
