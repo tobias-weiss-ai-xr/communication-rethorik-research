@@ -199,7 +199,7 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**2085 papers** across **10 categories**.  
+**2106 papers** across **10 categories**.  
 Sources: **arXiv** 570 (27%).  
 Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/communication-rethorik-research/).
 
@@ -207,13 +207,13 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/commun
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| political-communication | **450** | 271 | ████████████ |
-| rhetorical-theory | **370** | 231 | ██████████░░ |
-| argumentation | **353** | 234 | █████████░░░ |
-| media-communication | **268** | 174 | ███████░░░░░ |
+| political-communication | **455** | 274 | ████████████ |
+| rhetorical-theory | **372** | 232 | ██████████░░ |
+| argumentation | **355** | 236 | █████████░░░ |
+| media-communication | **274** | 177 | ███████░░░░░ |
+| discourse-analysis | **221** | 109 | ██████░░░░░░ |
 | digital-rhetoric | **217** | 134 | ██████░░░░░░ |
-| discourse-analysis | **216** | 108 | ██████░░░░░░ |
-| survey | **94** | 54 | ███░░░░░░░░░ |
+| survey | **95** | 54 | ███░░░░░░░░░ |
 | multimodal | **88** | 87 | ██░░░░░░░░░░ |
 | intercultural | **26** | 16 | █░░░░░░░░░░░ |
 | computational | **3** | 1 | █░░░░░░░░░░░ |
@@ -248,22 +248,22 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/commun
 | 2021 | 1 | █░░░░░░░░░░░ |
 | 2022 | 1 | █░░░░░░░░░░░ |
 | 2023 | 19 | █░░░░░░░░░░░ |
-| 2024 | 272 | ███░░░░░░░░░ |
-| 2025 | 493 | █████░░░░░░░ |
-| 2026 | 1238 | ████████████ |
+| 2024 | 275 | ███░░░░░░░░░ |
+| 2025 | 501 | █████░░░░░░░ |
+| 2026 | 1248 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
 | Multimodal | 88 | 7.2/mo | 99% | 8699 |
-| Argumentation | 353 | 19.5/mo | 66% | 344 |
-| Media Communication | 268 | 14.5/mo | 65% | 293 |
-| Rhetorical Theory | 370 | 19.2/mo | 62% | 279 |
+| Argumentation | 355 | 19.7/mo | 66% | 347 |
+| Media Communication | 274 | 14.8/mo | 65% | 281 |
+| Rhetorical Theory | 372 | 19.3/mo | 62% | 276 |
 | Digital Rhetoric | 217 | 11.2/mo | 62% | 273 |
-| Political Communication | 450 | 22.6/mo | 60% | 186 |
-| Survey | 94 | 4.5/mo | 57% | 182 |
-| Discourse Analysis | 216 | 9.0/mo | 50% | 124 |
+| Political Communication | 455 | 22.8/mo | 60% | 185 |
+| Survey | 95 | 4.5/mo | 57% | 182 |
+| Discourse Analysis | 221 | 9.1/mo | 49% | 117 |
 | Intercultural | 26 | 1.3/mo | 62% | 62 |
 | Computational | 3 | 0.1/mo | 33% | 33 |
 
@@ -271,21 +271,21 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/commun
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| misinformation | 61 | 1.2 |
-| propaganda | 31 | 1.17 |
-| framing | 232 | 1.11 |
-| stance | 159 | 1.1 |
-| multimodal | 79 | 1.05 |
-| public sphere | 41 | 1.05 |
-| narrative | 262 | 1.04 |
-| metaphor | 92 | 1.0 |
+| propaganda | 32 | 1.19 |
+| misinformation | 62 | 1.18 |
+| framing | 235 | 1.11 |
+| stance | 160 | 1.1 |
+| public sphere | 41 | 1.06 |
+| multimodal | 80 | 1.05 |
+| narrative | 264 | 1.04 |
+| metaphor | 94 | 1.01 |
 
 ### Top venues
 
 | Venue | Papers |
 |-------|--------|
-| Routledge eBooks | 65 |
-| Zenodo (CERN European Organization for Nuclear Research) | 47 |
+| Routledge eBooks | 66 |
+| Zenodo (CERN European Organization for Nuclear Research) | 48 |
 | SSRN Electronic Journal | 31 |
 | Oxford University Press eBooks | 14 |
 | Springer eBooks | 14 |
