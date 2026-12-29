@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-28  
-**Corpus:** 2,098 papers across 10 categories
+**Generated:** 2026-12-29  
+**Corpus:** 2,131 papers across 10 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Political & Public Communication | 453 |
-| 2 | Rhetorical Theory & History | 372 |
-| 3 | Argumentation & Persuasion | 355 |
-| 4 | Media, Journalism & Strategic Communication | 271 |
-| 5 | Discourse & Conversation Analysis | 219 |
+| 1 | Political & Public Communication | 464 |
+| 2 | Rhetorical Theory & History | 381 |
+| 3 | Argumentation & Persuasion | 358 |
+| 4 | Media, Journalism & Strategic Communication | 275 |
+| 5 | Discourse & Conversation Analysis | 223 |
 | 6 | Digital & Platform Rhetoric | 217 |
-| 7 | Reviews, Meta-Studies & Bibliometrics | 94 |
+| 7 | Reviews, Meta-Studies & Bibliometrics | 96 |
 | 8 | Multimodal, Visual & Material Rhetoric | 88 |
 
 **Time span:** 1963–2026 (median year 2012)
-**Dominant aspects:** Theory & Conceptual (594), Computational & Corpus-Based (492), Reviews & Meta-Analyses (408)
+**Dominant aspects:** Theory & Conceptual (608), Computational & Corpus-Based (494), Reviews & Meta-Analyses (415)
 
 ---
 
@@ -30,13 +30,13 @@
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Multimodal | 88 | 87 | 1 | +8600% | 99% | 7.2 |
-| Argumentation | 355 | 236 | 62 | +281% | 66% | 19.7 |
-| Media Communication | 271 | 176 | 54 | +226% | 65% | 14.7 |
-| Rhetorical Theory | 372 | 232 | 74 | +214% | 62% | 19.3 |
+| Argumentation | 358 | 239 | 62 | +286% | 67% | 19.9 |
+| Rhetorical Theory | 381 | 239 | 74 | +223% | 63% | 19.9 |
+| Media Communication | 275 | 178 | 56 | +218% | 65% | 14.8 |
 | Digital Rhetoric | 217 | 134 | 43 | +212% | 62% | 11.2 |
-| Political Communication | 453 | 274 | 120 | +128% | 60% | 22.8 |
-| Survey | 94 | 54 | 24 | +125% | 57% | 4.5 |
-| Discourse Analysis | 219 | 109 | 64 | +70% | 50% | 9.1 |
+| Political Communication | 464 | 283 | 122 | +132% | 61% | 23.6 |
+| Survey | 96 | 55 | 24 | +129% | 57% | 4.6 |
+| Discourse Analysis | 223 | 111 | 65 | +71% | 50% | 9.2 |
 | Intercultural | 26 | 16 | 0 | — | 62% | 1.3 |
 | Computational | 3 | 1 | 1 | +0% | 33% | 0.1 |
 
@@ -62,7 +62,7 @@
 
 ### Political & Public Communication (`political-communication`)
 
-**Corpus size:** 453 papers
+**Corpus size:** 464 papers
 
 **Recent papers:**
 
@@ -74,7 +74,7 @@
 
 ### Rhetorical Theory & History (`rhetorical-theory`)
 
-**Corpus size:** 372 papers
+**Corpus size:** 381 papers
 
 **Recent papers:**
 
@@ -86,7 +86,7 @@
 
 ### Argumentation & Persuasion (`argumentation`)
 
-**Corpus size:** 355 papers
+**Corpus size:** 358 papers
 
 **Recent papers:**
 
@@ -98,7 +98,7 @@
 
 ### Media, Journalism & Strategic Communication (`media-communication`)
 
-**Corpus size:** 271 papers
+**Corpus size:** 275 papers
 
 **Recent papers:**
 
@@ -110,7 +110,7 @@
 
 ### Discourse & Conversation Analysis (`discourse-analysis`)
 
-**Corpus size:** 219 papers
+**Corpus size:** 223 papers
 
 **Recent papers:**
 
@@ -134,13 +134,13 @@
 
 ### Reviews, Meta-Studies & Bibliometrics (`survey`)
 
-**Corpus size:** 94 papers
+**Corpus size:** 96 papers
 
 **Recent papers:**
 
 - [2026-12] SYSTEMATIC REVIEW ON INSTAGRAM INFLUENCERS' ATTRIBUTES: A BIBLIOMETRIC ANALYSIS, 2016–2026 — https://eijbms.com/index.php/ms/article/view/581
+- [2026-12] Examining Education and Society through AI-Mediated Communication Research: A Systematic Litera — https://doi.org/10.2991/978-94-6239-937-2_3
 - [2026-11] Use of Information and Communication Technologies and mental health among university students:  — https://doi.org/10.37766/inplasy2026.11.0091
-- [2026-11] Systematic review of the influence of environmental communication on pro-environmental behavior — https://doi.org/10.1007/s43621-026-04816-z
 
 ---
 

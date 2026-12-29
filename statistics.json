@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 2098,
+    "total_papers": 2131,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 10,
@@ -15,24 +15,24 @@
     }
   },
   "by_category": {
-    "argumentation": 355,
+    "argumentation": 358,
     "computational": 3,
     "digital-rhetoric": 217,
-    "discourse-analysis": 219,
+    "discourse-analysis": 223,
     "intercultural": 26,
-    "media-communication": 271,
+    "media-communication": 275,
     "multimodal": 88,
-    "political-communication": 453,
-    "rhetorical-theory": 372,
-    "survey": 94
+    "political-communication": 464,
+    "rhetorical-theory": 381,
+    "survey": 96
   },
   "by_subcategory": {
-    "case-study": 42,
-    "computational-methods": 492,
-    "empirical": 321,
-    "historical": 241,
-    "review": 408,
-    "theoretical": 594
+    "case-study": 43,
+    "computational-methods": 494,
+    "empirical": 323,
+    "historical": 248,
+    "review": 415,
+    "theoretical": 608
   },
   "by_year": {
     "1963": 1,
@@ -61,43 +61,43 @@
     "2021": 1,
     "2022": 1,
     "2023": 19,
-    "2024": 272,
-    "2025": 497,
-    "2026": 1247
+    "2024": 277,
+    "2025": 501,
+    "2026": 1271
   },
   "by_cell": {
-    "rhetorical-theory/theoretical": 206,
-    "argumentation/computational-methods": 181,
-    "political-communication/theoretical": 148,
-    "rhetorical-theory/historical": 128,
+    "rhetorical-theory/theoretical": 210,
+    "argumentation/computational-methods": 182,
+    "political-communication/theoretical": 154,
+    "rhetorical-theory/historical": 133,
     "political-communication/empirical": 111,
     "media-communication/computational-methods": 102,
     "digital-rhetoric/empirical": 101,
-    "survey/review": 90,
+    "survey/review": 92,
     "multimodal/computational-methods": 87,
-    "political-communication/review": 80,
+    "political-communication/review": 83,
     "discourse-analysis/theoretical": 72,
+    "media-communication/theoretical": 64,
     "argumentation/review": 62,
-    "media-communication/theoretical": 62,
-    "argumentation/theoretical": 58,
-    "media-communication/review": 57,
-    "discourse-analysis/review": 55,
-    "political-communication/computational-methods": 55,
+    "argumentation/theoretical": 60,
+    "media-communication/review": 58,
+    "discourse-analysis/review": 56,
+    "political-communication/computational-methods": 56,
     "digital-rhetoric/theoretical": 45,
     "digital-rhetoric/review": 43,
-    "political-communication/historical": 41,
+    "political-communication/historical": 42,
     "discourse-analysis/computational-methods": 35,
     "media-communication/empirical": 32,
+    "discourse-analysis/empirical": 28,
     "intercultural/empirical": 26,
-    "discourse-analysis/empirical": 26,
     "argumentation/historical": 26,
     "argumentation/empirical": 24,
     "rhetorical-theory/review": 20,
     "political-communication/case-study": 18,
     "rhetorical-theory/computational-methods": 17,
     "discourse-analysis/historical": 16,
-    "discourse-analysis/case-study": 15,
-    "media-communication/historical": 15,
+    "discourse-analysis/case-study": 16,
+    "media-communication/historical": 16,
     "digital-rhetoric/historical": 14,
     "digital-rhetoric/computational-methods": 12,
     "argumentation/case-study": 4,
@@ -111,44 +111,44 @@
   },
   "emerging_themes_12m": [
     {
-      "keyword": "misinformation",
-      "papers": 62
-    },
-    {
       "keyword": "propaganda",
       "papers": 32
     },
     {
+      "keyword": "misinformation",
+      "papers": 62
+    },
+    {
       "keyword": "framing",
-      "papers": 235
+      "papers": 241
     },
     {
       "keyword": "stance",
-      "papers": 160
-    },
-    {
-      "keyword": "multimodal",
-      "papers": 80
+      "papers": 163
     },
     {
       "keyword": "public sphere",
-      "papers": 41
+      "papers": 43
     },
     {
       "keyword": "narrative",
-      "papers": 264
+      "papers": 266
+    },
+    {
+      "keyword": "multimodal",
+      "papers": 81
     },
     {
       "keyword": "metaphor",
-      "papers": 94
+      "papers": 96
     },
     {
       "keyword": "logos",
-      "papers": 51
+      "papers": 54
     },
     {
-      "keyword": "audience",
-      "papers": 146
+      "keyword": "pathos",
+      "papers": 55
     }
   ],
   "momentum": [
@@ -166,35 +166,35 @@
     {
       "id": "argumentation",
       "name": "Argumentation",
-      "total": 355,
-      "recent": 236,
+      "total": 358,
+      "recent": 239,
       "prior": 62,
-      "growth_pct": 280.6,
-      "recent_share": 0.665,
-      "papers_per_month": 19.7,
-      "score": 347.1
-    },
-    {
-      "id": "media-communication",
-      "name": "Media Communication",
-      "total": 271,
-      "recent": 176,
-      "prior": 54,
-      "growth_pct": 225.9,
-      "recent_share": 0.649,
-      "papers_per_month": 14.7,
-      "score": 290.8
+      "growth_pct": 285.5,
+      "recent_share": 0.668,
+      "papers_per_month": 19.9,
+      "score": 352.3
     },
     {
       "id": "rhetorical-theory",
       "name": "Rhetorical Theory",
-      "total": 372,
-      "recent": 232,
+      "total": 381,
+      "recent": 239,
       "prior": 74,
-      "growth_pct": 213.5,
-      "recent_share": 0.624,
-      "papers_per_month": 19.3,
-      "score": 275.9
+      "growth_pct": 223.0,
+      "recent_share": 0.627,
+      "papers_per_month": 19.9,
+      "score": 285.7
+    },
+    {
+      "id": "media-communication",
+      "name": "Media Communication",
+      "total": 275,
+      "recent": 178,
+      "prior": 56,
+      "growth_pct": 217.9,
+      "recent_share": 0.647,
+      "papers_per_month": 14.8,
+      "score": 282.6
     },
     {
       "id": "digital-rhetoric",
@@ -210,35 +210,35 @@
     {
       "id": "political-communication",
       "name": "Political Communication",
-      "total": 453,
-      "recent": 274,
-      "prior": 120,
-      "growth_pct": 128.3,
-      "recent_share": 0.605,
-      "papers_per_month": 22.8,
-      "score": 188.8
+      "total": 464,
+      "recent": 283,
+      "prior": 122,
+      "growth_pct": 132.0,
+      "recent_share": 0.61,
+      "papers_per_month": 23.6,
+      "score": 193.0
     },
     {
       "id": "survey",
       "name": "Survey",
-      "total": 94,
-      "recent": 54,
+      "total": 96,
+      "recent": 55,
       "prior": 24,
-      "growth_pct": 125.0,
-      "recent_share": 0.574,
-      "papers_per_month": 4.5,
-      "score": 182.4
+      "growth_pct": 129.2,
+      "recent_share": 0.573,
+      "papers_per_month": 4.6,
+      "score": 186.5
     },
     {
       "id": "discourse-analysis",
       "name": "Discourse Analysis",
-      "total": 219,
-      "recent": 109,
-      "prior": 64,
-      "growth_pct": 70.3,
+      "total": 223,
+      "recent": 111,
+      "prior": 65,
+      "growth_pct": 70.8,
       "recent_share": 0.498,
-      "papers_per_month": 9.1,
-      "score": 120.1
+      "papers_per_month": 9.2,
+      "score": 120.6
     },
     {
       "id": "intercultural",
@@ -271,7 +271,7 @@
       "2023": 1,
       "2024": 56,
       "2025": 67,
-      "2026": 228
+      "2026": 231
     },
     "computational": {
       "2024": 1,
@@ -297,9 +297,9 @@
       "2019": 1,
       "2022": 1,
       "2023": 1,
-      "2024": 39,
-      "2025": 72,
-      "2026": 97
+      "2024": 40,
+      "2025": 73,
+      "2026": 99
     },
     "intercultural": {
       "2011": 8,
@@ -315,9 +315,9 @@
       "2019": 1,
       "2020": 3,
       "2023": 2,
-      "2024": 33,
-      "2025": 61,
-      "2026": 167
+      "2024": 34,
+      "2025": 62,
+      "2026": 169
     },
     "multimodal": {
       "2025": 1,
@@ -329,8 +329,8 @@
       "2008": 8,
       "2023": 3,
       "2024": 49,
-      "2025": 136,
-      "2026": 255
+      "2025": 138,
+      "2026": 264
     },
     "rhetorical-theory": {
       "1963": 1,
@@ -348,142 +348,142 @@
       "2020": 1,
       "2021": 1,
       "2023": 3,
-      "2024": 48,
+      "2024": 50,
       "2025": 87,
-      "2026": 216
+      "2026": 223
     },
     "survey": {
       "2016": 1,
       "2023": 1,
-      "2024": 14,
+      "2024": 15,
       "2025": 28,
-      "2026": 50
+      "2026": 51
     }
   },
   "keyword_bursts": [
-    {
-      "keyword": "misinformation",
-      "recent": 62,
-      "total": 82,
-      "burst_score": 1.2,
-      "recent_share": 0.047
-    },
     {
       "keyword": "propaganda",
       "recent": 32,
       "total": 43,
       "burst_score": 1.18,
-      "recent_share": 0.0243
+      "recent_share": 0.0238
+    },
+    {
+      "keyword": "misinformation",
+      "recent": 62,
+      "total": 84,
+      "burst_score": 1.17,
+      "recent_share": 0.0462
     },
     {
       "keyword": "framing",
-      "recent": 235,
-      "total": 338,
+      "recent": 241,
+      "total": 345,
       "burst_score": 1.11,
-      "recent_share": 0.1782
+      "recent_share": 0.1794
     },
     {
       "keyword": "stance",
-      "recent": 160,
-      "total": 231,
+      "recent": 163,
+      "total": 235,
       "burst_score": 1.1,
-      "recent_share": 0.1213
-    },
-    {
-      "keyword": "multimodal",
-      "recent": 80,
-      "total": 121,
-      "burst_score": 1.05,
-      "recent_share": 0.0607
+      "recent_share": 0.1214
     },
     {
       "keyword": "public sphere",
-      "recent": 41,
-      "total": 62,
-      "burst_score": 1.05,
-      "recent_share": 0.0311
+      "recent": 43,
+      "total": 64,
+      "burst_score": 1.07,
+      "recent_share": 0.032
     },
     {
       "keyword": "narrative",
-      "recent": 264,
-      "total": 403,
+      "recent": 266,
+      "total": 407,
       "burst_score": 1.04,
-      "recent_share": 0.2002
+      "recent_share": 0.1981
+    },
+    {
+      "keyword": "multimodal",
+      "recent": 81,
+      "total": 123,
+      "burst_score": 1.04,
+      "recent_share": 0.0603
     },
     {
       "keyword": "metaphor",
-      "recent": 94,
-      "total": 148,
+      "recent": 96,
+      "total": 151,
       "burst_score": 1.01,
-      "recent_share": 0.0713
+      "recent_share": 0.0715
     },
     {
       "keyword": "logos",
-      "recent": 51,
-      "total": 85,
-      "burst_score": 0.95,
-      "recent_share": 0.0387
-    },
-    {
-      "keyword": "audience",
-      "recent": 146,
-      "total": 248,
-      "burst_score": 0.94,
-      "recent_share": 0.1107
+      "recent": 54,
+      "total": 89,
+      "burst_score": 0.96,
+      "recent_share": 0.0402
     },
     {
       "keyword": "pathos",
-      "recent": 52,
-      "total": 88,
-      "burst_score": 0.94,
-      "recent_share": 0.0394
+      "recent": 55,
+      "total": 92,
+      "burst_score": 0.95,
+      "recent_share": 0.041
     },
     {
       "keyword": "political communication",
-      "recent": 154,
-      "total": 263,
+      "recent": 158,
+      "total": 269,
       "burst_score": 0.93,
-      "recent_share": 0.1168
+      "recent_share": 0.1176
+    },
+    {
+      "keyword": "audience",
+      "recent": 152,
+      "total": 258,
+      "burst_score": 0.93,
+      "recent_share": 0.1132
     },
     {
       "keyword": "discourse",
-      "recent": 552,
-      "total": 957,
+      "recent": 567,
+      "total": 980,
       "burst_score": 0.92,
-      "recent_share": 0.4185
-    },
-    {
-      "keyword": "deliberation",
-      "recent": 122,
-      "total": 212,
-      "burst_score": 0.92,
-      "recent_share": 0.0925
+      "recent_share": 0.4222
     },
     {
       "keyword": "persuasion",
-      "recent": 218,
-      "total": 386,
-      "burst_score": 0.9,
-      "recent_share": 0.1653
+      "recent": 224,
+      "total": 392,
+      "burst_score": 0.91,
+      "recent_share": 0.1668
+    },
+    {
+      "keyword": "deliberation",
+      "recent": 124,
+      "total": 216,
+      "burst_score": 0.91,
+      "recent_share": 0.0923
     }
   ],
   "source_breakdown": {
-    "arxiv": 570,
-    "doi": 1239,
-    "other": 289
+    "arxiv": 571,
+    "doi": 1265,
+    "other": 295
   },
   "venues": [
     {
       "name": "Routledge eBooks",
-      "papers": 65
+      "papers": 66
     },
     {
       "name": "Zenodo (CERN European Organization for Nuclear Research)",
-      "papers": 48
+      "papers": 51
     },
     {
       "name": "SSRN Electronic Journal",
-      "papers": 31
+      "papers": 33
     },
     {
       "name": "Oxford University Press eBooks",
@@ -495,7 +495,7 @@
     },
     {
       "name": "arXiv",
-      "papers": 12
+      "papers": 13
     },
     {
       "name": "MED",
@@ -604,15 +604,15 @@
       },
       {
         "cell": "discourse-analysis/case-study",
-        "total": 15,
+        "total": 16,
         "recent": 7,
-        "recent_share": 0.47
+        "recent_share": 0.44
       },
       {
         "cell": "media-communication/historical",
-        "total": 15,
+        "total": 16,
         "recent": 7,
-        "recent_share": 0.47
+        "recent_share": 0.44
       },
       {
         "cell": "political-communication/case-study",
