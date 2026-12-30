@@ -320,6 +320,7 @@
 - [2026] **James and Rhetoric** *Oxford University Press eBooks* [[paper](https://doi.org/10.1093/9780190266271.003.0028)]
 - [2026] **Cross-Linguistic Application of the Encyclopedia of Arabic Rhetoric** [[paper](https://doi.org/10.64393/balagha.cross.linguistic)]
 - [2026] **Artificial intelligence-driven politics in progress – reports from the development of political chatbots** *VAKKI Publications* [[paper](https://doi.org/10.70484/vakki.182057)]
+- [2026] **The The Ethics of Persuasion in Legal Discourse: From Classical Rhetoric to AI and Contemporary Contract Law** *Acta Universitatis Lodziensis. Folia Iuridica* [[paper](https://doi.org/10.18778/0208-6069.116.04)]
 - [2026] **Persuasive technology in human–AI communication** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003540335-3)]
 - [2026] **Manifesto of Truthlessness - Truth-Apt Communication under Conditions of Generalised Suspicion** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24044416)]
 - [2026] **Ethos, Pathos, and Logos in Political Persuasion: A Discourse Analysis of Obama’s 2008 Campaign Rhetoric** *Social Sciences and Humanities* [[paper](https://doi.org/10.63313/ssh.9141)]
@@ -1067,6 +1068,7 @@
 - [2026] **Risk Communication and Persuasion in Online Cataract Surgery Information: A Discourse Analysis** *British Journal of Contemporary Research* [[paper](https://doi.org/10.67693/bjcr-b5xuvhsz)]
 - [2026] **Inside out: Discourse analysis of speech acts in character communication and emotional expression** *University of Baguio Multidisciplinary Research Journal* [[paper](https://doi.org/10.64055/04e0z619)]
 - [2026] **Unconventional Monetary Policy in Morocco: A Critical Discourse Analysis of Bank Al-Maghrib’s Communication** *PRSM* [[paper](https://doi.org/10.34874/wvkcvn87)]
+- [2026] **Discourse analysis: challenges of the network dimension** *Philological Review* [[paper](https://doi.org/10.31499/2415-8828.2.2026.386324)]
 - [2026] **Culture and Communication in Corporate Sustainability Reporting: A Comparative Discourse Analysis of Goldwind and Vestas** *Communication across Borders: Translation & Interpreting* [[paper](https://jhkpress.com/index.php/cabti/article/view/168)]
 - [2026] **Environmental Health Communication in Japanese Conservation Campaigns: A Pragmatic and Critical Discourse Analysis** *IOP Conference Series Earth and Environmental Science* [[paper](https://doi.org/10.1088/1755-1315/1689/1/012016)]
 - [2026] **Visible Voices, Invisible Biases: A Critical Discourse Analysis of Gendered Representation and Power in AI-Mediated Digital Communication** *Applied Linguistics Research Review* [[paper](https://arlreview.com/index.php/03/article/view/276)]
@@ -1282,6 +1284,7 @@
 - [2025] **Discourse Analysis Applied to Communication about Violent Conflict** *Wiley eBooks* [[paper](https://doi.org/10.1002/9781119246442.ch8)]
 - [2025] **Analysis of Imam Ṣādiq's (AS) Communication Approach with Abul Khaṭṭāb (Based on the PDAM Narrative Discourse Analysis Method)** *Hadith Studies and Researches* [[paper](https://doi.org/10.22034/hsr.2025.51812.1066)]
 - [2025] **Critical Discourse Analysis of Online Platforms: An Overview** *International Journal of Social Sciences and English Literature* [[paper](https://doi.org/10.55220/2576-683x.v9.551)]
+- [2025] **"Can I get a buy?" : a discourse analysis on politeness in spoken in-game team communication** *University of Oulu Repository (University of Oulu)* [[paper](https://oulurepo.oulu.fi/handle/11111/28717)]
 - [2025] **Critical Discourse Analysis of Anglicisms in Ukrainian Business and Media Communication** *Forum for Linguistic Studies* [[paper](https://doi.org/10.30564/fls.v7i6.9310)]
 - [2025] **Mapping Climate Change Communication: A Social Network and Discourse Analysis Approach** *International Journal of English Linguistics* [[paper](https://doi.org/10.5539/ijel.v15n4p59)]
 - [2025] **THE MANIFESTATION OF SPEECH AGGRESSION IN INTERNET COMMUNICATION: A DISCOURSE ANALYSIS OF SOCIAL MEDIA** *Journal of Applied Science and Social Science* [[paper](https://www.internationaljournal.co.in/index.php/jasass/article/view/1151/1375)]
@@ -1289,6 +1292,7 @@
 - [2025] **Discourse Analysis in International and Intercultural Communication: Applications and Prospects Based on the Current Studies in China** *Journal of Language Situation and Language Service* [[paper](https://doi.org/10.64058/jlsls260103daiic)]
 - [2025] **Discourse analysis in climate communication** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003044253-12)]
 - [2025] **UNCOVERING CULTURAL REPRESENTATION IN AN INDONESIAN EFL TEXTBOOK: A CRITICAL DISCOURSE ANALYSIS FOR PROFESSIONAL COMMUNICATION COMPETENCE** *Journal of Innovation Research and Knowledge* [[paper](https://doi.org/10.53625/jirk.v4i12.10234)]
+- [2025] **A discourse analysis on neurodiversity communication in company DEI** *University of Oulu Repository (University of Oulu)* [[paper](https://oulurepo.oulu.fi/handle/11111/48768)]
 - [2025] **The Role of Communication in Public Acceptability of AI in Medical Diagnostics: A Discourse Analysis** *Smart innovation, systems and technologies* [[paper](https://doi.org/10.1007/978-981-96-0426-5_33)]
 - [2025] **Presidential messages during a time of crisis: a comparative discourse analysis of written communication during the Israel-Hamas War** *Journal of Higher Education Policy and Management* [[paper](https://doi.org/10.1080/1360080x.2025.2497587)]
 - [2025] **4.3 How to Conduct a Discourse Analysis** *Amsterdam University Press eBooks* [[paper](https://doi.org/10.1515/9789048564460-028)]
@@ -1329,6 +1333,7 @@
 
 ##### 2026
 
+- [2026] **Digital Democracy in India: Political Participation, Misinformation and Institutional Accountability** *International Journal For Multidisciplinary Research* [[paper](https://doi.org/10.36948/ijfmr.2026.v08i06.95016)]
 - [2026] **When Debate Amplifies Risk: Social-Bias Vulnerabilities in Multi-Agent Safety Deliberation** [[paper](https://arxiv.org/abs/2611.04289)]
 - [2026] **Climate Change in the European Political Debate: Testing the Incongruence between Elite Agendas and Audience Engagement** [[paper](https://arxiv.org/abs/2611.37596)]
 - [2026] **Asymmetric rhetorical strategies drive partisanship in television news** [[paper](https://arxiv.org/abs/2611.25140)]
@@ -1474,6 +1479,7 @@
 - [2026] **The Impact of Digital Transformation and Artificial Intelligence on Public Communication and the Legal System: European Union Framework and the Case of Romania** *L'Europe Unie* [[paper](https://doi.org/10.5281/zenodo.25415525)]
 - [2026] **METAPHORICAL FRAMING OF POLITICAL DISCOURSE** *Fìlologìčnì traktati* [[paper](https://doi.org/10.21272/ftrk.2026.18(2)-9)]
 - [2026] **Nomination as a Tool for Conceptual Development: SOFT POWER in Political Discourse** *Linguistics & Polyglot Studies* [[paper](https://doi.org/10.24833/2410-2423-2026-4-49-99-118)]
+- [2026] **Political Communication in the Digital age: Role of twitter (X) in General Elections 2024 in Pakistan** *Annual Methodological Archive Research Review* [[paper](https://www.amresearchjournal.com/index.php/Journal/article/view/2623)]
 - [2026] **Context, Dependency, and Political Communication: Political Discourse on Nairaland and Facebook in Nigeria** *Habitus toplumbilim dergisi* [[paper](https://doi.org/10.62156/habitus.1849976)]
 - [2026] **A consolidação das redes sociais como arenas de debates políticos** *Caderno da Escola Superior de Gestão Pública Política Jurídica e Segurança* [[paper](https://www.cadernosuninter.com/index.php/ESGPPJS/article/view/4130)]
 - [2026] **Communication Strategies and Framing in Political Discourse and Journalism** *Science Education and Innovations in the Context of Modern Problems* [[paper](https://doi.org/10.56334/sei/9.11.2)]

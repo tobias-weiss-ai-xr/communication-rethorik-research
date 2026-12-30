@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-29  
-**Corpus:** 2,131 papers across 10 categories
+**Generated:** 2026-12-30  
+**Corpus:** 2,137 papers across 10 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Political & Public Communication | 464 |
-| 2 | Rhetorical Theory & History | 381 |
+| 1 | Political & Public Communication | 466 |
+| 2 | Rhetorical Theory & History | 382 |
 | 3 | Argumentation & Persuasion | 358 |
 | 4 | Media, Journalism & Strategic Communication | 275 |
-| 5 | Discourse & Conversation Analysis | 223 |
+| 5 | Discourse & Conversation Analysis | 226 |
 | 6 | Digital & Platform Rhetoric | 217 |
 | 7 | Reviews, Meta-Studies & Bibliometrics | 96 |
 | 8 | Multimodal, Visual & Material Rhetoric | 88 |
 
 **Time span:** 1963–2026 (median year 2012)
-**Dominant aspects:** Theory & Conceptual (608), Computational & Corpus-Based (494), Reviews & Meta-Analyses (415)
+**Dominant aspects:** Theory & Conceptual (610), Computational & Corpus-Based (494), Reviews & Meta-Analyses (417)
 
 ---
 
@@ -31,12 +31,12 @@
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Multimodal | 88 | 87 | 1 | +8600% | 99% | 7.2 |
 | Argumentation | 358 | 239 | 62 | +286% | 67% | 19.9 |
-| Rhetorical Theory | 381 | 239 | 74 | +223% | 63% | 19.9 |
+| Rhetorical Theory | 382 | 240 | 74 | +224% | 63% | 20.0 |
 | Media Communication | 275 | 178 | 56 | +218% | 65% | 14.8 |
 | Digital Rhetoric | 217 | 134 | 43 | +212% | 62% | 11.2 |
-| Political Communication | 464 | 283 | 122 | +132% | 61% | 23.6 |
+| Political Communication | 466 | 285 | 122 | +134% | 61% | 23.8 |
 | Survey | 96 | 55 | 24 | +129% | 57% | 4.6 |
-| Discourse Analysis | 223 | 111 | 65 | +71% | 50% | 9.2 |
+| Discourse Analysis | 226 | 112 | 67 | +67% | 50% | 9.3 |
 | Intercultural | 26 | 16 | 0 | — | 62% | 1.3 |
 | Computational | 3 | 1 | 1 | +0% | 33% | 0.1 |
 
@@ -62,7 +62,7 @@
 
 ### Political & Public Communication (`political-communication`)
 
-**Corpus size:** 464 papers
+**Corpus size:** 466 papers
 
 **Recent papers:**
 
@@ -74,7 +74,7 @@
 
 ### Rhetorical Theory & History (`rhetorical-theory`)
 
-**Corpus size:** 381 papers
+**Corpus size:** 382 papers
 
 **Recent papers:**
 
@@ -110,7 +110,7 @@
 
 ### Discourse & Conversation Analysis (`discourse-analysis`)
 
-**Corpus size:** 223 papers
+**Corpus size:** 226 papers
 
 **Recent papers:**
 

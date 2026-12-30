@@ -199,7 +199,7 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**2131 papers** across **10 categories**.  
+**2137 papers** across **10 categories**.  
 Sources: **arXiv** 571 (27%).  
 Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/communication-rethorik-research/).
 
@@ -207,11 +207,11 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/commun
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| political-communication | **464** | 283 | ████████████ |
-| rhetorical-theory | **381** | 239 | ██████████░░ |
+| political-communication | **466** | 285 | ████████████ |
+| rhetorical-theory | **382** | 240 | ██████████░░ |
 | argumentation | **358** | 239 | █████████░░░ |
 | media-communication | **275** | 178 | ███████░░░░░ |
-| discourse-analysis | **223** | 111 | ██████░░░░░░ |
+| discourse-analysis | **226** | 112 | ██████░░░░░░ |
 | digital-rhetoric | **217** | 134 | ██████░░░░░░ |
 | survey | **96** | 55 | ██░░░░░░░░░░ |
 | multimodal | **88** | 87 | ██░░░░░░░░░░ |
@@ -249,8 +249,8 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/commun
 | 2022 | 1 | █░░░░░░░░░░░ |
 | 2023 | 19 | █░░░░░░░░░░░ |
 | 2024 | 277 | ███░░░░░░░░░ |
-| 2025 | 501 | █████░░░░░░░ |
-| 2026 | 1271 | ████████████ |
+| 2025 | 503 | █████░░░░░░░ |
+| 2026 | 1275 | ████████████ |
 
 ### Momentum (hottest categories)
 
@@ -258,12 +258,12 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/commun
 |----------|-------|------|--------|-------|
 | Multimodal | 88 | 7.2/mo | 99% | 8699 |
 | Argumentation | 358 | 19.9/mo | 67% | 352 |
-| Rhetorical Theory | 381 | 19.9/mo | 63% | 286 |
+| Rhetorical Theory | 382 | 20.0/mo | 63% | 287 |
 | Media Communication | 275 | 14.8/mo | 65% | 283 |
 | Digital Rhetoric | 217 | 11.2/mo | 62% | 273 |
-| Political Communication | 464 | 23.6/mo | 61% | 193 |
+| Political Communication | 466 | 23.8/mo | 61% | 195 |
 | Survey | 96 | 4.6/mo | 57% | 186 |
-| Discourse Analysis | 223 | 9.2/mo | 50% | 121 |
+| Discourse Analysis | 226 | 9.3/mo | 50% | 117 |
 | Intercultural | 26 | 1.3/mo | 62% | 62 |
 | Computational | 3 | 0.1/mo | 33% | 33 |
 
@@ -271,13 +271,13 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/commun
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| propaganda | 32 | 1.18 |
-| misinformation | 62 | 1.17 |
-| framing | 241 | 1.11 |
-| stance | 163 | 1.1 |
-| public sphere | 43 | 1.07 |
-| narrative | 266 | 1.04 |
-| multimodal | 81 | 1.04 |
+| propaganda | 33 | 1.19 |
+| misinformation | 63 | 1.18 |
+| framing | 242 | 1.11 |
+| stance | 164 | 1.1 |
+| public sphere | 44 | 1.07 |
+| multimodal | 82 | 1.05 |
+| narrative | 267 | 1.04 |
 | metaphor | 96 | 1.01 |
 
 ### Top venues
