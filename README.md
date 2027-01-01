@@ -199,7 +199,7 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**2137 papers** across **10 categories**.  
+**2148 papers** across **10 categories**.  
 Sources: **arXiv** 571 (27%).  
 Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/communication-rethorik-research/).
 
@@ -207,13 +207,13 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/commun
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| political-communication | **466** | 285 | ████████████ |
-| rhetorical-theory | **382** | 240 | ██████████░░ |
-| argumentation | **358** | 239 | █████████░░░ |
-| media-communication | **275** | 178 | ███████░░░░░ |
-| discourse-analysis | **226** | 112 | ██████░░░░░░ |
-| digital-rhetoric | **217** | 134 | ██████░░░░░░ |
-| survey | **96** | 55 | ██░░░░░░░░░░ |
+| political-communication | **467** | 267 | ████████████ |
+| rhetorical-theory | **382** | 224 | ██████████░░ |
+| argumentation | **362** | 235 | █████████░░░ |
+| media-communication | **278** | 172 | ███████░░░░░ |
+| discourse-analysis | **228** | 102 | ██████░░░░░░ |
+| digital-rhetoric | **218** | 131 | ██████░░░░░░ |
+| survey | **96** | 51 | ██░░░░░░░░░░ |
 | multimodal | **88** | 87 | ██░░░░░░░░░░ |
 | intercultural | **26** | 16 | █░░░░░░░░░░░ |
 | computational | **3** | 1 | █░░░░░░░░░░░ |
@@ -250,20 +250,20 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/commun
 | 2023 | 19 | █░░░░░░░░░░░ |
 | 2024 | 277 | ███░░░░░░░░░ |
 | 2025 | 503 | █████░░░░░░░ |
-| 2026 | 1275 | ████████████ |
+| 2026 | 1286 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
 | Multimodal | 88 | 7.2/mo | 99% | 8699 |
-| Argumentation | 358 | 19.9/mo | 67% | 352 |
-| Rhetorical Theory | 382 | 20.0/mo | 63% | 287 |
-| Media Communication | 275 | 14.8/mo | 65% | 283 |
-| Digital Rhetoric | 217 | 11.2/mo | 62% | 273 |
-| Political Communication | 466 | 23.8/mo | 61% | 195 |
-| Survey | 96 | 4.6/mo | 57% | 186 |
-| Discourse Analysis | 226 | 9.3/mo | 50% | 117 |
+| Argumentation | 362 | 19.6/mo | 65% | 316 |
+| Digital Rhetoric | 218 | 10.9/mo | 60% | 258 |
+| Media Communication | 278 | 14.3/mo | 62% | 239 |
+| Rhetorical Theory | 382 | 18.7/mo | 59% | 216 |
+| Political Communication | 467 | 22.2/mo | 57% | 151 |
+| Survey | 96 | 4.2/mo | 53% | 135 |
+| Discourse Analysis | 228 | 8.5/mo | 45% | 81 |
 | Intercultural | 26 | 1.3/mo | 62% | 62 |
 | Computational | 3 | 0.1/mo | 33% | 33 |
 
@@ -271,14 +271,14 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/commun
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| propaganda | 33 | 1.19 |
-| misinformation | 63 | 1.18 |
-| framing | 242 | 1.11 |
-| stance | 164 | 1.1 |
-| public sphere | 44 | 1.07 |
-| multimodal | 82 | 1.05 |
-| narrative | 267 | 1.04 |
-| metaphor | 96 | 1.01 |
+| misinformation | 61 | 1.2 |
+| propaganda | 30 | 1.14 |
+| stance | 161 | 1.13 |
+| framing | 227 | 1.1 |
+| multimodal | 82 | 1.09 |
+| narrative | 251 | 1.03 |
+| metaphor | 89 | 0.98 |
+| public sphere | 37 | 0.95 |
 
 ### Top venues
 
@@ -305,7 +305,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/commun
 | `digital-rhetoric/case-study` | 2 |
 | `media-communication/case-study` | 3 |
 
-*Generated 2026-12 by `scripts/standard_stats.py`.*
+*Generated 2027-01 by `scripts/standard_stats.py`.*
 
 <!-- END CORPUS STATISTICS -->
 

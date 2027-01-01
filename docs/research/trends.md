@@ -1,27 +1,27 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-31  
-**Window:** since 2025-12 — 1347 of 2137 papers
+**Generated:** 2027-01-01  
+**Window:** since 2026-01 — 1286 of 2148 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
-| misinformation | 63 | 85 | 1.2× |
-| propaganda | 33 | 44 | 1.2× |
-| framing | 242 | 346 | 1.1× |
-| stance | 164 | 236 | 1.1× |
-| public sphere | 44 | 65 | 1.1× |
-| narrative | 267 | 408 | 1.0× |
-| metaphor | 96 | 151 | 1.0× |
-| multimodal | 82 | 124 | 1.0× |
-| logos | 54 | 89 | 1.0× |
-| discourse | 570 | 985 | 0.9× |
-| rhetorical | 272 | 485 | 0.9× |
-| persuasion | 225 | 393 | 0.9× |
-| political communication | 160 | 271 | 0.9× |
-| audience | 153 | 259 | 0.9× |
-| deliberation | 126 | 218 | 0.9× |
+| misinformation | 61 | 85 | 1.2× |
+| framing | 227 | 346 | 1.1× |
+| stance | 161 | 238 | 1.1× |
+| multimodal | 82 | 126 | 1.1× |
+| propaganda | 30 | 44 | 1.1× |
+| narrative | 251 | 409 | 1.0× |
+| metaphor | 89 | 152 | 1.0× |
+| public sphere | 37 | 65 | 1.0× |
+| discourse | 532 | 992 | 0.9× |
+| rhetorical | 252 | 486 | 0.9× |
+| persuasion | 213 | 397 | 0.9× |
+| political communication | 146 | 273 | 0.9× |
+| audience | 146 | 263 | 0.9× |
+| deliberation | 118 | 219 | 0.9× |
+| argumentation | 96 | 186 | 0.9× |
 
 ## 📈 Fastest-Growing Cells
 
@@ -31,16 +31,16 @@
 | `digital-rhetoric/case-study` | 2 | 2 | 100% |
 | `multimodal/review` | 1 | 1 | 100% |
 | `multimodal/computational-methods` | 86 | 87 | 99% |
-| `argumentation/computational-methods` | 164 | 182 | 90% |
-| `digital-rhetoric/empirical` | 89 | 101 | 88% |
-| `media-communication/computational-methods` | 87 | 102 | 85% |
-| `political-communication/empirical` | 85 | 112 | 76% |
+| `argumentation/computational-methods` | 164 | 183 | 90% |
+| `digital-rhetoric/empirical` | 86 | 101 | 85% |
+| `media-communication/computational-methods` | 84 | 102 | 82% |
 | `argumentation/case-study` | 3 | 4 | 75% |
-| `discourse-analysis/computational-methods` | 25 | 35 | 71% |
-| `political-communication/computational-methods` | 40 | 56 | 71% |
-| `rhetorical-theory/theoretical` | 146 | 210 | 70% |
-| `media-communication/theoretical` | 41 | 64 | 64% |
+| `political-communication/empirical` | 83 | 112 | 74% |
+| `rhetorical-theory/theoretical` | 143 | 210 | 68% |
+| `discourse-analysis/computational-methods` | 23 | 35 | 66% |
+| `political-communication/computational-methods` | 37 | 56 | 66% |
 | `intercultural/empirical` | 16 | 26 | 62% |
-| `survey/review` | 54 | 92 | 59% |
+| `media-communication/theoretical` | 40 | 66 | 61% |
+| `discourse-analysis/theoretical` | 41 | 75 | 55% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.

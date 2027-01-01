@@ -553,6 +553,7 @@
 - [2026] **Losing the Argument: The Gender Gap in Elite Persuasion** *SocArXiv (OSF Preprints)* [[paper](https://doi.org/10.31235/osf.io/cpx34)]
 - [2026] **PAP of A New Social Contract? Persuasion and Constitutional Replacement** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24959885)]
 - [2026] **Logical Persuasion as an Instrument in the Search for Truth** *Unknown Orator* [[paper](https://doi.org/10.66597/unknown-orator.2026.3.04)]
+- [2026] **The Supply Side of Persuasion: Visibility, Information and Argument Choice among Youth Peer Educators in Colombia** *AEA Randomized Controlled Trials* [[paper](https://doi.org/10.1257/rct.20565)]
 - [2026] **Persuasion versus deliberation: discourse patterns in children’s argumentative dialogues** *Discourse Processes* [[paper](https://doi.org/10.1080/0163853x.2026.2661242)]
 - [2026] **Non-thoughtful persuasion is a matter of time: Interactions between duration of persuasion attempt and cognitive load** *PsyArXiv (OSF Preprints)* [[paper](https://doi.org/10.31234/osf.io/s42rh_v1)]
 
@@ -713,6 +714,7 @@
 
 - [2026] **DEBISS-eval: Expert-Annotated Assessment of Brazilian Portuguese Debate Data for LLM Evaluation** [[paper](https://arxiv.org/abs/2612.01856)]
 - [2026] **Speculate Wide, Answer Narrow: Lossless Speculative Tool Execution for Reasoning Agents** [[paper](https://arxiv.org/abs/2612.00940)]
+- [2026] **From people to prompts: Understanding susceptibility to persuasion in conversations with artificial intelligence.** *Journal of Personality and Social Psychology* [[paper](https://doi.org/10.1037/pspi0000531)]
 - [2026] **Beyond Math, Code, and Logic: Do Reasoning Models Transfer to Scientific Argumentation?** [[paper](https://arxiv.org/abs/2611.27722)]
 - [2026] **Incorporating argumentation frameworks for LLM decision-making: Task-specific design and evaluation** [[paper](https://arxiv.org/abs/2611.25361)]
 - [2026] **Measuring Argument Salience in LLM Responses** [[paper](https://arxiv.org/abs/2611.39363)]
@@ -920,6 +922,7 @@
 
 ##### 2026
 
+- [2026] **The System of Persuasion in Ibn al-Naqib’s Introduction to the Qur’anic Commentary: A Pragmatic, Rhetorical, and Linguistic Approach to the Mechanisms of Argumentation** *Revista Infoacceso* [[paper](https://infoacceso.org/index.php/ri/article/view/1101)]
 - [2026] **Entre persuasion et conviction : la confiance comme problème philosophique de la réception de l’argument** *PRSM* [[paper](https://doi.org/10.34874/6e6vy130)]
 - [2026] **Opponents Get the Arguments: Strategy-Audience Matching in AI Political Persuasion** *OSF Preprints (OSF Preprints)* [[paper](https://osf.io/qr4gs)]
 - [2026] **Persuasion in International Arbitration** *Oxford University Press eBooks* [[paper](https://doi.org/10.1093/law/9780192867902.003.0002_update_001)]
@@ -946,6 +949,7 @@
 - [2026] **Crisis of Persuasion: Why Does Our View Never Change** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.6394458)]
 - [2026] **What is Oral Argument in the Supreme Court for?** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7227018)]
 - [2026] **Torture as Rhetorical Strategy: How the Major Declamations Turn Violence into Persuasion** [[paper](https://doi.org/10.64240/9a9831d9ef)]
+- [2026] **Persuasion, Medical Analogy and Technê in Plato’s Laws** *Pergamos - National and Kapodistrian University of Athens* [[paper](https://pergamos.lib.uoa.gr/uoa/dl/object/5463727)]
 
 ##### 2025
 
@@ -1069,6 +1073,7 @@
 - [2026] **Inside out: Discourse analysis of speech acts in character communication and emotional expression** *University of Baguio Multidisciplinary Research Journal* [[paper](https://doi.org/10.64055/04e0z619)]
 - [2026] **Unconventional Monetary Policy in Morocco: A Critical Discourse Analysis of Bank Al-Maghrib’s Communication** *PRSM* [[paper](https://doi.org/10.34874/wvkcvn87)]
 - [2026] **Discourse analysis: challenges of the network dimension** *Philological Review* [[paper](https://doi.org/10.31499/2415-8828.2.2026.386324)]
+- [2026] **Digital health communication: a critical discourse analysis of private digital healthcare providers’ communication on obesity and weight-loss medication** *Scandinavian Journal of Primary Health Care* [[paper](https://doi.org/10.1080/02813432.2026.2780629)]
 - [2026] **Culture and Communication in Corporate Sustainability Reporting: A Comparative Discourse Analysis of Goldwind and Vestas** *Communication across Borders: Translation & Interpreting* [[paper](https://jhkpress.com/index.php/cabti/article/view/168)]
 - [2026] **Environmental Health Communication in Japanese Conservation Campaigns: A Pragmatic and Critical Discourse Analysis** *IOP Conference Series Earth and Environmental Science* [[paper](https://doi.org/10.1088/1755-1315/1689/1/012016)]
 - [2026] **Visible Voices, Invisible Biases: A Critical Discourse Analysis of Gendered Representation and Power in AI-Mediated Digital Communication** *Applied Linguistics Research Review* [[paper](https://arlreview.com/index.php/03/article/view/276)]
@@ -1104,6 +1109,7 @@
 - [2026] **Constructing migrant identity. A sociomaterial discourse analysis of welcome communication by one Danish municipality** *University of Southern Denmark Research Portal (University of Southern Denmark)* [[paper](https://portal.findresearcher.sdu.dk/da/publications/8f848844-b3ef-422a-8a7b-2cc8b9452c80)]
 - [2026] **“Politics in under 60 seconds” : A multimodal critical discourse analysis of Swedish political parties strategic communication on TikTok** *DiVA - Örebro University (Örebro universitet)* [[paper](https://urn.kb.se/resolve?urn=urn:nbn:se:oru:diva-130335)]
 - [2026] **Instagrampolice : A comparative multimodal critical discourse analysis of police relationship-building communication on Instagram** *DiVA at Umeå University (Umeå University)* [[paper](https://urn.kb.se/resolve?urn=urn:nbn:se:umu:diva-256082)]
+- [2026] **Constructing Political Legitimacy Through Moral Discourse: A Discourse Analysis of Moroccan Electoral Communication** *RePEc: Research Papers in Economics* [[paper](https://al-kindipublisher.com/index.php/ijllt/article/view/13597)]
 
 ##### 2025
 
@@ -1480,6 +1486,7 @@
 - [2026] **METAPHORICAL FRAMING OF POLITICAL DISCOURSE** *Fìlologìčnì traktati* [[paper](https://doi.org/10.21272/ftrk.2026.18(2)-9)]
 - [2026] **Nomination as a Tool for Conceptual Development: SOFT POWER in Political Discourse** *Linguistics & Polyglot Studies* [[paper](https://doi.org/10.24833/2410-2423-2026-4-49-99-118)]
 - [2026] **Political Communication in the Digital age: Role of twitter (X) in General Elections 2024 in Pakistan** *Annual Methodological Archive Research Review* [[paper](https://www.amresearchjournal.com/index.php/Journal/article/view/2623)]
+- [2026] **Komunikasi Politik Islam pada Masa Nabi Muhammad SAW** *Kartika: Jurnal Studi Keislaman* [[paper](https://lptnunganjuk.com/ojs/index.php/kartika/article/view/1194)]
 - [2026] **Context, Dependency, and Political Communication: Political Discourse on Nairaland and Facebook in Nigeria** *Habitus toplumbilim dergisi* [[paper](https://doi.org/10.62156/habitus.1849976)]
 - [2026] **A consolidação das redes sociais como arenas de debates políticos** *Caderno da Escola Superior de Gestão Pública Política Jurídica e Segurança* [[paper](https://www.cadernosuninter.com/index.php/ESGPPJS/article/view/4130)]
 - [2026] **Communication Strategies and Framing in Political Discourse and Journalism** *Science Education and Innovations in the Context of Modern Problems* [[paper](https://doi.org/10.56334/sei/9.11.2)]
@@ -2044,6 +2051,7 @@
 - [2026] **Procedural Rhetorics Meet Platform Affordances: An Exploration of Community Rhetoric on Reddit** *Social Science Computer Review* [[paper](https://doi.org/10.1177/08944393261419793)]
 - [2026] **Сферы, стили и жанры цифровой риторики** *SibScript* [[paper](https://cyberleninka.ru/article/n/sfery-stili-i-zhanry-tsifrovoy-ritoriki)]
 - [2026] **Rhetoric and Professional Communication in the Digital Age: Reimagining Sustainable Communication Skills Pedagogy in Indian Higher Education through Digital Transformation, Ethics, and Industry–Society Integration** *Shanlax International Journal of Arts Science and Humanities* [[paper](https://doi.org/10.34293/sijash.v13is2-i4-jan.10585)]
+- [2026] **Afrophobia, Stockholm Syndrome, and Digital Vigilantism in Social Media Discourse: Examining South Africa’s Online-to-Offline Violence Loop** *LIER: Language Inquiry & Exploration Review* [[paper](https://doi.org/10.71435/748350)]
 
 ##### 2025
 
@@ -2271,6 +2279,8 @@
 - [2026] **PRAGMATIC AND TRANSLATIONAL FEATURES OF ENGLISH ECONOMIC MEDIA DISCOURSE: A DIGITAL TOOL FOR DEVELOPING STUDENTS' ANALYTICAL COMPETENCE** *SYNAPSES: Понимание различных дисциплин* [[paper](https://doi.org/10.5281/zenodo.25110642)]
 - [2026] **Framing Artificial Intelligence in Digital Journalism: A Content Analysis of AI-Related News Narratives in Global Online Media** *Perspectives in Social Sciences* [[paper](https://pssperspectives.com/index.php/06/article/view/884)]
 - [2026] **Introduction: media discourses of poverty in the Global South: when subaltern voices speak about social exclusion and inequality** *Journal of Multicultural Discourses* [[paper](https://doi.org/10.1080/17447143.2026.2781868)]
+- [2026] **THE INTERACTION OF LINGUISTIC AND EXTRA-LINGUISTIC FACTORS IN DIGITAL MEDIA DISCOURSE: FEATURES OF THE AZERBAIJANI MEDIA SPACE** *Scientific periodicals of Ukraine* [[paper](https://philolvisnyk.onu.edu.ua/article/view/382315)]
+- [2026] **INTERACTION OF LINGUISTIC AND EXTRA-LINGUISTIC FACTORS IN DIGITAL MEDIA DISCOURSE: FEATURES OF THE AZERBAIJANI MEDIA SPACE** *Odessa National University Herald. Series: Philology* [[paper](https://doi.org/10.18524/2307-8332.2026.2(34).382315)]
 - [2026] **ARTIFICIAL INTELLIGENCE IN TEACHING ENGLISH TO JOURNALISM STUDENTS BASED ON THE CONTRASTIVE TYPOLOGY OF ENGLISH AND RUSSIAN MEDIA DISCOURSE** *HSR (London)* [[paper](https://houghtonstreetreview.com/index.php/hsr/article/view/3362)]
 - [2026] **Masculine Environmental Policy of Disaster Journalism in Sumatra** *IOP Conference Series Earth and Environmental Science* [[paper](https://doi.org/10.1088/1755-1315/1682/1/012023)]
 - [2026] **A SOCIOLINGUISTIC ANALYSIS OF LEXICAL UNITS EXPRESSING PROSPERITY IN MASS MEDIA LANGUAGE** *Qo‘qon DPI Ilmiy xabarlar jurnali* [[paper](https://doi.org/10.70728/b.series.fil.v08.i10.100)]
@@ -2507,6 +2517,7 @@
 
 - [2026] **A CONTRASTIVE STUDY OF ENGLISH AND RUSSIAN MEDIA DISCOURSE AND AI-BASED ENGLISH TEACHING FOR JOURNALISM STUDENTS** *International Journal of Literature and Language Studies* [[paper](https://jiujournal.org/index.php/ijlls/article/view/1516)]
 - [2026] **Pragmatic and Persuasive Functions of Metaphors in Contemporary Media Discourse** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25336650)]
+- [2026] **The News Anchor as a Discourse Participant: Roles, Functions and Professional Norms** *Лингвоспектр* [[paper](https://lingvospektr.uz/index.php/lngsp/article/view/2415)]
 - [2026] **Trends in Research on Informal Vocabulary in Football Media Discourse** *Зарубежная лингвистика и лингводидактика* [[paper](https://inscience.uz/index.php/foreign-linguistics/article/view/11700)]
 - [2026] **A MEDIA-LINGUISTIC AND LINGUOPRAGMATIC STUDY** *YANGI O‘ZBEKISTON, YANGI TADQIQOTLAR JURNALI* [[paper](https://phoenixpublication.net/index.php/TTVAL/article/view/14563)]
 - [2026] **The Specificity of Youth Slang in English Journalistic Discourse** *Лингвоспектр* [[paper](https://lingvospektr.uz/index.php/lngsp/article/view/1864)]
