@@ -71,6 +71,7 @@
 - [2026] **Does Fallacy Detection Prevent Judgment Change in LLMs under Fallacious Persuasion? Internal Representations and Vector Intervention** [[paper](https://arxiv.org/abs/2612.01248)]
 - [2026] **Perelman and Olbrechts-Tyteca on the So-Called “Fallacies”** *Journal for the History of Rhetoric* [[paper](https://doi.org/10.5325/jhistrhetoric.29.3.0253)]
 - [2026] **Encyclopedia Sources** [[paper](https://doi.org/10.64393/balagha.sources)]
+- [2026] **Invisible persuasion: The rhetoric of cultural brokerage in agrarian conflict mediationin Riau, Indonesia** *Res Rhetorica* [[paper](https://doi.org/10.29107/rr2026.4.4)]
 - [2026] **It Depends on the Task: Rethinking Rhetorical Segmentation of Dutch Judicial Decisions** [[paper](https://arxiv.org/abs/2611.20868)]
 - [2026] **User Attributes and Political Ideology Shape LLM Receptiveness in Online Political Debates** [[paper](https://arxiv.org/abs/2611.02908)]
 - [2026] **Author-Stigmatising Hazards in LLM-Generated Literary Translation: Evaluation and Mitigation through Danmei-EPV** [[paper](https://arxiv.org/abs/2611.39099)]
@@ -490,10 +491,12 @@
 - [2026] **James W. Thompson. Apostle of Persuasion: Theology and Rhetoric in the Pauline Letters** *Bulletin for Biblical Research* [[paper](https://doi.org/10.5325/bullbiblrese.35.4.0530)]
 - [2026] **Ambiguity and Justice in the New Rhetoric Project and Pragma-Dialectics** *Journal for the History of Rhetoric* [[paper](https://doi.org/10.5325/jhistrhetoric.29.1.0038)]
 - [2026] **Guest Editor’s Introduction: Seeming Is Believing** *Journal for the History of Rhetoric* [[paper](https://doi.org/10.5325/jhistrhetoric.29.1.0001)]
+- [2026] **EVALUATIVE FRAMING IN JOURNALISTIC AUTOMOTIVE REVIEWS** *Вісник науки та освіти* [[paper](https://doi.org/10.52058/2786-6165-2026-4(46)-216-230)]
 - [2026] **Mythic rhetoric: influence and manipulation in Milton's paradise lost and Pullman's his dark materials** *e-space (Manchester Metropolitan University)* [[paper](https://e-space.mmu.ac.uk/594988/1/R%20Pattimore%20-%20MA%20by%20Research%20-%20Final%20Draft%20with%20Amendments.pdf)]
 - [2026] **Rhetoric and Generative AI: A Double Articulation** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18361952)]
 - [2026] **Political Persona in the Privilege Speeches of Senator Miriam Defensor-Santiago: A Rhetorical Analysis** *Asia Pacific Journal of Educational Technologies Psychology and Social Sciences* [[paper](https://doi.org/10.70847/740155)]
 - [2026] **CONSIDERAȚII ASUPRA PARTICULARITĂȚILOR LINGVISTICE ALE DISCURSURILOR PERSONAJELOR ISTORICE ÎN OPERA LUI TITUS LIVIUS „ISTORIA” (PE BAZA DISCURSURILOR DIN PRIMA DECADĂ A OPEREI)** *Annales Universitatis Apulensis. Series Philologica* [[paper](https://doi.org/10.56177/aua.philologica.1.27.2026.art.19)]
+- [2026] **Persuasion in Theory and Practice: Classical Foundations, Modern Approaches, and Discourse Applications** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25826111)]
 
 ##### 2025
 
@@ -674,6 +677,7 @@
 ##### 2026
 
 - [2026] **Can a "Useful Falsehood" Lead to Truth? Socrates, Persuasion and Manipulation** *Unknown Orator* [[paper](https://doi.org/10.66597/unknown-orator.2026.3.05)]
+- [2026] **Data for: AI-Generated Versus Human Influencers: How Argument Quality Shapes the Link Between Attention and Persuasion** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25640738)]
 - [2026] **Language, Style, and Persuasion in Novels: A Rhetorical Approach** *The Criterion An International Journal in English* [[paper](https://doi.org/10.66376/criterion.v17.n5.5)]
 - [2026] **Persuasion versus information in direct-to-consumer advertising of prescription drugs** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003406938-6)]
 - [2026] **A Rhetorical Perspective on Argumentation** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003792680-5)]

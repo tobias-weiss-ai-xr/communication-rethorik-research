@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2027-01-01  
-**Corpus:** 2,148 papers across 10 categories
+**Generated:** 2027-01-02  
+**Corpus:** 2,152 papers across 10 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -12,8 +12,8 @@
 | Rank | Category | Papers |
 |------|----------|--------|
 | 1 | Political & Public Communication | 467 |
-| 2 | Rhetorical Theory & History | 382 |
-| 3 | Argumentation & Persuasion | 362 |
+| 2 | Rhetorical Theory & History | 385 |
+| 3 | Argumentation & Persuasion | 363 |
 | 4 | Media, Journalism & Strategic Communication | 278 |
 | 5 | Discourse & Conversation Analysis | 228 |
 | 6 | Digital & Platform Rhetoric | 218 |
@@ -21,7 +21,7 @@
 | 8 | Multimodal, Visual & Material Rhetoric | 88 |
 
 **Time span:** 1963–2026 (median year 2012)
-**Dominant aspects:** Theory & Conceptual (616), Computational & Corpus-Based (495), Reviews & Meta-Analyses (420)
+**Dominant aspects:** Theory & Conceptual (617), Computational & Corpus-Based (497), Reviews & Meta-Analyses (420)
 
 ---
 
@@ -30,10 +30,10 @@
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Multimodal | 88 | 87 | 1 | +8600% | 99% | 7.2 |
-| Argumentation | 362 | 235 | 67 | +251% | 65% | 19.6 |
+| Argumentation | 363 | 236 | 67 | +252% | 65% | 19.7 |
 | Digital Rhetoric | 218 | 131 | 44 | +198% | 60% | 10.9 |
 | Media Communication | 278 | 172 | 62 | +177% | 62% | 14.3 |
-| Rhetorical Theory | 382 | 224 | 87 | +158% | 59% | 18.7 |
+| Rhetorical Theory | 385 | 227 | 87 | +161% | 59% | 18.9 |
 | Political Communication | 467 | 267 | 138 | +94% | 57% | 22.2 |
 | Survey | 96 | 51 | 28 | +82% | 53% | 4.2 |
 | Discourse Analysis | 228 | 102 | 75 | +36% | 45% | 8.5 |
@@ -74,7 +74,7 @@
 
 ### Rhetorical Theory & History (`rhetorical-theory`)
 
-**Corpus size:** 382 papers
+**Corpus size:** 385 papers
 
 **Recent papers:**
 
@@ -86,7 +86,7 @@
 
 ### Argumentation & Persuasion (`argumentation`)
 
-**Corpus size:** 362 papers
+**Corpus size:** 363 papers
 
 **Recent papers:**
 

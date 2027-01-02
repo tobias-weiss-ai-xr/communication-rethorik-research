@@ -199,7 +199,7 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**2148 papers** across **10 categories**.  
+**2152 papers** across **10 categories**.  
 Sources: **arXiv** 571 (27%).  
 Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/communication-rethorik-research/).
 
@@ -208,8 +208,8 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/commun
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
 | political-communication | **467** | 267 | ████████████ |
-| rhetorical-theory | **382** | 224 | ██████████░░ |
-| argumentation | **362** | 235 | █████████░░░ |
+| rhetorical-theory | **385** | 227 | ██████████░░ |
+| argumentation | **363** | 236 | █████████░░░ |
 | media-communication | **278** | 172 | ███████░░░░░ |
 | discourse-analysis | **228** | 102 | ██████░░░░░░ |
 | digital-rhetoric | **218** | 131 | ██████░░░░░░ |
@@ -250,17 +250,17 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/commun
 | 2023 | 19 | █░░░░░░░░░░░ |
 | 2024 | 277 | ███░░░░░░░░░ |
 | 2025 | 503 | █████░░░░░░░ |
-| 2026 | 1286 | ████████████ |
+| 2026 | 1290 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
 | Multimodal | 88 | 7.2/mo | 99% | 8699 |
-| Argumentation | 362 | 19.6/mo | 65% | 316 |
+| Argumentation | 363 | 19.7/mo | 65% | 317 |
 | Digital Rhetoric | 218 | 10.9/mo | 60% | 258 |
 | Media Communication | 278 | 14.3/mo | 62% | 239 |
-| Rhetorical Theory | 382 | 18.7/mo | 59% | 216 |
+| Rhetorical Theory | 385 | 18.9/mo | 59% | 220 |
 | Political Communication | 467 | 22.2/mo | 57% | 151 |
 | Survey | 96 | 4.2/mo | 53% | 135 |
 | Discourse Analysis | 228 | 8.5/mo | 45% | 81 |
@@ -273,10 +273,10 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/commun
 |---------|--------|-------|
 | misinformation | 61 | 1.2 |
 | propaganda | 30 | 1.14 |
-| stance | 161 | 1.13 |
-| framing | 227 | 1.1 |
+| stance | 162 | 1.13 |
+| framing | 228 | 1.1 |
 | multimodal | 82 | 1.09 |
-| narrative | 251 | 1.03 |
+| narrative | 253 | 1.03 |
 | metaphor | 89 | 0.98 |
 | public sphere | 37 | 0.95 |
 
@@ -285,7 +285,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/commun
 | Venue | Papers |
 |-------|--------|
 | Routledge eBooks | 66 |
-| Zenodo (CERN European Organization for Nuclear Research) | 51 |
+| Zenodo (CERN European Organization for Nuclear Research) | 53 |
 | SSRN Electronic Journal | 33 |
 | Oxford University Press eBooks | 14 |
 | Springer eBooks | 14 |
