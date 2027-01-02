@@ -73,7 +73,7 @@
   {
    "id": "discourse-analysis",
    "name": "Discourse & Conversation Analysis",
-   "count": 228,
+   "count": 227,
    "trajectory": {
     "1999": 1,
     "2004": 1,
@@ -85,20 +85,20 @@
     "2019": 1,
     "2022": 1,
     "2023": 1,
-    "2024": 40,
+    "2024": 39,
     "2025": 75,
     "2026": 102
    },
    "momentum": {
     "id": "discourse-analysis",
     "name": "Discourse Analysis",
-    "total": 228,
+    "total": 227,
     "recent": 102,
     "prior": 75,
     "growth_pct": 36.0,
-    "recent_share": 0.447,
+    "recent_share": 0.449,
     "papers_per_month": 8.5,
-    "score": 80.7
+    "score": 80.9
    }
   },
   {
@@ -126,7 +126,7 @@
   {
    "id": "media-communication",
    "name": "Media, Journalism & Strategic Communication",
-   "count": 278,
+   "count": 276,
    "trajectory": {
     "1997": 1,
     "2012": 1,
@@ -135,20 +135,20 @@
     "2019": 1,
     "2020": 3,
     "2023": 2,
-    "2024": 34,
-    "2025": 62,
+    "2024": 33,
+    "2025": 61,
     "2026": 172
    },
    "momentum": {
     "id": "media-communication",
     "name": "Media Communication",
-    "total": 278,
+    "total": 276,
     "recent": 172,
-    "prior": 62,
-    "growth_pct": 177.4,
-    "recent_share": 0.619,
+    "prior": 61,
+    "growth_pct": 182.0,
+    "recent_share": 0.623,
     "papers_per_month": 14.3,
-    "score": 239.3
+    "score": 244.3
    }
   },
   {
@@ -174,26 +174,26 @@
   {
    "id": "political-communication",
    "name": "Political & Public Communication",
-   "count": 467,
+   "count": 465,
    "trajectory": {
     "2000": 1,
     "2005": 1,
     "2008": 8,
     "2023": 3,
     "2024": 49,
-    "2025": 138,
+    "2025": 136,
     "2026": 267
    },
    "momentum": {
     "id": "political-communication",
     "name": "Political Communication",
-    "total": 467,
+    "total": 465,
     "recent": 267,
-    "prior": 138,
-    "growth_pct": 93.5,
-    "recent_share": 0.572,
+    "prior": 136,
+    "growth_pct": 96.3,
+    "recent_share": 0.574,
     "papers_per_month": 22.2,
-    "score": 150.7
+    "score": 153.7
    }
   },
   {
@@ -235,24 +235,24 @@
   {
    "id": "survey",
    "name": "Reviews, Meta-Studies & Bibliometrics",
-   "count": 96,
+   "count": 95,
    "trajectory": {
     "2016": 1,
     "2023": 1,
-    "2024": 15,
+    "2024": 14,
     "2025": 28,
     "2026": 51
    },
    "momentum": {
     "id": "survey",
     "name": "Survey",
-    "total": 96,
+    "total": 95,
     "recent": 51,
     "prior": 28,
     "growth_pct": 82.1,
-    "recent_share": 0.531,
+    "recent_share": 0.537,
     "papers_per_month": 4.2,
-    "score": 135.2
+    "score": 135.8
    }
   }
  ],
@@ -275,17 +275,17 @@
   {
    "id": "historical",
    "name": "Historical & Comparative",
-   "count": 250
+   "count": 249
   },
   {
    "id": "review",
    "name": "Reviews & Meta-Analyses",
-   "count": 420
+   "count": 417
   },
   {
    "id": "theoretical",
    "name": "Theory & Conceptual",
-   "count": 617
+   "count": 615
   }
  ],
  "timeline": [
@@ -1395,11 +1395,6 @@
    "review"
   ],
   [
-   "2024-05",
-   "survey",
-   "review"
-  ],
-  [
    "2024-06",
    "argumentation",
    "review"
@@ -1698,11 +1693,6 @@
    "2024-09",
    "discourse-analysis",
    "historical"
-  ],
-  [
-   "2024-09",
-   "discourse-analysis",
-   "review"
   ],
   [
    "2024-09",
@@ -2051,11 +2041,6 @@
   ],
   [
    "2024-12",
-   "media-communication",
-   "review"
-  ],
-  [
-   "2024-12",
    "political-communication",
    "review"
   ],
@@ -2438,16 +2423,6 @@
    "2025-01",
    "political-communication",
    "review"
-  ],
-  [
-   "2025-01",
-   "political-communication",
-   "theoretical"
-  ],
-  [
-   "2025-01",
-   "political-communication",
-   "theoretical"
   ],
   [
    "2025-01",
@@ -3898,11 +3873,6 @@
    "2025-10",
    "media-communication",
    "empirical"
-  ],
-  [
-   "2025-10",
-   "media-communication",
-   "historical"
   ],
   [
    "2025-10",
@@ -11053,7 +11023,7 @@
  "venues": [
   {
    "name": "Routledge eBooks",
-   "papers": 66
+   "papers": 65
   },
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -11116,49 +11086,49 @@
   {
    "keyword": "misinformation",
    "recent": 61,
-   "total": 85,
-   "burst_score": 1.2,
+   "total": 83,
+   "burst_score": 1.22,
    "recent_share": 0.0473
+  },
+  {
+   "keyword": "stance",
+   "recent": 162,
+   "total": 238,
+   "burst_score": 1.13,
+   "recent_share": 0.1256
   },
   {
    "keyword": "propaganda",
    "recent": 30,
    "total": 44,
-   "burst_score": 1.14,
-   "recent_share": 0.0233
-  },
-  {
-   "keyword": "stance",
-   "recent": 162,
-   "total": 239,
    "burst_score": 1.13,
-   "recent_share": 0.1256
+   "recent_share": 0.0233
   },
   {
    "keyword": "framing",
    "recent": 228,
    "total": 347,
-   "burst_score": 1.1,
+   "burst_score": 1.09,
    "recent_share": 0.1767
   },
   {
    "keyword": "multimodal",
    "recent": 82,
    "total": 126,
-   "burst_score": 1.09,
+   "burst_score": 1.08,
    "recent_share": 0.0636
   },
   {
    "keyword": "narrative",
    "recent": 253,
-   "total": 411,
+   "total": 410,
    "burst_score": 1.03,
    "recent_share": 0.1961
   },
   {
    "keyword": "metaphor",
    "recent": 89,
-   "total": 152,
+   "total": 151,
    "burst_score": 0.98,
    "recent_share": 0.069
   },
@@ -11172,7 +11142,7 @@
   {
    "keyword": "audience",
    "recent": 147,
-   "total": 264,
+   "total": 262,
    "burst_score": 0.93,
    "recent_share": 0.114
   },
@@ -11186,7 +11156,7 @@
   {
    "keyword": "discourse",
    "recent": 534,
-   "total": 994,
+   "total": 988,
    "burst_score": 0.9,
    "recent_share": 0.414
   },
@@ -11198,9 +11168,16 @@
    "recent_share": 0.1682
   },
   {
+   "keyword": "political communication",
+   "recent": 146,
+   "total": 271,
+   "burst_score": 0.9,
+   "recent_share": 0.1132
+  },
+  {
    "keyword": "deliberation",
    "recent": 118,
-   "total": 219,
+   "total": 217,
    "burst_score": 0.9,
    "recent_share": 0.0915
   },
@@ -11208,15 +11185,8 @@
    "keyword": "pathos",
    "recent": 50,
    "total": 93,
-   "burst_score": 0.9,
-   "recent_share": 0.0388
-  },
-  {
-   "keyword": "political communication",
-   "recent": 146,
-   "total": 273,
    "burst_score": 0.89,
-   "recent_share": 0.1132
+   "recent_share": 0.0388
   }
  ]
 }

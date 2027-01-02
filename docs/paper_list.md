@@ -1323,7 +1323,6 @@
 - [2024] **THE IMPORTANCE OF PRAGMATICS IN DISCOURSE ANALYSIS** *Web of Teachers: Inderscience Research* [[paper](https://webofjournals.com/index.php/1/article/view/2328)]
 - [2024] **Discourse analysis and communication strategy of sport learning: a systematic review assisted with VOSviewer** *Retos* [[paper](https://doi.org/10.47197/retos.v61.108864)]
 - [2024] **Discourse Analysis in End-of-Life Communication: A Systematic Review** *Health Communication* [[paper](https://doi.org/10.1080/10410236.2024.2400815)]
-- [2024] **Political Analysis Versus Critical Discourse Analysis in the Treatment of Ideology: Some Implications for the Study of Communication** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003573364-3)]
 - [2024] **Slang words discourse analysis in communication language : Focusing on University students’ KakaoTalk language** [[paper](https://doi.org/10.37736/kjlr.2024.08.15.4.17)]
 - [2024] **Discourse Analysis in Intercultural Comunication** *Pubmedia Jurnal Pendidikan Bahasa Inggris* [[paper](https://dx.doi.org/10.47134/jpbi.v1i4.780)]
 - [2024] **Multimodal Discourse Analysis** *Routledge eBooks* [[paper](https://dx.doi.org/10.4324/9781003377405-10)]
@@ -1618,8 +1617,6 @@
 - [2025] **Terrorism in English Political Discourse: a Rhetorical Aspect** *Borys Grinchenko Kyiv University Institutional repository (Borys Grinchenko Kyiv University)* [[paper](https://elibrary.kubg.edu.ua/id/eprint/53966/1/Boiko_frgf_2025.pdf)]
 - [2025] **Transformation of Slogans and Stereotypes in Response to Shifts in Political Discourse** *Journal of the College of languages* [[paper](https://doi.org/10.36586/jcl.2.2025.0.51.0209)]
 - [2025] **Rhetoric of power: linguistic strategies in political discourse on global humanitarian crises** *Electronic Kyiv-Mohyla Academy Institutional Repository (National University of Kyiv-Mohyla Academy)* [[paper](https://ekmair.ukma.edu.ua/handle/123456789/38515)]
-- [2025] **Post-Truth Politics and Epistemic Crisis: The Role of Critical Thinking in Rebuilding Public Trust** *Contemporary Thought and Society International Journal* [[paper](https://doi.org/10.63665/ctsij.v1i1.04)]
-- [2025] **Digital Public Discourse and Democratic Participation: A Sociological Analysis of Online Citizen Engagement** *Contemporary Thought and Society International Journal* [[paper](https://doi.org/10.63665/ctsij.v1i3.01)]
 
 ##### 2024
 
@@ -2374,7 +2371,6 @@
 
 - [2025] **Technology-Driven Data Journalism: Transparency and Accuracy Mechanisms for Innovation and Regulation of the Media in Albania Aligned with EU Standards** *Polis* [[paper](https://doi.org/10.58944/oqvi6472)]
 - [2025] **Polarization, Social Responsibility Journalism, and Collective Memory Discourse: The Case of Tisha B’Av 2023 Broadcasts** *Journalism Studies* [[paper](https://doi.org/10.1080/1461670x.2025.2569812)]
-- [2025] **A CRITICAL DISCOURSE ANALYSIS OF HOW PAKISTANI NATIONAL IDENTITY IS REPRESENTED IN ENGLISH NEWSPAPERS AND DIGITAL JOURNALISM** *Journal of Applied Linguistics and TESOL (JALT)* [[paper](https://doi.org/10.63878/jalt1351)]
 - [2025] **Representation of the Global South in Western News Media: A Postcolonial Analysis** *Journal of Informatics Education and Research* [[paper](https://doi.org/10.52783/jier.v5i3.3357)]
 - [2025] **Низоми истилоҳоти рӯзноманигорӣ дар забони англисӣ** *WORLD JOURNAL OF PLASTIC SURGERY* [[paper](https://cyberleninka.ru/article/n/nizomi-istilo-oti-r-znomanigor-dar-zaboni-anglis)]
 
@@ -2571,7 +2567,6 @@
 
 ##### 2024
 
-- [2024] **PROFESSIONAL AND NON-PROFESSIONAL REVIEWS OF THE PLAY IN THE MODERN MEDIA SPACE: THE COMPARATIVE ASPECT** *Dynamics of Media Systems* [[paper](https://doi.org/10.47475/2949-3390-2024-4-2-372-379)]
 - [2024] **Political journalism on China-Africa in a changing world order: Canada, France, Francophone Africa** *RUDN Journal of Studies in Literature and Journalism* [[paper](https://doi.org/10.22363/2312-9220-2024-29-2-297-305)]
 - [2024] **A lokális média kérdőjelei. A székelyföldi nyomtatott sajtóorgánumok néhány jellemzője** *Pro Scientia Ruralis* [[paper](https://doi.org/10.59357/proscirural.2023.2.07)]
 - [2024] **Labservatory: a synergy between journalism studies and computer science for online news observation** *Online Information Review* [[paper](https://doi.org/10.1108/oir-10-2023-0531)]
@@ -2883,7 +2878,6 @@
 - [2024] **Automated Communication’s Impact on Strategic Communication: Implications from a Systematic Review** *International Journal of Strategic Communication* [[paper](https://doi.org/10.1080/1553118x.2024.2379501)]
 - [2024] **Looking Back, Moving Forward: A Systematic Review of Entrepreneurship Studies in Communication Research** *International Journal of Business Communication* [[paper](https://doi.org/10.1177/23294884241255906)]
 - [2024] **Advancing Methodologies for Hurricane Disaster Research Using Social Media Data** *Routledge eBooks* [[paper](https://dx.doi.org/10.4324/9781003363330-18)]
-- [2024] **Predictive Modeling in Communication Studies: A Systematic Review of Feature Selection Techniques for Data-Driven Insights** *Review of Communication Research* [[paper](https://doi.org/10.52152/rcr.v13.501)]
 - [2024] **Institutional and political communication on TikTok: Systematic review of scientific production in Web of Science and Scopus** *Communication & Society* [[paper](https://doi.org/10.15581/003.37.2.159-177)]
 
 ##### 2023

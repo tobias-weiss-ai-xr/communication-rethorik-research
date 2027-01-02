@@ -1,25 +1,25 @@
 # Trends (12-Month View)
 
 **Generated:** 2027-01-02  
-**Window:** since 2026-01 — 1290 of 2152 papers
+**Window:** since 2026-01 — 1290 of 2146 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
-| misinformation | 61 | 85 | 1.2× |
+| misinformation | 61 | 83 | 1.2× |
 | framing | 228 | 347 | 1.1× |
-| stance | 162 | 239 | 1.1× |
+| stance | 162 | 238 | 1.1× |
 | multimodal | 82 | 126 | 1.1× |
 | propaganda | 30 | 44 | 1.1× |
-| narrative | 253 | 411 | 1.0× |
-| metaphor | 89 | 152 | 1.0× |
-| discourse | 534 | 994 | 0.9× |
+| narrative | 253 | 410 | 1.0× |
+| metaphor | 89 | 151 | 1.0× |
+| discourse | 534 | 988 | 0.9× |
 | rhetorical | 254 | 488 | 0.9× |
 | persuasion | 217 | 401 | 0.9× |
-| audience | 147 | 264 | 0.9× |
-| political communication | 146 | 273 | 0.9× |
-| deliberation | 118 | 219 | 0.9× |
+| audience | 147 | 262 | 0.9× |
+| political communication | 146 | 271 | 0.9× |
+| deliberation | 118 | 217 | 0.9× |
 | argumentation | 97 | 187 | 0.9× |
 | ethos | 56 | 107 | 0.9× |
 
